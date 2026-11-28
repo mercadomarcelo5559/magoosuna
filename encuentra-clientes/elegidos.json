@@ -1,138 +1,146 @@
 [
   {
-    "id": "eh98kuds4j3s",
+    "id": "i2o554yrso8m",
     "nota": 8,
-    "nombre": "Dra. Andrea Carrillo",
-    "motivo": "Solo atiende de 16:00 a 19:00 entre semana y no tiene web.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "1nb87ke2mlc2",
-    "nota": 8,
-    "nombre": "Dental Clinic Spa",
-    "motivo": "Solo atiende de 16:00 a 20:00 y no tiene web: las mañanas nadie contesta.",
+    "nombre": "Isdental Xalapa",
+    "motivo": "Solo atiende lunes a jueves de 16:00 a 20:00 y no abre viernes ni sábado; sin web.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "jd3k6q9g1vxo",
+    "id": "7uhf393tj4uv",
     "nota": 7,
-    "nombre": "Dental R.M.",
-    "motivo": "Abre de 11:00 a 18:00 y el sábado hasta las 14:00; sin web.",
-    "senales": "Cierra 18:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "gh82ttm4vcar",
-    "nota": 6,
-    "nombre": "Consultorio Dental Tlaquepaque",
-    "motivo": "Sin web; viernes cierra 16:00 y sábado 15:00.",
+    "nombre": "Médica Dental Toluca",
+    "motivo": "No abre lunes ni domingo y entre semana abre a las 11:00; sin web.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "fiegk50djy7v",
+    "id": "w68at2kjo1f0",
     "nota": 6,
-    "nombre": "Dental Tlaquepaque",
-    "motivo": "Sin web; cierra 19:00, sábado 14:00 y no abre domingo.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "r6dvjapw1xow",
-    "nota": 6,
-    "nombre": "Clínica Dental Vallarta Mx",
-    "motivo": "Sin web; sábado cierra 13:30 y no abre domingo.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "dbj3fnwv4dr5",
-    "nota": 6,
-    "nombre": "Consultorio Dental Pérez Sandoval",
-    "motivo": "Atiende con cita previa; sábado cierra 13:00 y no tiene web.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "bg2gff9b2ni9",
-    "nota": 6,
-    "nombre": "Dental Center Centro de Especialidades Dentales",
-    "motivo": "Sin web; sábado cierra 14:00 y no abre domingo.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "w7kfszkro05d",
-    "nota": 6,
-    "nombre": "Sevilla Dental",
-    "motivo": "Sin web; no abre fin de semana.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "5yvvj57xnecz",
-    "nota": 5,
-    "nombre": "Bienstar Dental",
-    "motivo": "Agenda por WhatsApp y formulario, sin chat que conteste solo; sábado 15:00.",
+    "nombre": "Professional Dental Care",
+    "motivo": "Atiende solo con cita y su web tiene un botón de mensaje, sin chat ni WhatsApp.",
     "senales": "Cierra 19:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "8wvl0425h28i",
+    "id": "ia59wknc447a",
+    "nota": 6,
+    "nombre": "Clínica Dental Colín",
+    "motivo": "Sin web; sábado cierra 14:00 y no abre domingo.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "nfd3s3gdlfn5",
+    "nota": 6,
+    "nombre": "Clínica Dental Tikito",
+    "motivo": "Entre semana abre a las 11:00 y no tiene web.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "mbxq7cquz43u",
+    "nota": 6,
+    "nombre": "Clident Tlalnepantla",
+    "motivo": "Sin web; sábado cierra 13:00 y no abre domingo.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "xysj9sppriea",
+    "nota": 6,
+    "nombre": "Clini Dent Toluca",
+    "motivo": "Su web solo tiene formulario de cita, sin chat ni WhatsApp; cierra de 14:00 a 16:00.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "hoe040rxyx3e",
+    "nota": 6,
+    "nombre": "Family Dental Toluca",
+    "motivo": "Sin web; sábado cierra 15:00 y no abre domingo.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "jn54xqnn3gto",
+    "nota": 6,
+    "nombre": "Dr. Marco Vinicio · Urgencias Dentales",
+    "motivo": "Se anuncia para urgencias, pero no tiene web ni agenda para recibirlas a cualquier hora.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "26l6wdpmzg7r",
     "nota": 5,
-    "nombre": "Clínica Dental Belladenti Tonalá",
+    "nombre": "Consultorio Dental López Mateos",
+    "motivo": "Su web solo tiene un botón de mensaje; no abre domingo.",
+    "senales": "Cierra 19:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "wjho5leq4e3v",
+    "nota": 5,
+    "nombre": "Del Carmen Dentistry",
+    "motivo": "No se pudo revisar su web; no abre domingo.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "0kw371j2wza7",
+    "nota": 5,
+    "nombre": "Dentis+a Tlalnepantla",
     "motivo": "Sin web ni agenda en línea; no abre domingo.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "tv87hxa48s3r",
+    "id": "fvsyb4ewfg02",
     "nota": 5,
-    "nombre": "Clínica Dental Díaz",
-    "motivo": "Su web no tiene chat, WhatsApp ni agenda; sin horario publicado.",
+    "nombre": "Consultorio Odontológico de Xalapa",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "chbpv608pcy0",
+    "nota": 5,
+    "nombre": "Dental Care Xalapa",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "6o8k22lxonj8",
+    "nota": 5,
+    "nombre": "SH Dental",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "niortikpo2hk",
+    "nota": 4,
+    "nombre": "Dental Xalapa 500",
+    "motivo": "Abre los 7 días; sin web propia.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "u0te8n91uztp",
+    "nota": 4,
+    "nombre": "Dr. Edwin Hernández Marín",
+    "motivo": "Anuncia urgencias 24 h y agenda por WhatsApp.",
     "senales": "Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "ewp5rk99sy2e",
-    "nota": 5,
-    "nombre": "Clínica Dental Plaza Marina",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "vhfoxgdfa3o6",
-    "nota": 5,
-    "nombre": "Consultorio Dental Dra. Iliana Marcela",
-    "motivo": "Atiende con cita previa y no tiene web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "4acxrw5md2wi",
-    "nota": 5,
-    "nombre": "Consultorio Dental Tonalá",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "w35022jlo3tk",
-    "nota": 3,
-    "nombre": "Boca Oficina Dental",
-    "motivo": "Ya tiene agenda en línea y WhatsApp en su web.",
-    "senales": "Sin chat en la web · Agenda en línea",
-    "evidencia": ""
-  },
-  {
-    "id": "dzdnqvo82fyd",
-    "nota": 2,
-    "nombre": "Clínica Dental Alemán",
-    "motivo": "Ya tiene chat (Messenger) y WhatsApp en su web.",
-    "senales": "Cierra 20:00 · Chat en la web (Messenger)",
+    "id": "iwc6tl94wx97",
+    "nota": 4,
+    "nombre": "Centro Clínico Santé",
+    "motivo": "Clínica médica y dental que abre los 7 días.",
+    "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   }
 ]

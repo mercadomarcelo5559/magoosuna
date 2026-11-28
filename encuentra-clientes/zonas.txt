@@ -61,10 +61,10 @@ Guadalupe Centro, Guadalupe, Nuevo León
 Tlaquepaque Centro, San Pedro Tlaquepaque, Jalisco
 Tonalá Centro, Tonalá, Jalisco
 Puerto Vallarta Centro, Puerto Vallarta, Jalisco
-# PENDIENTES
 Xalapa Centro, Xalapa, Veracruz
 Toluca Centro, Toluca, Estado de México
 Tlalnepantla Centro, Tlalnepantla, Estado de México
+# PENDIENTES
 Tuxtla Gutiérrez Centro, Tuxtla Gutiérrez, Chiapas
 Tampico Centro, Tampico, Tamaulipas
 Reynosa Centro, Reynosa, Tamaulipas

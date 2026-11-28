@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-11-27: Tlaquepaque Centro, Tonalá Centro y Puerto Vallarta (Jalisco).
+// Lote del 2026-11-28: Xalapa Centro, Toluca Centro y Tlalnepantla Centro.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -39,35 +39,36 @@ const lugar = (id, nombre, direccion, tel, web, extra = {}) => ({
 const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 module.exports = [
   {
-    textQuery: 'dentista en Tlaquepaque Centro, San Pedro Tlaquepaque, Jalisco',
+    textQuery: 'dentista en Xalapa Centro, Xalapa, Veracruz',
     places: [
-      lugar('dental-clinic-spa', 'Dental Clinic Spa', 'Juárez 283, Centro, San Pedro Tlaquepaque, Jal.', '+52 33 1525 8603', '', { h: { ...LV([16, 20]), 6: [16, 20] } }),
-      lugar('dental-tlaquepaque', 'Dental Tlaquepaque', 'Miguel Hidalgo 138, Centro, San Pedro Tlaquepaque, Jal.', '+52 33 1775 0740', '', { h: { ...LV([9, 19]), 6: [9, 14] } }),
-      lugar('consultorio-dental-tlaquepaque', 'Consultorio Dental Tlaquepaque', 'Progreso 210-1, Centro, San Pedro Tlaquepaque, Jal.', '+52 33 1765 6100', '', { h: { 1: [9, 19], 2: [9, 19], 3: [9, 19], 4: [9, 19], 5: [9, 16], 6: [10, 15] } }),
-      lugar('clinica-dental-diaz', 'Clínica Dental Díaz', 'Tonalá 99, Centro, San Pedro Tlaquepaque, Jal.', '+52 33 1762 4250', 'https://www.dentaldiaz.com/'),
+      lugar('isdental-xalapa', 'Isdental Xalapa', '5 de Febrero 26, Zona Centro, Xalapa, Ver.', '+52 228 123 4017', '', { h: { 1: [16, 20], 2: [16, 20], 3: [16, 20], 4: [16, 20], 0: [9, 16] } }),
+      lugar('dental-care-xalapa', 'Dental Care Xalapa', 'Xalapeños Ilustres 25, int. 7, Centro, Xalapa, Ver.', '+52 228 812 1333', ''),
+      lugar('consultorio-odontologico-xalapa', 'Consultorio Odontológico de Xalapa', 'Benito Juárez 10, Zona Centro, Xalapa, Ver.', '+52 228 818 0717', ''),
+      lugar('marco-vinicio-xalapa', 'Dr. Marco Vinicio · Urgencias Dentales', 'Río Tecolutla 22 esq. Av. Rafael Murillo Vidal, Xalapa, Ver.', '+52 228 144 1745', ''),
+      lugar('sh-dental-xalapa', 'SH Dental', 'C. Olivo 201, Predio de la Virgen, Xalapa, Ver.', '+52 228 211 3678', ''),
+      lugar('dental-xalapa-500', 'Dental Xalapa 500', 'Av. Atenas Veracruzana 500, Col. Revolución, Xalapa, Ver.', '+52 228 276 7499', '', { h: { ...LV([8, 19]), 6: [8, 19], 0: [8, 17] } }),
     ],
   },
   {
-    textQuery: 'dentista en Tonalá Centro, Tonalá, Jalisco',
+    textQuery: 'dentista en Toluca Centro, Toluca, Estado de México',
     places: [
-      lugar('consultorio-dental-tonala', 'Consultorio Dental Tonalá', 'Av. de los Maestros 180, Tonalá Centro, 45400 Tonalá, Jal.', '+52 33 3683 4680', ''),
-      lugar('belladenti-tonala', 'Clínica Dental Belladenti Tonalá', 'Francisco I. Madero 93, Tonalá Centro, Tonalá, Jal.', '+52 33 3792 6525', '', { h: { ...LV([10, 19]), 6: [10, 19] } }),
-      lugar('dra-andrea-carrillo', 'Dra. Andrea Carrillo', 'Emiliano Zapata 332-B, Tonalá Centro, Tonalá, Jal.', '+52 33 3724 4652', '', { h: { ...LV([16, 19]), 6: [11, 14] } }),
-      lugar('dental-rm-tonala', 'Dental R.M.', 'C. Zaragoza 27-B, Tonalá Centro, Tonalá, Jal.', '+52 33 1585 7213', '', { h: { ...LV([11, 18]), 6: [11, 14] } }),
-      lugar('dra-iliana-marcela', 'Consultorio Dental Dra. Iliana Marcela', 'Javier Mina 253-E, Tonalá Centro, Tonalá, Jal.', '+52 33 1300 2582', ''),
-      lugar('perez-sandoval-tonala', 'Consultorio Dental Pérez Sandoval', 'P.º Loma Norte 7734-C, Loma Dorada, Tonalá, Jal.', '+52 33 3477 2006', '', { h: { ...LV([10, 20]), 6: [10, 13] } }),
+      lugar('centro-clinico-sante', 'Centro Clínico Santé', 'Av. J. M. Morelos y Pavón 401, Centro, Toluca, Méx.', '+52 722 919 6278', '', { h: { ...LV([9, 20]), 6: [9, 20], 0: [9, 18] } }),
+      lugar('clini-dent-toluca', 'Clini Dent Toluca', 'Alfredo del Mazo 703, Plaza Puerto Madero, Toluca, Méx.', '+52 722 272 8261', 'https://clinidenttoluca.wixsite.com/servicios', { h: { ...LV([[10, 14], [16, 20]]), 6: [[10, 14], [16, 18]], 0: [12, 16] } }),
+      lugar('consultorio-lopez-mateos-toluca', 'Consultorio Dental López Mateos', 'Adolfo López Mateos 248, Toluca, Méx.', '+52 722 377 1845', 'https://consultorio-dental-1.ueniweb.com/', { h: { ...LV([8, 19]), 6: [7, 14] } }),
+      lugar('family-dental-toluca', 'Family Dental Toluca', 'Juan Álvarez 303, 5 de Mayo, Toluca, Méx.', '+52 722 407 2046', '', { h: { ...LV([10, 20]), 6: [10, 15] } }),
+      lugar('medica-dental-toluca', 'Médica Dental Toluca', 'Av. J. M. Morelos y Pavón 4 Ote. 207, 5 de Mayo, Toluca, Méx.', '+52 722 555 1441', '', { h: { 2: [11, 19], 3: [11, 19], 4: [11, 19], 5: [11, 19], 6: [11, 16] } }),
     ],
   },
   {
-    textQuery: 'dentista en Puerto Vallarta Centro, Puerto Vallarta, Jalisco',
+    textQuery: 'dentista en Tlalnepantla Centro, Tlalnepantla, Estado de México',
     places: [
-      lugar('bienstar-dental', 'Bienstar Dental', 'Hidalgo 185, local 2, Centro Pitillal, Puerto Vallarta, Jal.', '+52 322 293 7480', 'https://bienstardental.com/', { h: { ...LV([10, 19]), 6: [10, 15] } }),
-      lugar('clinica-dental-vallarta-mx', 'Clínica Dental Vallarta Mx', 'Paseo Benemérito de las Américas 130, Valentín Gómez Farías, Puerto Vallarta, Jal.', '+52 322 239 8184', '', { h: { ...LV([9.5, 20]), 6: [9.5, 13.5] } }),
-      lugar('dental-aleman', 'Clínica Dental Alemán', 'Popa 12, Marina Vallarta, 48335 Puerto Vallarta, Jal.', '+52 322 178 7341', 'https://www.dentalaleman.com/es/', { h: { ...LV([9, 20]), 6: [9, 15] } }),
-      lugar('sevilla-dental', 'Sevilla Dental', 'Lucerna 148, Versalles, Puerto Vallarta, Jal.', '+52 322 274 3096', '', { h: LV([9, 20]) }),
-      lugar('boca-oficina-dental', 'Boca Oficina Dental', 'Plaza Neptuno, local B3, Marina Vallarta, Puerto Vallarta, Jal.', '+52 322 114 4452', 'https://www.bocaoficinadental.com/en/'),
-      lugar('dental-center-pv', 'Dental Center Centro de Especialidades Dentales', 'Av. Los Tules 158-6, Puerto Vallarta, Jal.', '+52 322 224 5585', '', { h: { ...LV([10, 20]), 6: [10, 14] } }),
-      lugar('dental-plaza-marina', 'Clínica Dental Plaza Marina', 'Plaza Marina, local G26, Marina Vallarta, Puerto Vallarta, Jal.', '+52 322 221 0165', ''),
+      lugar('dental-colin', 'Clínica Dental Colín', 'Av. Mario Colín, lote 11, mz. 2, Tlalnepantla Centro, 54000 Tlalnepantla, Méx.', '+52 55 5384 2005', '', { h: { ...LV([10, 19]), 6: [10, 14] } }),
+      lugar('professional-dental-care-tlal', 'Professional Dental Care', 'Convento de la Concepción 20, 54050 Tlalnepantla, Méx.', '+52 55 3666 6037', 'https://professional-dental-care.ueniweb.com/', { h: { ...LV([9, 19]), 6: [9, 15] } }),
+      lugar('clident-tlalnepantla', 'Clident Tlalnepantla', 'Aculco 210, La Romana, 54030 Tlalnepantla, Méx.', '+52 55 2920 8868', '', { h: { ...LV([9, 20]), 6: [9, 13] } }),
+      lugar('dentisa-tlalnepantla', 'Dentis+a Tlalnepantla', 'Av. Mario Colín 46, local 8, San Javier, 54030 Tlalnepantla, Méx.', '+52 55 6937 1448', '', { h: { ...LV([9, 19]), 6: [10, 18] } }),
+      lugar('tikito-tlalnepantla', 'Clínica Dental Tikito', 'Av. Cultura Tolteca 52-A, Rosario I, 54090 Tlalnepantla, Méx.', '+52 55 2264 6677', '', { h: { ...LV([11, 19]), 6: [8, 15] } }),
+      lugar('edwin-hernandez', 'Dr. Edwin Hernández Marín', 'Aire 27, Vista Hermosa, 54080 Tlalnepantla, Méx.', '+52 55 5435 7369', 'https://dentistaentlalnepantla.com/'),
+      lugar('del-carmen-dentistry', 'Del Carmen Dentistry', 'Vía Gustavo Baz 4001, local 4, Centro Industrial Tlalnepantla, Méx.', '+52 55 2889 9181', 'https://delcarmendentistry.com/', { h: { ...LV([8, 20]), 6: [8, 17] } }),
     ],
   },
 ];
