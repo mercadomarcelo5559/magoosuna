@@ -1,32 +1,32 @@
 [
   {
     "output": {
-      "nota": 8,
-      "motivo": "Solo atiende lunes a jueves de 16:00 a 20:00 y no abre viernes ni sábado; sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
       "nota": 6,
-      "motivo": "Se anuncia para urgencias, pero no tiene web ni agenda para recibirlas a cualquier hora.",
+      "motivo": "Sin web; sábado cierra 14:00 y no abre domingo.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 8,
+      "motivo": "Entre semana solo abre de 16:00 a 20:00 y no tiene web: las mañanas nadie contesta.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Su dominio web ya no muestra su consultorio; los pacientes solo pueden llamar.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "El viernes cierra 14:30 y no abre fin de semana; sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -35,6 +35,22 @@
     "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Su web solo tiene un botón de mensaje, sin chat que conteste solo.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 8,
+      "motivo": "Entre semana solo abre de 16:00 a 19:00 y no tiene web.",
       "evidencia": "",
       "servicios": []
     }
@@ -49,33 +65,16 @@
   },
   {
     "output": {
-      "nota": 4,
-      "motivo": "Clínica médica y dental que abre los 7 días.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Su web solo tiene formulario de cita, sin chat ni WhatsApp; cierra de 14:00 a 16:00.",
-      "evidencia": "",
-      "servicios": [
-        "Odontología General",
-        "Odontopediatría",
-        "Ortodoncia",
-        "Ortopedia",
-        "Endodoncia",
-        "Prótesis Fija y Removible",
-        "Implantología",
-        "Cirugía Maxilofacial"
-      ]
-    }
-  },
-  {
-    "output": {
       "nota": 5,
-      "motivo": "Su web solo tiene un botón de mensaje; no abre domingo.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 2,
+      "motivo": "Sucursal de cadena con agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -83,39 +82,7 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Sin web; sábado cierra 15:00 y no abre domingo.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "No abre lunes ni domingo y entre semana abre a las 11:00; sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Sin web; sábado cierra 14:00 y no abre domingo.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Atiende solo con cita y su web tiene un botón de mensaje, sin chat ni WhatsApp.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Sin web; sábado cierra 13:00 y no abre domingo.",
+      "motivo": "Cierra a las 18:00, no abre domingo y no tiene web.",
       "evidencia": "",
       "servicios": []
     }
@@ -123,23 +90,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; no abre domingo.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Entre semana abre a las 11:00 y no tiene web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Anuncia urgencias 24 h y agenda por WhatsApp.",
+      "motivo": "Más de 40 años de consultorio; sin chat ni WhatsApp en su web y sábado 13:00.",
       "evidencia": "",
       "servicios": []
     }
@@ -147,7 +98,39 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "No se pudo revisar su web; no abre domingo.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Agenda por WhatsApp y formulario, sin chat que conteste solo.",
       "evidencia": "",
       "servicios": []
     }
