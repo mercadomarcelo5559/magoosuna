@@ -67,10 +67,10 @@ Tlalnepantla Centro, Tlalnepantla, Estado de México
 Tuxtla Gutiérrez Centro, Tuxtla Gutiérrez, Chiapas
 Tampico Centro, Tampico, Tamaulipas
 Reynosa Centro, Reynosa, Tamaulipas
-# PENDIENTES
 Mexicali Centro, Mexicali, Baja California
 Ensenada Centro, Ensenada, Baja California
 La Paz Centro, La Paz, Baja California Sur
+# PENDIENTES
 San José del Cabo, Los Cabos, Baja California Sur
 Durango Centro, Durango, Durango
 Zacatecas Centro, Zacatecas, Zacatecas

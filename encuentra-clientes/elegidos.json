@@ -1,138 +1,138 @@
 [
   {
-    "id": "s6jc60omfv26",
-    "nota": 8,
-    "nombre": "Clínica Dental Altamira",
-    "motivo": "Entre semana solo abre de 16:00 a 19:00 y no tiene web.",
+    "id": "710aoubwv1ng",
+    "nota": 6,
+    "nombre": "Clínica Dental Axel Lugo",
+    "motivo": "Sin chat ni WhatsApp en su web; cierra 19:00 y sábado 13:00.",
+    "senales": "Cierra 19:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "5p016b0koawd",
+    "nota": 6,
+    "nombre": "ASD Clinic",
+    "motivo": "Cierra 18:00 y sábado 14:00; no se pudo revisar su web.",
+    "senales": "Cierra 18:00 · No se pudo leer su web",
+    "evidencia": ""
+  },
+  {
+    "id": "ltek559y6vsb",
+    "nota": 6,
+    "nombre": "Dental MXLI",
+    "motivo": "Su web solo muestra teléfonos para agendar, sin chat ni WhatsApp.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "yt06hr0mltxl",
+    "nota": 5,
+    "nombre": "Odontología Especializada · Dra. Lizette Pérez Ozuna",
+    "motivo": "Atiende dolor e infecciones; agenda y WhatsApp en su web, cierra 18:00.",
+    "senales": "Cierra 18:00 · Sin chat en la web · Agenda en línea",
+    "evidencia": ""
+  },
+  {
+    "id": "2kjrnpm6bkx7",
+    "nota": 5,
+    "nombre": "Clínica Dental Popular Centro",
+    "motivo": "Sin web ni agenda en línea; no abre domingo.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "3h96j05s8gfq",
-    "nota": 8,
-    "nombre": "Dental J. Warner",
-    "motivo": "Entre semana solo abre de 16:00 a 20:00 y no tiene web: las mañanas nadie contesta.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "mgyvzc80vbfq",
-    "nota": 7,
-    "nombre": "Clínica Dental Alfaro Odontología Integral",
-    "motivo": "Su dominio web ya no muestra su consultorio; los pacientes solo pueden llamar.",
-    "senales": "Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "057ub37vlc99",
-    "nota": 7,
-    "nombre": "Odontología Integral Dr. Jorge Luis Caballero",
-    "motivo": "El viernes cierra 14:30 y no abre fin de semana; sin web.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "rk73hvyp2gdh",
-    "nota": 6,
-    "nombre": "Clínica Dental Del Valle",
-    "motivo": "Cierra a las 18:00, no abre domingo y no tiene web.",
-    "senales": "Cierra 18:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "by7s3res4ugt",
-    "nota": 6,
-    "nombre": "Clínica Dental Sonríe",
-    "motivo": "Sin web; sábado cierra 14:00 y no abre domingo.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "8oazz4rntjy2",
+    "id": "vmkria8afl9o",
     "nota": 5,
-    "nombre": "Dra. Ana Elsa Olvera Flores",
-    "motivo": "Más de 40 años de consultorio; sin chat ni WhatsApp en su web y sábado 13:00.",
-    "senales": "Cierra 19:00 · Sin chat en la web · Agenda en línea",
-    "evidencia": ""
-  },
-  {
-    "id": "0zvj2td0mumj",
-    "nota": 5,
-    "nombre": "AMKA Clínica Dental",
-    "motivo": "Agenda por WhatsApp y formulario, sin chat que conteste solo.",
+    "nombre": "Delta Dental La Paz",
+    "motivo": "Agenda por WhatsApp, sin chat que conteste solo.",
     "senales": "Cierra 20:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "wmmc9ong70su",
+    "id": "nv06t4e8h7j2",
     "nota": 5,
-    "nombre": "Dento Plus",
-    "motivo": "Su web solo tiene un botón de mensaje, sin chat que conteste solo.",
+    "nombre": "Clínica Dental Vela (OrthoVela)",
+    "motivo": "Clínica con equipo grande y sin chat ni WhatsApp en su web.",
     "senales": "Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "yy2eqrt4mdd1",
+    "id": "ih82p1f4z363",
     "nota": 5,
-    "nombre": "Clínica Dental Cemain",
+    "nombre": "O'DENT Clínica Dental",
+    "motivo": "Agenda por llamada y WhatsApp, sin chat que conteste solo.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "okgqz8wfl3eu",
+    "nota": 5,
+    "nombre": "Skydent Clínica Dental",
+    "motivo": "Solo tiene perfil en directorio con WhatsApp, sin web propia ni chat.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "ktn5juk3oz5g",
+    "nota": 5,
+    "nombre": "Acevedo Dental",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "hv8mp0onb4au",
+    "id": "2x8ik2kyssyk",
     "nota": 5,
-    "nombre": "Clínica Dental Morelos",
+    "nombre": "Clínica Dental Coronado",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "8qrgpd9fbunf",
+    "id": "b1ltuct1mzga",
     "nota": 5,
-    "nombre": "Dental Plaza",
+    "nombre": "Clínica Dental de La Paz",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "xvq5b1int9lz",
+    "id": "ezxfgumbcj48",
     "nota": 5,
-    "nombre": "Dr. Jaime Salinas Alanis",
+    "nombre": "Clínica Dental Familiar",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "elx0dlbgagab",
+    "id": "cv868bs9rb45",
     "nota": 5,
-    "nombre": "Estética Dental",
+    "nombre": "Clínica Dental Gisela Ley Montaño",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "0vur7s6uzu1i",
+    "id": "oos7zfolkcl5",
     "nota": 5,
-    "nombre": "HDENT Odontología y Ortodoncia",
+    "nombre": "Clínica Dental Neodentis",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "uphdvmgvk5js",
-    "nota": 4,
-    "nombre": "Centro Dental Familiar Tampico",
-    "motivo": "Abre los 7 días; sin web propia.",
-    "senales": "Cierra 20:00 · Sin web",
+    "id": "dqe8r0276cay",
+    "nota": 5,
+    "nombre": "Clínica Especializada en Endodoncia",
+    "motivo": "Especialista sin web ni agenda en línea.",
+    "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "bgkwvksl2ram",
-    "nota": 2,
-    "nombre": "McDental Centro Tampico",
-    "motivo": "Sucursal de cadena con agenda en línea.",
-    "senales": "Cierra 20:00 · No se pudo leer su web",
+    "id": "pbycdnrzgypp",
+    "nota": 3,
+    "nombre": "Guzzi's Dental Wellness",
+    "motivo": "Ya agenda en línea con Setmore.",
+    "senales": "No se pudo leer su web · Agenda en línea",
     "evidencia": ""
   }
 ]

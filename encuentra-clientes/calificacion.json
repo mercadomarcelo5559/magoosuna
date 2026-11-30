@@ -2,31 +2,20 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Sin web; sábado cierra 14:00 y no abre domingo.",
+      "motivo": "Su web solo muestra teléfonos para agendar, sin chat ni WhatsApp.",
       "evidencia": "",
-      "servicios": []
+      "servicios": [
+        "Ortodoncia",
+        "Endodoncia",
+        "Odontopediatría",
+        "Odontología General"
+      ]
     }
   },
   {
     "output": {
-      "nota": 8,
-      "motivo": "Entre semana solo abre de 16:00 a 20:00 y no tiene web: las mañanas nadie contesta.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Su dominio web ya no muestra su consultorio; los pacientes solo pueden llamar.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "El viernes cierra 14:30 y no abre fin de semana; sin web.",
+      "nota": 5,
+      "motivo": "Agenda por llamada y WhatsApp, sin chat que conteste solo.",
       "evidencia": "",
       "servicios": []
     }
@@ -34,7 +23,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Solo tiene perfil en directorio con WhatsApp, sin web propia ni chat.",
       "evidencia": "",
       "servicios": []
     }
@@ -42,23 +31,15 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Su web solo tiene un botón de mensaje, sin chat que conteste solo.",
+      "motivo": "Clínica con equipo grande y sin chat ni WhatsApp en su web.",
       "evidencia": "",
       "servicios": []
     }
   },
   {
     "output": {
-      "nota": 8,
-      "motivo": "Entre semana solo abre de 16:00 a 19:00 y no tiene web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Abre los 7 días; sin web propia.",
+      "nota": 3,
+      "motivo": "Ya agenda en línea con Setmore.",
       "evidencia": "",
       "servicios": []
     }
@@ -66,15 +47,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 2,
-      "motivo": "Sucursal de cadena con agenda en línea.",
+      "motivo": "Atiende dolor e infecciones; agenda y WhatsApp en su web, cierra 18:00.",
       "evidencia": "",
       "servicios": []
     }
@@ -82,15 +55,7 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Cierra a las 18:00, no abre domingo y no tiene web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Más de 40 años de consultorio; sin chat ni WhatsApp en su web y sábado 13:00.",
+      "motivo": "Cierra 18:00 y sábado 14:00; no se pudo revisar su web.",
       "evidencia": "",
       "servicios": []
     }
@@ -122,6 +87,38 @@
   {
     "output": {
       "nota": 5,
+      "motivo": "Especialista sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; no abre domingo.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 6,
+      "motivo": "Sin chat ni WhatsApp en su web; cierra 19:00 y sábado 13:00.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Agenda por WhatsApp, sin chat que conteste solo.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
@@ -130,7 +127,15 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Agenda por WhatsApp y formulario, sin chat que conteste solo.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
