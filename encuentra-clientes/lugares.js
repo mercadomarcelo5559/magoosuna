@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-11-30: Mexicali Centro, Ensenada Centro y La Paz Centro (BCS).
+// Lote del 2026-12-01: San José del Cabo, Durango y Zacatecas/Guadalupe.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -39,35 +39,38 @@ const lugar = (id, nombre, direccion, tel, web, extra = {}) => ({
 const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 module.exports = [
   {
-    textQuery: 'dentista en Mexicali Centro, Mexicali, Baja California',
+    textQuery: 'dentista en San José del Cabo, Los Cabos, Baja California Sur',
     places: [
-      lugar('dental-mxli', 'Dental MXLI', 'Río Presidio 1301, Col. Independencia, Mexicali, B.C.', '+52 686 564 0269', 'https://dentalmxli.com/'),
-      lugar('odent-mexicali', "O'DENT Clínica Dental", 'Madero 1224, Centro, 21100 Mexicali, B.C.', '+52 686 252 7921', 'https://www.odentmexicali.com/'),
-      lugar('skydent', 'Skydent Clínica Dental', 'Calle B #199, entre Reforma y Madero, 21100 Mexicali, B.C.', '+52 686 605 6691', 'https://mexicalidoctors.com/skydent/'),
-      lugar('orthovela', 'Clínica Dental Vela (OrthoVela)', 'Larroque 1399, Col. Nueva, Mexicali, B.C.', '+52 686 553 2523', 'https://www.orthovela.com/'),
+      lugar('denti-plus-cabo', 'Denti Plus', 'Paseo del Pescador 812, Chula Vista, San José del Cabo, B.C.S.', '+52 624 146 9626', 'https://www.dentiplus.com.mx/', { h: { ...LV([9, 19]), 6: [9, 14] } }),
+      lugar('consultorio-dental-san-jose', 'Consultorio Dental San José', 'Francisco Fisher Maurino 1602, Vista Hermosa, San José del Cabo, B.C.S.', '+52 624 688 7475', '', { h: { ...LV([17, 19]), 6: [10, 14] } }),
+      lugar('cabo-dental-clinic-garcia', 'Cabo Dental Clinic · Dr. José Antonio García', 'Calle Benito Juárez 1717, local 1, Centro, San José del Cabo, B.C.S.', '+52 624 146 9625', '', { h: { ...LV([9, 17]), 6: [9, 13] } }),
+      lugar('dental-clinic-cio-cabo', 'Dental Clinic CIO', 'Paseo de los Marinos 1023, Mauricio Castro, San José del Cabo, B.C.S.', '+52 624 105 2991', '', { h: { ...LV([10, 20]), 6: [10, 20] } }),
+      lugar('madrid-dental', 'Madrid Dental', 'Malvarrosa 420, Magisterial, San José del Cabo, B.C.S.', '+52 624 129 0092', ''),
+      lugar('angels-touch-dental', 'Angels Touch Dental Clinic', 'San José del Cabo, B.C.S.', '+52 624 142 2459', ''),
+      lugar('dental-misiones', 'Clínica Dental Misiones', 'San José del Cabo, B.C.S.', '+52 624 142 5200', ''),
+      lugar('dental-kids-los-cabos', 'Dental Kids Los Cabos', 'San José del Cabo, B.C.S.', '+52 624 142 0002', ''),
     ],
   },
   {
-    textQuery: 'dentista en Ensenada Centro, Ensenada, Baja California',
+    textQuery: 'dentista en Durango Centro, Durango, Durango',
     places: [
-      lugar('guzzis-dental', "Guzzi's Dental Wellness", 'Ruiz 315, local 3, Zona Centro, Ensenada, B.C.', '+52 646 188 2278', 'https://guzzis.setmore.com/'),
-      lugar('odontologia-especializada-ensenada', 'Odontología Especializada · Dra. Lizette Pérez Ozuna', 'Av. Ryerson 422, Centro, Ensenada, B.C.', '+52 646 175 7643', 'https://www.endodonciaespecializadaensenada.com/', { h: { ...LV([9, 18]), 6: [9, 13] } }),
-      lugar('asd-clinic', 'ASD Clinic', 'Av. Miramar 1290 esq. calle 13, Ensenada, B.C.', '+52 646 290 3419', 'https://www.asdclinicens.com/en', { h: { ...LV([10, 18]), 6: [10, 14] } }),
-      lugar('dental-familiar-ensenada', 'Clínica Dental Familiar', 'Av. Moctezuma 764, Zona Centro, Ensenada, B.C.', '+52 646 176 9137', ''),
-      lugar('acevedo-dental', 'Acevedo Dental', 'Av. Ruiz 767, Zona Centro, Ensenada, B.C.', '+52 646 174 0084', ''),
-      lugar('gisela-ley-montano', 'Clínica Dental Gisela Ley Montaño', 'Av. Moctezuma 1000, Centro, Ensenada, B.C.', '+52 646 178 8777', ''),
-      lugar('endodoncia-ensenada', 'Clínica Especializada en Endodoncia', 'Blancarte 723-1, Centro, Ensenada, B.C.', '+52 646 178 8043', ''),
+      lugar('ce-clinica-dental', 'Ce Clínica Dental', 'Paloma 109, Zona Centro, 34000 Durango, Dgo.', '+52 618 169 4244', ''),
+      lugar('dental-center-durango', 'Dental Center Durango', 'Av. Durango 805, El Milagro, 34138 Durango, Dgo.', '+52 618 108 5945', '', { h: { ...LV([11, 20]), 6: [9, 16.5] } }),
+      lugar('centro-dental-durango', 'Centro Dental Durango', 'Durango, Dgo.', '+52 618 284 2669', 'https://www.facebook.com/people/Centro-Dental-Durango/100064280131605/'),
+      lugar('orthocenter-durango', 'Orthocenter', 'Victoria de Durango, Dgo.', '+52 618 818 1316', 'https://agendapro.com/mp/mx/pl/orthocenter/126537', { h: { ...LV([16, 20]), 6: [9.5, 14] } }),
+      lugar('mi-dentista-durango', 'Mi Dentista', 'Francisco Villa 200, int. 8, Glorieta, Durango, Dgo.', '+52 618 688 4631', 'https://agendapro.com/mp/mx/pl/mi-dentista/126540', { h: { ...LV([10, 20]), 6: [10, 20] } }),
+      lugar('dra-esperanza-ruano', 'Dra. Esperanza Ruano Corral · Endodoncia', 'Durango, Dgo.', '+52 618 811 3317', 'https://www.endodoncistadraruano.com/'),
     ],
   },
   {
-    textQuery: 'dentista en La Paz Centro, La Paz, Baja California Sur',
+    textQuery: 'dentista en Zacatecas Centro, Zacatecas, Zacatecas',
     places: [
-      lugar('dental-popular-centro-lapaz', 'Clínica Dental Popular Centro', 'Morelos esq. Altamirano, Esterito, La Paz, B.C.S.', '+52 612 221 4672', '', { h: { ...LV([9, 19]), 6: [9, 16] } }),
-      lugar('axel-lugo', 'Clínica Dental Axel Lugo', 'Manuel Márquez de León 1220, Zona Centro, La Paz, B.C.S.', '+52 612 204 4423', 'https://www.axellugo.com/', { h: { ...LV([9, 19]), 6: [9, 13] } }),
-      lugar('delta-dental-lapaz', 'Delta Dental La Paz', 'Virginia Peralta 1650, Adolfo Ruiz Cortines, La Paz, B.C.S.', '+52 612 204 4008', 'https://deltadentalmx.com/es', { h: { ...LV([9, 20]), 6: [9, 14] } }),
-      lugar('clinica-dental-de-la-paz', 'Clínica Dental de La Paz', 'Constitución, Zona Central, La Paz, B.C.S.', '+52 612 142 4548', ''),
-      lugar('dental-coronado', 'Clínica Dental Coronado', 'Independencia 815, Zona Central, La Paz, B.C.S.', '+52 612 128 8081', ''),
-      lugar('neodentis', 'Clínica Dental Neodentis', 'Manuel Encinas 975, La Paz, B.C.S.', '+52 612 125 5849', ''),
+      lugar('dental-del-oro', 'Dental del Oro', 'Tránsito Norte 202B, Centro, 98500 Zacatecas, Zac.', '', 'https://www.dentaldeloro.com/copia-de-educacion-dental-1', { h: { ...LV([9, 19]), 6: [9, 19] } }),
+      lugar('dentikc', 'DentiKC', 'Rocallosas 101, Lomas del Campestre, Zacatecas, Zac.', '+52 492 584 5895', '', { h: { ...LV([9, 20]), 6: [9, 15] } }),
+      lugar('hue-dental-group', 'Hue Dental Group', 'Av. H. Colegio Militar Ote. 102-A, Centro, 98600 Guadalupe, Zac.', '+52 492 166 1787', '', { h: { ...LV([10, 20]), 6: [10, 14] } }),
+      lugar('dentale-gpe-zac', 'Dentale', 'Av. José María Rodríguez 110, Centro, 98600 Guadalupe, Zac.', '+52 492 174 1502', '', { h: { ...LV([10, 19]), 6: [10, 14] } }),
+      lugar('dental-g-zac', 'Dental G', 'Av. 5 de Mayo #39, int. 7, Lomas del Consuelo, Guadalupe, Zac.', '+52 492 172 9312', '', { h: { ...LV([[9.5, 14], [16, 20]]), 6: [10, 15] } }),
+      lugar('acosta-dental', 'Acosta Clínica Dental', 'Real de Minas 118, Progreso, Guadalupe, Zac.', '+52 492 922 4955', '', { h: { ...LV([9, 18]), 6: [9, 14] } }),
     ],
   },
 ];
