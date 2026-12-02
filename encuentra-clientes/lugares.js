@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-01: San José del Cabo, Durango y Zacatecas/Guadalupe.
+// Lote del 2026-12-02: Tepic, Colima e Irapuato.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -39,38 +39,39 @@ const lugar = (id, nombre, direccion, tel, web, extra = {}) => ({
 const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 module.exports = [
   {
-    textQuery: 'dentista en San José del Cabo, Los Cabos, Baja California Sur',
+    textQuery: 'dentista en Tepic Centro, Tepic, Nayarit',
     places: [
-      lugar('denti-plus-cabo', 'Denti Plus', 'Paseo del Pescador 812, Chula Vista, San José del Cabo, B.C.S.', '+52 624 146 9626', 'https://www.dentiplus.com.mx/', { h: { ...LV([9, 19]), 6: [9, 14] } }),
-      lugar('consultorio-dental-san-jose', 'Consultorio Dental San José', 'Francisco Fisher Maurino 1602, Vista Hermosa, San José del Cabo, B.C.S.', '+52 624 688 7475', '', { h: { ...LV([17, 19]), 6: [10, 14] } }),
-      lugar('cabo-dental-clinic-garcia', 'Cabo Dental Clinic · Dr. José Antonio García', 'Calle Benito Juárez 1717, local 1, Centro, San José del Cabo, B.C.S.', '+52 624 146 9625', '', { h: { ...LV([9, 17]), 6: [9, 13] } }),
-      lugar('dental-clinic-cio-cabo', 'Dental Clinic CIO', 'Paseo de los Marinos 1023, Mauricio Castro, San José del Cabo, B.C.S.', '+52 624 105 2991', '', { h: { ...LV([10, 20]), 6: [10, 20] } }),
-      lugar('madrid-dental', 'Madrid Dental', 'Malvarrosa 420, Magisterial, San José del Cabo, B.C.S.', '+52 624 129 0092', ''),
-      lugar('angels-touch-dental', 'Angels Touch Dental Clinic', 'San José del Cabo, B.C.S.', '+52 624 142 2459', ''),
-      lugar('dental-misiones', 'Clínica Dental Misiones', 'San José del Cabo, B.C.S.', '+52 624 142 5200', ''),
-      lugar('dental-kids-los-cabos', 'Dental Kids Los Cabos', 'San José del Cabo, B.C.S.', '+52 624 142 0002', ''),
+      lugar('dental-catedral-tepic', 'Clínica Dental Catedral', 'Morelos Ote. 72, Centro, Tepic, Nay.', '+52 311 212 5490', 'https://www.clinicadentalcatedral.com/', { h: { ...LV([8, 19.5]), 6: [8, 19.5] } }),
+      lugar('fabela-grupo-medico', 'Fabela Grupo Médico · Dentistas', 'Calle Lerdo 162, Centro, Tepic, Nay.', '+52 311 212 2493', 'https://www.fabelagrupomedico.com/dentistas', { h: { ...LV([7, 19]), 6: [7, 19], 0: [8, 14] } }),
+      lugar('dental-niich', 'Dental-Niich', 'Av. Benito Juárez 164, Centro, Tepic, Nay.', '+52 311 210 1906', ''),
+      lugar('boquitas-sanas-tepic', 'Consultorio Dental "Boquitas Sanas"', 'Calle San Luis Norte 20, Centro, Tepic, Nay.', '+52 311 131 6762', ''),
+      lugar('oraldent-tepic', 'Oraldent Tepic', 'Av. Universidad 134, int. 3, Ciudad del Valle, Tepic, Nay.', '+52 311 160 7388', 'https://oraldent.com.mx/contacto-1'),
+      lugar('hs-dental-center', 'Health & Smile Dental Center', 'Plaza Manglar, Los Fresnos Oriente, Tepic, Nay.', '+52 311 269 7923', 'https://hsdentalcenter.com/', { h: LV([[9, 14], [16, 20]]) }),
+      lugar('odontologia-integral-tepic', 'Odontología Integral Tepic', 'P.º de Hamburgo 42a, Ciudad del Valle, Tepic, Nay.', '+52 311 126 0093', '', { h: { ...LV([9, 20]), 6: [8, 15] } }),
     ],
   },
   {
-    textQuery: 'dentista en Durango Centro, Durango, Durango',
+    textQuery: 'dentista en Colima Centro, Colima, Colima',
     places: [
-      lugar('ce-clinica-dental', 'Ce Clínica Dental', 'Paloma 109, Zona Centro, 34000 Durango, Dgo.', '+52 618 169 4244', ''),
-      lugar('dental-center-durango', 'Dental Center Durango', 'Av. Durango 805, El Milagro, 34138 Durango, Dgo.', '+52 618 108 5945', '', { h: { ...LV([11, 20]), 6: [9, 16.5] } }),
-      lugar('centro-dental-durango', 'Centro Dental Durango', 'Durango, Dgo.', '+52 618 284 2669', 'https://www.facebook.com/people/Centro-Dental-Durango/100064280131605/'),
-      lugar('orthocenter-durango', 'Orthocenter', 'Victoria de Durango, Dgo.', '+52 618 818 1316', 'https://agendapro.com/mp/mx/pl/orthocenter/126537', { h: { ...LV([16, 20]), 6: [9.5, 14] } }),
-      lugar('mi-dentista-durango', 'Mi Dentista', 'Francisco Villa 200, int. 8, Glorieta, Durango, Dgo.', '+52 618 688 4631', 'https://agendapro.com/mp/mx/pl/mi-dentista/126540', { h: { ...LV([10, 20]), 6: [10, 20] } }),
-      lugar('dra-esperanza-ruano', 'Dra. Esperanza Ruano Corral · Endodoncia', 'Durango, Dgo.', '+52 618 811 3317', 'https://www.endodoncistadraruano.com/'),
+      lugar('herrera-odontologia', 'Herrera Odontología', 'Vicente Guerrero 165, cons. 2, Centro, Colima, Col.', '+52 312 313 5999', ''),
+      lugar('dr-gabriel-tintos', 'Dr. Gabriel Tintos González', 'Vicente Guerrero 187 int. A, Centro, Colima, Col.', '+52 312 312 7636', '', { h: { ...LV([16, 20]), 6: [10, 14] } }),
+      lugar('umc-consultorio-dental', 'UMC Consultorio Dental', 'Ignacio Zaragoza 347-C, Centro, Colima, Col.', '+52 312 137 6371', ''),
+      lugar('natural-dental-colima', 'Natural Dental', 'Av. Veinte de Noviembre 81-1, cons. 2, Centro, Colima, Col.', '+52 312 160 1765', ''),
+      lugar('dental-corona-colima', 'Consultorio Dental Corona', 'Av. San Fernando 548, Centro, Colima, Col.', '+52 312 120 9367', ''),
+      lugar('jolly-dent', 'Jolly Dent', 'Alfonso Reyes 52, San Carlos, Colima, Col.', '+52 312 360 2950', ''),
+      lugar('colima-dental-center', 'Colima Dental Center', 'Villa de Álvarez, Col.', '+52 312 311 3767', 'https://www.colimadentalcenter.com/', { h: LV([10, 20]) }),
     ],
   },
   {
-    textQuery: 'dentista en Zacatecas Centro, Zacatecas, Zacatecas',
+    textQuery: 'dentista en Irapuato Centro, Irapuato, Guanajuato',
     places: [
-      lugar('dental-del-oro', 'Dental del Oro', 'Tránsito Norte 202B, Centro, 98500 Zacatecas, Zac.', '', 'https://www.dentaldeloro.com/copia-de-educacion-dental-1', { h: { ...LV([9, 19]), 6: [9, 19] } }),
-      lugar('dentikc', 'DentiKC', 'Rocallosas 101, Lomas del Campestre, Zacatecas, Zac.', '+52 492 584 5895', '', { h: { ...LV([9, 20]), 6: [9, 15] } }),
-      lugar('hue-dental-group', 'Hue Dental Group', 'Av. H. Colegio Militar Ote. 102-A, Centro, 98600 Guadalupe, Zac.', '+52 492 166 1787', '', { h: { ...LV([10, 20]), 6: [10, 14] } }),
-      lugar('dentale-gpe-zac', 'Dentale', 'Av. José María Rodríguez 110, Centro, 98600 Guadalupe, Zac.', '+52 492 174 1502', '', { h: { ...LV([10, 19]), 6: [10, 14] } }),
-      lugar('dental-g-zac', 'Dental G', 'Av. 5 de Mayo #39, int. 7, Lomas del Consuelo, Guadalupe, Zac.', '+52 492 172 9312', '', { h: { ...LV([[9.5, 14], [16, 20]]), 6: [10, 15] } }),
-      lugar('acosta-dental', 'Acosta Clínica Dental', 'Real de Minas 118, Progreso, Guadalupe, Zac.', '+52 492 922 4955', '', { h: { ...LV([9, 18]), 6: [9, 14] } }),
+      lugar('dental-central-irapuato', 'Clínica Dental Central', 'Av. Primero de Mayo 191, Centro, Irapuato, Gto.', '+52 462 627 1436', 'https://www.clinicadentalcentral.com/', { h: { ...LV([9, 19]), 6: [9, 16], 0: [10, 13] } }),
+      lugar('dental-care-irapuato', 'Clínica Dental Care', 'Av. Estrella 390, Las Plazas, 36620 Irapuato, Gto.', '+52 462 624 3203', '', { h: { ...LV([9, 20]), 6: [9, 14] } }),
+      lugar('blinken-irapuato', 'Blinken Irapuato Consultorio Dental', 'Blvd. Díaz Ordaz 1370, Jardines de Irapuato, Irapuato, Gto.', '+52 462 170 5620', '', { h: { ...LV([10, 18]), 6: [10, 14] } }),
+      lugar('dental-solutions-irapuato', 'Dental Solutions Irapuato', 'Pino 174, Jardines de Irapuato, 36660 Irapuato, Gto.', '+52 462 125 2654', 'https://dentalsolutionsirapuato.com/'),
+      lugar('dra-anett-perez', 'Dra. Anett Viridiana Pérez Rivera · Odontología', 'Acacias 1813, cons. 201, Gámez, 36650 Irapuato, Gto.', '+52 462 103 0161', 'https://www.draanettodontologia.com/', { h: { ...LV([[10, 13.5], [17, 19.5]]), 6: [10, 13] } }),
+      lugar('dentala-irapuato', 'Clínica Dentalá Irapuato', 'Dr. Javier Castellanos Coutiño 516, San Pedro, 36520 Irapuato, Gto.', '+52 462 509 0638', ''),
+      lugar('alma-mater-irapuato', 'Clínica Dental Alma Mater', 'Blvd. La Esperanza 243, 36570 Irapuato, Gto.', '+52 462 626 0683', '', { h: { ...LV([[10, 14], [16.5, 20]]), 6: [10, 14] } }),
     ],
   },
 ];

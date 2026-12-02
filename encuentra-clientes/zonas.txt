@@ -73,10 +73,10 @@ La Paz Centro, La Paz, Baja California Sur
 San José del Cabo, Los Cabos, Baja California Sur
 Durango Centro, Durango, Durango
 Zacatecas Centro, Zacatecas, Zacatecas
-# PENDIENTES
 Tepic Centro, Tepic, Nayarit
 Colima Centro, Colima, Colima
 Irapuato Centro, Irapuato, Guanajuato
+# PENDIENTES
 Celaya Centro, Celaya, Guanajuato
 Uruapan Centro, Uruapan, Michoacán
 Campeche Centro, Campeche, Campeche

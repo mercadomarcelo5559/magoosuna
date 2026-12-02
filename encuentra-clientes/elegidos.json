@@ -1,162 +1,162 @@
 [
   {
-    "id": "yixw1owv1hbm",
+    "id": "sgbfrlg6mrir",
     "nota": 6,
-    "nombre": "Acosta Clínica Dental",
+    "nombre": "Blinken Irapuato Consultorio Dental",
     "motivo": "Cierra 18:00 y sábado 14:00; sin web ni agenda en línea.",
     "senales": "Cierra 18:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "95ndahrx0yqf",
+    "id": "bkurkmxh5664",
     "nota": 6,
-    "nombre": "Cabo Dental Clinic · Dr. José Antonio García",
-    "motivo": "Cierra 17:00 y sábado 13:00; sin web ni agenda en línea.",
-    "senales": "Cierra 17:00 · Sin web",
+    "nombre": "Health & Smile Dental Center",
+    "motivo": "Anuncia urgencias pero cierra de 14:00 a 16:00 y no abre fines de semana; agenda por WhatsApp.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "vivd8puhs8sz",
+    "id": "zvo2vz7eumw9",
     "nota": 6,
-    "nombre": "Consultorio Dental San José",
-    "motivo": "Entre semana solo abre de 17:00 a 19:00; sin web ni agenda en línea.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "9om9drujitxx",
-    "nota": 6,
-    "nombre": "Dentale",
-    "motivo": "Cierra 19:00 y sábado 14:00; sin web ni agenda en línea.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "m3fgdfpddaet",
-    "nota": 6,
-    "nombre": "Dental G",
-    "motivo": "Cierra de 14:00 a 16:00 y sábado 15:00; sin web ni agenda en línea.",
+    "nombre": "Clínica Dental Alma Mater",
+    "motivo": "Cierra de 14:00 a 16:30 y sábado 14:00; sin web ni agenda en línea.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "kk9go5doxo93",
-    "nota": 5,
-    "nombre": "Denti Plus",
-    "motivo": "Agenda y WhatsApp en su web, sin chat que conteste solo; sábado cierra 14:00.",
-    "senales": "Cierra 19:00 · Sin chat en la web · Agenda en línea",
-    "evidencia": ""
-  },
-  {
-    "id": "iycust7idd2r",
-    "nota": 5,
-    "nombre": "Dental Center Durango",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 16:30.",
+    "id": "uj6wfn0o9i1h",
+    "nota": 6,
+    "nombre": "Dr. Gabriel Tintos González",
+    "motivo": "Entre semana solo abre de 16:00 a 20:00; sin web ni agenda en línea.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "xcvl3ta118uf",
+    "id": "paho8zds6s5l",
     "nota": 5,
-    "nombre": "Dental Clinic CIO",
-    "motivo": "Sin web ni agenda en línea; cierra 20:00.",
-    "senales": "Cierra 20:00 · Sin web",
+    "nombre": "Clínica Dental Catedral",
+    "motivo": "Agenda con formulario en su web, sin chat ni WhatsApp; domingo solo con cita.",
+    "senales": "Cierra 19:30 · Sin chat en la web · Agenda en línea",
     "evidencia": ""
   },
   {
-    "id": "yk4kqix4kjis",
+    "id": "ok9qjrswrh9p",
     "nota": 5,
-    "nombre": "DentiKC",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
-    "senales": "Cierra 20:00 · Sin web",
+    "nombre": "Dra. Anett Viridiana Pérez Rivera · Odontología",
+    "motivo": "Cierra de 13:30 a 17:00; agenda por WhatsApp en su web.",
+    "senales": "Cierra 19:30 · Sin chat en la web · Agenda en línea",
     "evidencia": ""
   },
   {
-    "id": "0u0n5rgqs6dp",
+    "id": "catqho8ftkqy",
     "nota": 5,
-    "nombre": "Dra. Esperanza Ruano Corral · Endodoncia",
-    "motivo": "Endodoncista; agenda y WhatsApp en su web, sin chat que conteste solo.",
-    "senales": "Sin chat en la web · Agenda en línea",
-    "evidencia": ""
-  },
-  {
-    "id": "64v623xxndph",
-    "nota": 5,
-    "nombre": "Hue Dental Group",
+    "nombre": "Clínica Dental Care",
     "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "mc7lmr0iws1d",
+    "id": "j2b2dtoi1pdr",
     "nota": 5,
-    "nombre": "Angels Touch Dental Clinic",
+    "nombre": "Dental Solutions Irapuato",
+    "motivo": "Su web manda a agendar por llamada o WhatsApp, sin chat que conteste solo.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "auvqvobvsotq",
+    "nota": 5,
+    "nombre": "Odontología Integral Tepic",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "ptswrjpvxdcd",
+    "nota": 5,
+    "nombre": "Clínica Dentalá Irapuato",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "iobh01nyavvf",
+    "id": "dx22wnwih39x",
     "nota": 5,
-    "nombre": "Ce Clínica Dental",
+    "nombre": "Consultorio Dental \"Boquitas Sanas\"",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "wz8nvros1c5t",
+    "id": "emyeb9xnpgev",
     "nota": 5,
-    "nombre": "Centro Dental Durango",
-    "motivo": "Solo tiene Facebook, sin web ni agenda en línea.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "nd8s0ok0uoki",
-    "nota": 5,
-    "nombre": "Clínica Dental Misiones",
+    "nombre": "Consultorio Dental Corona",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "jwe0xoxx6kzq",
+    "id": "yg1tmu262x3g",
     "nota": 5,
-    "nombre": "Dental Kids Los Cabos",
-    "motivo": "Odontopediatría sin web ni agenda en línea; los papás escriben de noche.",
+    "nombre": "Dental-Niich",
+    "motivo": "Cierra de 13:00 a 15:00; sin web ni agenda en línea.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "vq3dqw9my5ja",
+    "id": "nill216ejjf7",
     "nota": 5,
-    "nombre": "Madrid Dental",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "24fyrfsn4got",
-    "nota": 4,
-    "nombre": "Dental del Oro",
-    "motivo": "Cierra 19:00; no se pudo leer su web ni hay teléfono completo.",
+    "nombre": "Fabela Grupo Médico · Dentistas",
+    "motivo": "Grupo con varios dentistas y cuatro teléfonos; no se pudo leer su web.",
     "senales": "Cierra 19:00 · No se pudo leer su web",
     "evidencia": ""
   },
   {
-    "id": "8ebz64b8npoi",
-    "nota": 3,
-    "nombre": "Mi Dentista",
-    "motivo": "Ya agenda en línea con AgendaPro.",
-    "senales": "Cierra 20:00 · No se pudo leer su web · Agenda en línea",
+    "id": "1dmbvf9in0at",
+    "nota": 5,
+    "nombre": "Herrera Odontología",
+    "motivo": "Cierra de 14:00 a 16:00; sin web ni agenda en línea.",
+    "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "buyltw59kw7u",
-    "nota": 3,
-    "nombre": "Orthocenter",
-    "motivo": "Ya agenda en línea con AgendaPro.",
-    "senales": "Cierra 20:00 · No se pudo leer su web · Agenda en línea",
+    "id": "cdxwuwjy33l2",
+    "nota": 5,
+    "nombre": "Jolly Dent",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "empvo8oatika",
+    "nota": 5,
+    "nombre": "Natural Dental",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "yvieqy7pt5x4",
+    "nota": 5,
+    "nombre": "UMC Consultorio Dental",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "ro5u9imxbqpg",
+    "nota": 4,
+    "nombre": "Clínica Dental Central",
+    "motivo": "Agenda y WhatsApp en su web; frente a la central de autobuses.",
+    "senales": "Cierra 19:00 · Sin chat en la web · Agenda en línea",
+    "evidencia": ""
+  },
+  {
+    "id": "sv20t0o0uwlq",
+    "nota": 4,
+    "nombre": "Colima Dental Center",
+    "motivo": "Agenda y WhatsApp en su web, sin chat que conteste solo.",
+    "senales": "Cierra 20:00 · Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
 ]
