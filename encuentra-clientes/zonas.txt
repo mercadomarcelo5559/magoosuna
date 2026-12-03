@@ -76,10 +76,10 @@ Zacatecas Centro, Zacatecas, Zacatecas
 Tepic Centro, Tepic, Nayarit
 Colima Centro, Colima, Colima
 Irapuato Centro, Irapuato, Guanajuato
-# PENDIENTES
 Celaya Centro, Celaya, Guanajuato
 Uruapan Centro, Uruapan, Michoacán
 Campeche Centro, Campeche, Campeche
+# PENDIENTES
 Chetumal Centro, Chetumal, Quintana Roo
 Tlaxcala Centro, Tlaxcala, Tlaxcala
 Cholula, San Andrés Cholula, Puebla

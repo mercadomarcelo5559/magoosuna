@@ -2,18 +2,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Agenda con formulario en su web, sin chat ni WhatsApp; domingo solo con cita.",
-      "evidencia": "",
-      "servicios": [
-        "Endodoncia",
-        "Ortodoncia"
-      ]
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Grupo con varios dentistas y cuatro teléfonos; no se pudo leer su web.",
+      "motivo": "Horario distinto cada día y cierra domingo; sin web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -21,7 +10,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Cierra de 13:00 a 15:00; sin web ni agenda en línea.",
+      "motivo": "Sin web ni agenda en línea; sábado cierra 16:00.",
       "evidencia": "",
       "servicios": []
     }
@@ -30,38 +19,6 @@
     "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Tiene teléfono y WhatsApp aparte; no se pudo leer su web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Anuncia urgencias pero cierra de 14:00 a 16:00 y no abre fines de semana; agenda por WhatsApp.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Cierra de 14:00 a 16:00; sin web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -76,48 +33,8 @@
   },
   {
     "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Agenda y WhatsApp en su web, sin chat que conteste solo.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Agenda y WhatsApp en su web; frente a la central de autobuses.",
+      "nota": 6,
+      "motivo": "Cierra de 14:00 a 16:00 y sábado 15:00; sin web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -132,24 +49,8 @@
   },
   {
     "output": {
-      "nota": 6,
-      "motivo": "Cierra 18:00 y sábado 14:00; sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
       "nota": 5,
-      "motivo": "Su web manda a agendar por llamada o WhatsApp, sin chat que conteste solo.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Cierra de 13:30 a 17:00; agenda por WhatsApp en su web.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
@@ -164,8 +65,91 @@
   },
   {
     "output": {
-      "nota": 6,
-      "motivo": "Cierra de 14:00 a 16:30 y sábado 14:00; sin web ni agenda en línea.",
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Cierra domingo; sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Ortodoncista; agenda por teléfono y WhatsApp en su web, sin chat que conteste solo.",
+      "evidencia": "",
+      "servicios": [
+        "Ortodoncia",
+        "Ortopedia"
+      ]
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Su página no tiene agenda en línea ni botón de WhatsApp.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Abre todos los días; no se pudo leer su web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Cierra 19:00 y domingo; sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Especialistas en el Centro Histórico sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Atiende con cita previa y no tiene web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
