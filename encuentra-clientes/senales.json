@@ -1,116 +1,80 @@
 [
   {
-    "nombre": "Clínica Dental Montalván",
+    "nombre": "Clínica Dental Dentizion",
     "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Montalván\nDirección: Guillermo Prieto 603, Alameda, Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dentfam",
-    "preNota": 2,
     "senales": "Cierra 20:00 · Sin web",
-    "contexto": "Negocio: Dentfam\nDirección: Guillermo Prieto 738, Los Veinte, Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 9:00–16:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica Dental Dentizion\nDirección: San Salvador 398, entre Génova y Milán, Col. Italia, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: lunes: 12:00–20:00 · martes: 12:00–20:00 · miércoles: 12:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–15:00 · sábado: Cerrado · domingo: 9:00–20:00\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental Celaya Santa María",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Celaya Santa María\nDirección: Hermenegildo Galeana 557, Centro, Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Bite Dental Celaya",
+    "nombre": "Dental Life Chetumal",
     "preNota": 2,
-    "senales": "Cierra 20:00 · Sin web",
-    "contexto": "Negocio: Bite Dental Celaya\nDirección: Ferrocarril Central 706, Los Laureles, Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: lunes: 16:00–20:00 · martes: 16:00–20:00 · miércoles: 16:00–20:00 · jueves: 16:00–20:00 · viernes: 16:00–20:00 · sábado: 9:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "senales": "Cierra 20:30 · Sin web",
+    "contexto": "Negocio: Dental Life Chetumal\nDirección: Calle Curazao, Caribe, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–20:30 · martes: 10:00–20:30 · miércoles: 10:00–20:30 · jueves: 10:00–20:30 · viernes: 10:00–20:30 · sábado: 9:00–15:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental CIO",
-    "preNota": 3,
-    "senales": "Cierra 19:30 · Sin web",
-    "contexto": "Negocio: Clínica Dental CIO\nDirección: Av. México 904, La Misión, Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–14:00, 16:00–19:30 · martes: 10:00–14:00, 16:00–19:30 · miércoles: 10:00–14:00, 16:00–19:30 · jueves: 10:00–14:00, 16:00–19:30 · viernes: 10:00–14:00, 16:00–19:30 · sábado: 10:00–15:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Odontomedi-k",
-    "preNota": 2,
-    "senales": "Cierra 20:00 · Sin web",
-    "contexto": "Negocio: Odontomedi-k\nDirección: Av. México 1103, La Misión, Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 10:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica Dental Integradent",
+    "nombre": "Clínica Dental (Av. Sicilia)",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Integradent\nDirección: Av. de los Fresnos 420, Jardines de Celaya 2a Secc., Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica Dental (Av. Sicilia)\nDirección: Av. Sicilia 246, Col. Italia, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental CIO Girasoles",
+    "nombre": "Clínica Médico-Dental Zaragoza",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental CIO Girasoles\nDirección: Rubén M. Campos 126, Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica Médico-Dental Zaragoza\nDirección: Av. Ignacio Zaragoza 211, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Consultorio Dental Dra. Gabriela Jiménez Noyola",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Consultorio Dental Dra. Gabriela Jiménez Noyola\nDirección: Segundo Anillo Poniente 4, Celaya, Gto.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica Dental Tus Dentistas Cristo Rey",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Tus Dentistas Cristo Rey\nDirección: C. Acapulco 8, Morelos, Uruapan, Mich.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Consultorio Dental de Ortodoncia · Dr. Isaac López Arceo",
-    "preNota": 3,
-    "senales": "Cierra 20:00 · Sin chat en la web · Agenda en línea",
-    "contexto": "Negocio: Consultorio Dental de Ortodoncia · Dr. Isaac López Arceo\nDirección: Calle Hilanderos 94, La Magdalena, Uruapan, Mich.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 9:00–14:00 · domingo: Cerrado\nWeb: https://www.ortodonciauruapan.com/\nChat o bot en la web: no se encontró\nAgenda en línea: sí\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDentista y ortodoncia en Uruapan - Consultorio Dental de Ortodoncia Inicio Técnica Autoligante C.C. O. y Damon. Galería Contacto 452-524-2605 WhatsApp Dentista especializado en ortodoncia y ortopedia en Uruapan, Michoacán 452-524-2605 Dr. Isaac Antonio López Arceo, dentista con especialidad en Ortodoncia y Ortopedia Como cirujano dentista especialista en ortodoncia y ortopedia maxilar, el Dr. Isaac Antonio López Arceo atiende en el Consultorio Dental de Ortodoncia enfermedades de la articulación de la mandíbula. Cuida la salud bucal en general. Cuenta con estudios en UNAM, AOMEI, UMSNH (Universidad Michoacana de San Nicolás de Hidalgo) U OF PENN (Universidad de Pensilvania) CNO (Consejo Nacional de Ortodoncia) CMO (Colegio Mexicano de Ortodoncia). El Dr. Isaac Antonio López Arceo es un dentista que brinda servicio a niños de ocho años en adelante y a personas mayores. Ofrece comodidad, tratamientos especializados y calidad en los resultados. Visite al Dr. Isaac Antonio López Arceo, dentista con los tratamientos más vanguardistas de ortodoncia, prótesis y rehabilitación. Llámelo al teléfono: 452-524-2605 452-526-3653 o contáctelo por correo electrónico. drisaaclopezarceo@gmail.com Técnica autoligante C. C. O. y Damon. Desde el inicio del siglo pasado fueron desarrollados los sistemas de aparatos para mover dientes (ortodoncia), utilizando para ello alambres y brackets, así como elementos para fijarlos. Los dientes se mueven básicamente por 3 elementos: 1.- El bracket: Es el elemento que indica cómo deberá de ir el diente (afuera, adentro, inclinado hacia afuera, inclinado hacia adentro, inclinado hacia adelante, inclinado hacia atrás, rotado o girado hacia adentro, rotado o girado hacia afuera), dependiendo de la técnica o autor de la misma. 2.- Los arcos: Éstos actúan como los elementos que realizan activamente el movimiento de los dientes, dirigidos por los brackets (como lo vimos en el párrafo anterior) al actuar como verdaderos resortes. 3.- Las ligaduras y clips o compuertas: Son elementos que unen a los brackets con los arcos, permitiendo que funcione el sistema. Por todo esto, el principal avance en la terapéutica ortodóntica moderna es el uso de Brackets con tecnología autoligantes o de autoligado. Los cuales, al integrar una compuerta o clip, no requieren de las ligaduras, permitiendo un tratamiento de baja o ninguna fricción al arco. Resultan más efectivos y con menos dolor, bacterias y mal olor. Como ya se dijo, estos brackets tienen una compuert"
-  },
-  {
-    "nombre": "Dental Clínic Odontología Integral",
-    "preNota": 2,
-    "senales": "Cierra 20:00 · Sin chat en la web",
-    "contexto": "Negocio: Dental Clínic Odontología Integral\nDirección: Niños Héroes 64, esq. Guadalupe Victoria, Centro, Uruapan, Mich.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–20:00 · martes: 10:00–20:00 · miércoles: 10:00–20:00 · jueves: 10:00–20:00 · viernes: 10:00–20:00 · sábado: 10:00–20:00 · domingo: 12:00–17:00\nWeb: https://dental-clinic-odontologia-integral.ueniweb.com/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDental Clínic Odontologia Integral | Uruapan Acerca de mí Galería Facilidades Lista de Precios Servicios Ubicación Horario de apertura Contacto Compartir : Acerca de mí Galería Facilidades Lista de Precios Servicios Ubicación Horario de apertura Contacto Compartir : Dental Clínic Odontologia Integral 452 135 0340 Enviar Mensaje Oferta especial 2x1 en limpiezas dentales con ultrasonido Y blanqueamiento dental con 20% de descuento. Descripción Mejor clínica dental en Uruapan Encontrar a una buena clínica dental no es tan fácil como lo sabemos todos. En Dental Clínic Odontologia Integral somos expertos en la higiene dental y nos enorgullecemos de poner la última tecnología dental a disposición de nuestros clientes. Ofrecemos una amplia gama de servicios y un ambiente relajado, los cuáles son factores imprescindibles a la hora de cuidar a tu salud bucodental. No somos únicamente una clínica dental, sino también un equipo humano que hace que nuestros clientes se sientan a gusto. Si buscas a un dentista que te ayude a mantener tu dentadura intacta, a la misma vez que consiga que no sientas pánico al sentarte en el sillón dental, nosotros somos tu respuesta. Estamos aquí para ayudarte. ¡Ponte en contacto con nuestros dentistas de Uruapan al número celular 4521350340 y agenda tu cita hoy mismo! Limpieza dental profesional ¿Te pones nervioso cada vez que vas al dentista? Entendemos que la odontofobia (miedo a los dentistas) es algo muy común, pero nuestro equipo, te aseguramos que es experto en hacerte sentir bien. Llevaremos todos los trabajos a tu ritmo y te explicaremos cada tratamiento en su totalidad. Ten la seguridad de que tanto tú como tus dientes están en buenas manos con nosotros. Mantener los dientes blancos y sanos es fácil Sabemos que te cepillas los dientes dos veces al día y utilizas hilo dental, cuando te acuerdas, pero ¿con qué frecuencia piensas en tu salud bucal? Muchos de nosotros creemos que nuestros dientes están bien hasta que surge un problema nos duele nos molesta a no nos deja dor MIR el dolor tan fuerte ocacionado por dejar pasar una simple caries. En Dental Clínic Odontologia Integral tenemos un enfoque diferente a una clínica dental tradicional, animando a nuestros clientes a tomar medidas preventivas siempre que puedan para ayudar a mantener una dentadura sana entre visitas. Nuestro amable y profesional personal, estará siempre a tu disposición para aconsejarte sobre tus hábitos diarios. Galería Facilidades Bueno para niños Sólo con re"
-  },
-  {
-    "nombre": "Dentalia Especialidades Odontológicas",
-    "preNota": 3,
-    "senales": "Cierra 19:00 · Sin chat en la web",
-    "contexto": "Negocio: Dentalia Especialidades Odontológicas\nDirección: Esq. con Morelos, local 2, Centro, Uruapan, Mich.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–19:00 · martes: 9:00–19:00 · miércoles: 9:00–19:00 · jueves: 9:00–19:00 · viernes: 9:00–19:00 · sábado: 9:00–19:00 · domingo: 9:00–16:00\nWeb: https://dentaliauruapanespecialidadesodontologicas-com.ueniweb.com/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDentalia Especialidades Odontológicas Uruapan | Uruapan Acerca de mí Facilidades Clínica dental Ubicación Horario de apertura Contacto Compartir : Acerca de mí Facilidades Clínica dental Ubicación Horario de apertura Contacto Compartir : Dentalia Especialidades Odontológicas Uruapan 452 688 4239 Enviar Mensaje SOLO POR APERTURA ORTODONCIA En tu pago inicial, 50 % de descuento Descripción Mejor clínica dental en URUAPAN MICH. Desde que abrió sus puertas a los pacientes en el año 2019, Dentalia ESPECIALIDADES DENTALES URUAPAN se ha convertido en una Clínica dental líder en Uruapan. La satisfacción de los pacientes es una prioridad de la clínica que siempre garantiza los servicios médicos para cuidar la salud de todos ellos. Visite la clínica y descubra los servicios que ofrece para usted o sus seres queridos. ¡Ponte en contacto con nuestros dentistas de Uruapan en +524526884239 hoy mismo! Limpieza dental profesional ¿Te pones nervioso cada vez que vas al dentista? Entendemos que la odontofobia (miedo a los dentistas) es algo muy común, pero nuestro equipo, te aseguramos que es experto en hacerte sentir bien. Llevaremos todos los trabajos a tu ritmo y te explicaremos cada tratamiento en su totalidad. Ten la seguridad de que tanto tú como tus dientes están en buenas manos con nosotros. Mantener los dientes blancos es fácil Sabemos que te cepillas los dientes dos veces al día y utilizas hilo dental, cuando te acuerdas, pero ¿con qué frecuencia piensas en tu salud bucal? Muchos de nosotros creemos que nuestros dientes están bien hasta que surge un problema. En Dentalia Especialidades Odontológicas Uruapan tenemos un enfoque diferente a una clínica dental tradicional, animando a nuestros clientes a tomar medidas preventivas siempre que puedan para ayudar a mantener una dentadura sana entre visitas. Nuestro amable y profesional personal, estará siempre a tu disposición para aconsejarte sobre tus hábitos diarios. Facilidades Bueno para niños Se aceptan tarjetas de crédito y débito Wifi en las instalaciones Clínica dental Todos los servicios Todos los servicios Servicios Servicios Ortondoncia Cirugía Endoncias Prótesis Implantología Ortopedia maxilar Enviar Mensaje Se enviará un email al negocio Cuéntame sobre tu solicitud Tu nombre Tu email Número de teléfono Al avanzar, estoy de acuerdo con los Términos y Condiciones y la Política de Privacidad y Cookies de UENI, y cualesquiera términos y condiciones aplicables de Dentalia Especialidades Odontológicas Uruapan. Est"
-  },
-  {
-    "nombre": "Centro Dental Constitución",
+    "nombre": "Odontología Especializada Chetumal",
     "preNota": 3,
     "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Centro Dental Constitución\nDirección: 28 de Abril 3, San Francisco, Uruapan, Mich.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–19:00 · martes: 9:00–19:00 · miércoles: 9:00–19:00 · jueves: 9:00–19:00 · viernes: 9:00–19:00 · sábado: 9:00–19:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Odontología Especializada Chetumal\nDirección: Av. Javier Rojo Gómez 428, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: lunes: 16:00–19:00 · martes: 16:00–19:00 · miércoles: 16:00–19:00 · jueves: 16:00–19:00 · viernes: 16:00–19:00 · sábado: 10:00–15:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental Barragán",
+    "nombre": "Clínica Dental Integral Cosmética",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Barragán\nDirección: Gildardo Magaña 1201, Revolución, Uruapan, Mich.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica Dental Integral Cosmética\nDirección: Carretera Ocotlán 34, Centro, 90102 Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Centro Odontológico Especializado de Campeche",
+    "nombre": "DentAl Tlaxcala Centro",
     "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Centro Odontológico Especializado de Campeche\nDirección: Calle 57 #32, entre 12 y 14, Centro Histórico, Campeche, Camp.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "senales": "Cierra 20:00 · No se pudo leer su web · Agenda en línea",
+    "contexto": "Negocio: DentAl Tlaxcala Centro\nDirección: Vicente Guerrero 13, local 2, Centro, Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: lunes: 16:00–20:00 · martes: 16:00–20:00 · miércoles: 16:00–20:00 · jueves: 16:00–20:00 · viernes: 16:00–20:00 · sábado: 16:00–20:00 · domingo: Cerrado\nWeb: https://agendapro.com/mp/mx/pl/dental-tlaxcala-centro/110822 (no se pudo leer)\nChat o bot en la web: no se sabe\nAgenda en línea: sí\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Dr. José Dolores Argüelles",
+    "nombre": "Centro de Atención Especializada en Odontología",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Dr. José Dolores Argüelles\nDirección: Calle 61, Zona Centro, Campeche, Camp.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Centro de Atención Especializada en Odontología\nDirección: Av. Miguel de Lardizábal y Uribe 25, Centro, Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental Campeche",
+    "nombre": "Clínica de Endodoncia · Especialidades Odontológicas",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Campeche\nDirección: Av. Justo Sierra Méndez 401, Campeche, Camp.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica de Endodoncia · Especialidades Odontológicas\nDirección: Primera de Guridi y Alcocer 42, Centro, Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Dental Mas · Clínica Dental",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Dental Mas · Clínica Dental\nDirección: Av. Gobernadores 545, Barrio de Santa Ana, Campeche, Camp.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "nombre": "Clínica Dental en Tlaxcala",
+    "preNota": 2,
+    "senales": "Cierra 20:00 · Sin web",
+    "contexto": "Negocio: Clínica Dental en Tlaxcala\nDirección: Justo Sierra 8a, San Gabriel Cuauhtla, 90117 Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–14:00, 16:00–20:00 · martes: 9:00–14:00, 16:00–20:00 · miércoles: 9:00–14:00, 16:00–20:00 · jueves: 9:00–14:00, 16:00–20:00 · viernes: 9:00–14:00, 16:00–20:00 · sábado: 9:00–14:00, 16:00–20:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Dental Group Puebla",
+    "preNota": 3,
+    "senales": "Cierra 19:30 · Sin web",
+    "contexto": "Negocio: Dental Group Puebla\nDirección: Antiguo Camino Real a Cholula 8713, 72160 San Bernardino Tlaxcalancingo, Pue.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–19:30 · martes: 10:00–19:30 · miércoles: 10:00–19:30 · jueves: 10:00–19:30 · viernes: 10:00–19:30 · sábado: Cerrado · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "SerenityDent",
+    "preNota": 3,
+    "senales": "Sin chat en la web · Agenda en línea · ★4.9 (181 reseñas)",
+    "contexto": "Negocio: SerenityDent\nDirección: Federal Puebla-Atlixco 5001, Plaza Anáhuac, San Andrés Cholula, Pue.\nCalificación en Google: 4.9 (181 reseñas)\nHorario: sin dato\nWeb: https://www.serenitydent.com.mx/\nChat o bot en la web: no se encontró\nAgenda en línea: sí\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDentista en Cholula | Clínica dental SerenityDent Saltar al contenido San Andrés Cholula ★★★★★ 4.9 · 208 reseñas en Google Tratamientos ▾ Prevención y diagnóstico Consulta de valoración dental Limpieza dental Estética dental Blanqueamiento dental Carillas dentales Resinas dentales Rehabilitación Coronas dentales Prótesis dental Ortodoncia Ortodoncia Endodoncia, encías y cirugía Endodoncia Periodoncia (tratamiento de encías) Cirugía oral Extracción de muela del juicio Niños Odontopediatría (dentista para niños) Dolor y urgencias Urgencias dentales Bruxismo y guarda de descanso ATM (articulación temporomandibular) Nosotros Reseñas Convenios Ubicación Contacto WhatsApp Agendar cita Clínica dental · Abierto de lunes a domingo Clínica dental en San Andrés Cholula Odontología general y de especialidad para toda la familia: limpieza, ortodoncia, endodoncia, odontopediatría, prótesis y más. Atendemos de lunes a domingo sobre la Carretera Federal Puebla–Atlixco. Agendar cita Ver tratamientos ★★★★★ 4.9 de 5 · 208 reseñas en Google Abierto hoy 09:00 a 19:00 h Tu primera visita Valoración con nuestros odontólogos Diagnóstico y plan por escrito Cotización por WhatsApp Tú decides, sin presiones Lunes a domingo Atendemos también en domingo Todo por escrito Diagnóstico y cotización por WhatsApp 16 tratamientos Especialidades en un solo lugar Convenios Beneficios para empresas ¿Cómo funciona? Así es tu primera visita 1 Valoración dental Revisión completa con nuestros odontólogos. 2 Diagnóstico personalizado Plan de tratamiento para tu caso. 3 Cotización de servicios Los tratamientos dentales que realmente necesitas. 4 Lo recibes por WhatsApp Diagnóstico, plan y cotización por escrito. 5 Tú decides Sin presiones y con toda la información. Prótesis Dental 4.9★ en Google · 208 reseñas Plaza Anáhuac · Cholula, Puebla 221 367 6937 Contáctanos por WhatsApp Prótesis Dental 4.9★ en Google · 208 reseñas Plaza Anáhuac · Cholula, Puebla 221 367 6937 Contáctanos por WhatsApp Nuestros tratamientos Todo para tu salud bucal en un solo lugar Ver los 16 tratamientos Tratamiento destacado Prótesis dental Las prótesis dentales reemplazan dientes perdidos para recuperar la masticación, el habla y la estética… Conocer más Endodoncia Conocer más Ortodoncia Conocer más Blanqueamiento dental Conocer más Limpieza dental Conocer más Cirugía oral La cirugía oral incluye extracciones y procedimientos en dientes, encías y hueso: extracciones simples y… Conocer más Odontopediatría (dentista para niños)"
+  },
+  {
+    "nombre": "WeDenth Expertos Dentales",
+    "preNota": 0,
+    "senales": "No se pudo leer su web",
+    "contexto": "Negocio: WeDenth Expertos Dentales\nDirección: Paseo Ópera 11, Adagio Townplaza, piso 2, local 117, Lomas de Angelópolis II, 72830 San Andrés Cholula, Pue.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: https://wedenth.com/ (no se pudo leer)\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   }
 ]

@@ -79,10 +79,10 @@ Irapuato Centro, Irapuato, Guanajuato
 Celaya Centro, Celaya, Guanajuato
 Uruapan Centro, Uruapan, Michoacán
 Campeche Centro, Campeche, Campeche
-# PENDIENTES
 Chetumal Centro, Chetumal, Quintana Roo
 Tlaxcala Centro, Tlaxcala, Tlaxcala
 Cholula, San Andrés Cholula, Puebla
+# PENDIENTES
 Mérida Centro, Mérida, Yucatán
 Querétaro Centro Histórico, Querétaro, Querétaro
 San Miguel de Allende Centro, San Miguel de Allende, Guanajuato
