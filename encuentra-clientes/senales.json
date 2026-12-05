@@ -1,80 +1,68 @@
 [
   {
-    "nombre": "Clínica Dental Dentizion",
-    "preNota": 1,
-    "senales": "Cierra 20:00 · Sin web",
-    "contexto": "Negocio: Clínica Dental Dentizion\nDirección: San Salvador 398, entre Génova y Milán, Col. Italia, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: lunes: 12:00–20:00 · martes: 12:00–20:00 · miércoles: 12:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–15:00 · sábado: Cerrado · domingo: 9:00–20:00\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dental Life Chetumal",
-    "preNota": 2,
-    "senales": "Cierra 20:30 · Sin web",
-    "contexto": "Negocio: Dental Life Chetumal\nDirección: Calle Curazao, Caribe, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–20:30 · martes: 10:00–20:30 · miércoles: 10:00–20:30 · jueves: 10:00–20:30 · viernes: 10:00–20:30 · sábado: 9:00–15:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica Dental (Av. Sicilia)",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental (Av. Sicilia)\nDirección: Av. Sicilia 246, Col. Italia, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica Médico-Dental Zaragoza",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Clínica Médico-Dental Zaragoza\nDirección: Av. Ignacio Zaragoza 211, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Odontología Especializada Chetumal",
-    "preNota": 3,
-    "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Odontología Especializada Chetumal\nDirección: Av. Javier Rojo Gómez 428, Chetumal, Q.R.\nCalificación en Google: sin calificación\nHorario: lunes: 16:00–19:00 · martes: 16:00–19:00 · miércoles: 16:00–19:00 · jueves: 16:00–19:00 · viernes: 16:00–19:00 · sábado: 10:00–15:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica Dental Integral Cosmética",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Integral Cosmética\nDirección: Carretera Ocotlán 34, Centro, 90102 Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "DentAl Tlaxcala Centro",
-    "preNota": 1,
-    "senales": "Cierra 20:00 · No se pudo leer su web · Agenda en línea",
-    "contexto": "Negocio: DentAl Tlaxcala Centro\nDirección: Vicente Guerrero 13, local 2, Centro, Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: lunes: 16:00–20:00 · martes: 16:00–20:00 · miércoles: 16:00–20:00 · jueves: 16:00–20:00 · viernes: 16:00–20:00 · sábado: 16:00–20:00 · domingo: Cerrado\nWeb: https://agendapro.com/mp/mx/pl/dental-tlaxcala-centro/110822 (no se pudo leer)\nChat o bot en la web: no se sabe\nAgenda en línea: sí\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Centro de Atención Especializada en Odontología",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Centro de Atención Especializada en Odontología\nDirección: Av. Miguel de Lardizábal y Uribe 25, Centro, Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica de Endodoncia · Especialidades Odontológicas",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Clínica de Endodoncia · Especialidades Odontológicas\nDirección: Primera de Guridi y Alcocer 42, Centro, Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica Dental en Tlaxcala",
-    "preNota": 2,
-    "senales": "Cierra 20:00 · Sin web",
-    "contexto": "Negocio: Clínica Dental en Tlaxcala\nDirección: Justo Sierra 8a, San Gabriel Cuauhtla, 90117 Tlaxcala, Tlax.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–14:00, 16:00–20:00 · martes: 9:00–14:00, 16:00–20:00 · miércoles: 9:00–14:00, 16:00–20:00 · jueves: 9:00–14:00, 16:00–20:00 · viernes: 9:00–14:00, 16:00–20:00 · sábado: 9:00–14:00, 16:00–20:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dental Group Puebla",
+    "nombre": "Dentiréz Consultorio Dental",
     "preNota": 3,
     "senales": "Cierra 19:30 · Sin web",
-    "contexto": "Negocio: Dental Group Puebla\nDirección: Antiguo Camino Real a Cholula 8713, 72160 San Bernardino Tlaxcalancingo, Pue.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–19:30 · martes: 10:00–19:30 · miércoles: 10:00–19:30 · jueves: 10:00–19:30 · viernes: 10:00–19:30 · sábado: Cerrado · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Dentiréz Consultorio Dental\nDirección: C. 71 450 x 48, Centro, 97000 Mérida, Yuc.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–19:30 · martes: 9:00–19:30 · miércoles: 9:00–19:30 · jueves: 9:00–19:30 · viernes: 9:00–19:30 · sábado: 8:00–17:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "SerenityDent",
+    "nombre": "Consultorio Dental Similares",
+    "preNota": 2,
+    "senales": "Cierra 19:00 · Sin web",
+    "contexto": "Negocio: Consultorio Dental Similares\nDirección: C. 58 511, Centro, 97000 Mérida, Yuc.\nCalificación en Google: sin calificación\nHorario: lunes: 9:30–19:00 · martes: 9:30–19:00 · miércoles: 9:30–19:00 · jueves: 9:30–19:00 · viernes: 9:30–19:00 · sábado: Cerrado · domingo: 10:00–14:00\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Consultorio Dental (Calle 76)",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Consultorio Dental (Calle 76)\nDirección: Calle 76 455, Centro, 97000 Mérida, Yuc.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Dentaly Clínica Dental",
+    "preNota": 2,
+    "senales": "Sin chat en la web",
+    "contexto": "Negocio: Dentaly Clínica Dental\nDirección: Calle 50 #657H x 95 y 97, Dolores Otero, 97270 Mérida, Yuc.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: https://dentaly.website/dentistaenmerida/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nOdontólogo y Consultorio Dental en Mérida | Dentaly Ir al contenido Clínica Dental Dolores Otero, Mérida Inicio Tratamientos Limpieza dental Profilaxis y limpieza profunda Blanqueamiento Estética dental Resinas dentales Empastes estéticos y caries Prótesis dental Fija, removible y total Implantes dentales Implante, pilar y corona Extracciones Valoración y cirugía dental Tercer molar Muela del juicio Guarda oclusal Bruxismo y mandíbula Especialidades Endodoncia Tratamiento de conducto Periodoncia Encías y salud periodontal Ortodoncia Alineación y mordida Odontopediatría Dentista infantil Rehabilitación Función y restauración dental Implantología Implantes con especialista Maxilofacial Cirugía oral y valoración Patología Diagnóstico de lesiones orales 🩺 ¿Tienes diabetes, hipertensión o cáncer? Pacientes con condiciones médicas → Ubicación EN Agendar Inicio Dentaly Especialidades Home Tratamientos Limpieza dental Profilaxis Blanqueamiento Estética Resinas dentales Caries Prótesis dental Rehabilitación Implantes dentales Implantología Extracciones Cirugía Tercer molar Muela del juicio Guarda oclusal Bruxismo Especialidades Endodoncia Conducto Periodoncia Encías Ortodoncia Mordida Odontopediatría Niños Rehabilitación Restauración Implantología Especialista Maxilofacial Cirugía oral Patología Lesiones orales Condiciones médicas Salud general Ubicación Cómo llegar Agendar Dentistas y especialistas · Dolores Otero Odontólogo en Mérida consultorio dental en Dolores Otero Dentaly Clínica Dental es un consultorio dental en Calle 50 #657H, colonia Dolores Otero, al sur de Mérida. Consulta desde 350 MXN con dentistas y especialistas, escaneo intraoral 3D, rayos X digitales y atención de urgencias. 600+ Opiniones en Google (4.9★) +6 años de experiencia 350 Consulta desde MXN Agendar por WhatsApp 999 960 6652 Escaneo intraoral 3D Rayos X digitales Abierto hasta 9:30 p.m. y sábados Consulta con odontólogo Valoración con diagnóstico clínico y apoyo de tecnología dental cuando el caso lo requiere. 350 MXN Precio inicial de consulta. El plan final se define después de la valoración clínica y estudios indicados. Agendar consulta Urgencia dental Dolor, fracturas, abscesos o inflamación. Limpieza dental Prevención, profilaxis y cuidado bucal. Extracciones Extracción simple desde 600 MXN. Todos los tratamientos Ortodoncia, implantes, endodoncia y más. Motivos de consulta ¿Cuándo acudir al odontólogo? Si vives o trabajas en Mérida y presentas dolor, sangrado, inflamación o una p"
+  },
+  {
+    "nombre": "DTDental",
     "preNota": 3,
-    "senales": "Sin chat en la web · Agenda en línea · ★4.9 (181 reseñas)",
-    "contexto": "Negocio: SerenityDent\nDirección: Federal Puebla-Atlixco 5001, Plaza Anáhuac, San Andrés Cholula, Pue.\nCalificación en Google: 4.9 (181 reseñas)\nHorario: sin dato\nWeb: https://www.serenitydent.com.mx/\nChat o bot en la web: no se encontró\nAgenda en línea: sí\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDentista en Cholula | Clínica dental SerenityDent Saltar al contenido San Andrés Cholula ★★★★★ 4.9 · 208 reseñas en Google Tratamientos ▾ Prevención y diagnóstico Consulta de valoración dental Limpieza dental Estética dental Blanqueamiento dental Carillas dentales Resinas dentales Rehabilitación Coronas dentales Prótesis dental Ortodoncia Ortodoncia Endodoncia, encías y cirugía Endodoncia Periodoncia (tratamiento de encías) Cirugía oral Extracción de muela del juicio Niños Odontopediatría (dentista para niños) Dolor y urgencias Urgencias dentales Bruxismo y guarda de descanso ATM (articulación temporomandibular) Nosotros Reseñas Convenios Ubicación Contacto WhatsApp Agendar cita Clínica dental · Abierto de lunes a domingo Clínica dental en San Andrés Cholula Odontología general y de especialidad para toda la familia: limpieza, ortodoncia, endodoncia, odontopediatría, prótesis y más. Atendemos de lunes a domingo sobre la Carretera Federal Puebla–Atlixco. Agendar cita Ver tratamientos ★★★★★ 4.9 de 5 · 208 reseñas en Google Abierto hoy 09:00 a 19:00 h Tu primera visita Valoración con nuestros odontólogos Diagnóstico y plan por escrito Cotización por WhatsApp Tú decides, sin presiones Lunes a domingo Atendemos también en domingo Todo por escrito Diagnóstico y cotización por WhatsApp 16 tratamientos Especialidades en un solo lugar Convenios Beneficios para empresas ¿Cómo funciona? Así es tu primera visita 1 Valoración dental Revisión completa con nuestros odontólogos. 2 Diagnóstico personalizado Plan de tratamiento para tu caso. 3 Cotización de servicios Los tratamientos dentales que realmente necesitas. 4 Lo recibes por WhatsApp Diagnóstico, plan y cotización por escrito. 5 Tú decides Sin presiones y con toda la información. Prótesis Dental 4.9★ en Google · 208 reseñas Plaza Anáhuac · Cholula, Puebla 221 367 6937 Contáctanos por WhatsApp Prótesis Dental 4.9★ en Google · 208 reseñas Plaza Anáhuac · Cholula, Puebla 221 367 6937 Contáctanos por WhatsApp Nuestros tratamientos Todo para tu salud bucal en un solo lugar Ver los 16 tratamientos Tratamiento destacado Prótesis dental Las prótesis dentales reemplazan dientes perdidos para recuperar la masticación, el habla y la estética… Conocer más Endodoncia Conocer más Ortodoncia Conocer más Blanqueamiento dental Conocer más Limpieza dental Conocer más Cirugía oral La cirugía oral incluye extracciones y procedimientos en dientes, encías y hueso: extracciones simples y… Conocer más Odontopediatría (dentista para niños)"
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "contexto": "Negocio: DTDental\nDirección: Calle 19 #201 x 34 y 34-A, Chenkú, Mérida, Yuc.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–20:00 · martes: 10:00–20:00 · miércoles: 10:00–20:00 · jueves: 10:00–20:00 · viernes: 10:00–20:00 · sábado: Cerrado · domingo: Cerrado\nWeb: https://dtdental.com.mx/citas-merida/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDentista recomendado en Mérida » Agenda una cita ahora Contacta ahora Phone Whatsapp Teléfono de atención: 999 112 8075. Llámanos o envía un whatsapp Dentista cerca de ti 2 ubicaciones cerca de ti. Tratamientos sin dolor, equipo moderno, atención inmediata Recibe pronta atención Agenda sin costo \"Con la cámara intraoral sabes que el dentista te dice la verdad. Es muy confiable ver en vivo tus dientes\" Andrea Mendoza Agente inmobiliario Razones para atenderte con nosotros Diagnóstico con cámara intraoral Limpieza Airflow sin dolor Turbina eléctrica sin ruido La anestesia más potente Materiales de calidad Dentistas certificados Opiniones de nuestros pacientes Cuida tu sonrisa desde hoy. Contáctanos Agendar cita gratuita Llamar ahora Diagnóstico con cámara intraoral El diagnóstico con cámara intraoral nos permite detectar problemas dentales antes de que causen molestias y te permite entender mejor las recomendaciones de tu dentista y la importancia del tratamiento Silencio!!! Nuestro moderno equipo dental es eléctrico, es silencioso. Elimina el molesto ruido de los antiguos taladros de aire Además mejora la eliminación de caries y evita malestar después de los tratamientos Limpieza ultrasónica LED + Airflow La limpieza dental LED elimina sarro, sangrado en las encías, manchas y mal aliento en una sola cita La limpieza Airflow elimina la placa entre los dientes y en la encía. Evita el dolor por lo que es ideal para pacientes con sensibilidad ¿Por qué tenderte con nosotros? Acude con profesionales certificados Odontología sin ruido Equipo moderno que elimina el molesto ruido de los taladros comunes Diagnóstico confiable Gracias a la camara intraoral puedes ver en vivo el estado de tus dientes Materiales de calidad Utilizamos las mejores marcas comerciales aprobadas por la FDA para garantizar resultados satisfactorios ¿Cómo llegar? Dirección de clínica dental. Estamos en calle 19 Número 201 por 34 y 34-A Residencial del norte Chenkú. Mérida, Yucatán, México Calle 5 G número 311 por 20 y 22 Juan Pablo II. Mérida, Yucatán De lunes a viernes de 10AM – 8PM Sábados de 10AM – 3PM 999 112 8075 Todos los tratamientos dentales en un solo lugar Eliminación de caries Limpieza dental ultrasónica Extracción dental Cirugía de muelas del juicio Ortodoncia y brackets Endodoncias Dentista para niños Aplicación de flúor Puentes dentales Prótesis y placas removibles Coronas de alta estética Radiografías periapicales Guardas oclusales Carillas estéticas Carillas directas Pulpectomí"
   },
   {
-    "nombre": "WeDenth Expertos Dentales",
-    "preNota": 0,
-    "senales": "No se pudo leer su web",
-    "contexto": "Negocio: WeDenth Expertos Dentales\nDirección: Paseo Ópera 11, Adagio Townplaza, piso 2, local 117, Lomas de Angelópolis II, 72830 San Andrés Cholula, Pue.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: https://wedenth.com/ (no se pudo leer)\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "nombre": "Dental Hub",
+    "preNota": 3,
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "contexto": "Negocio: Dental Hub\nDirección: Privada Ignacio Zaragoza 16, Hospital H+, Torre 3, piso 8, cons. 813, Centro, Querétaro, Qro.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 10:00–16:00 · domingo: Cerrado\nWeb: https://dentalhub.mx/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDental Hub | Dentista en Querétaro Inicio Nosotros Servicios Galería Inicio Nosotros Servicios Galería Contacto Inicio Nosotros Servicios Galería Dentista en Querétaro En Dental Hub Consultorio Dental somos tu mejor opción como dentista en Querétaro, ofreciendo atención dental integral para niños, jóvenes y adultos. Agenda tu cita Misión Brindar atención dental integral con ética, profesionalismo y trato humano, convirtiéndonos en el dentista en Querétaro que las familias recomiendan por calidad y confianza. Visión Ser un consultorio dental referente en la ciudad, reconocido por su excelencia clínica, innovación tecnológica y atención personalizada como dentista en Querétaro Valores Atención personalizada Honestidad y transparencia en diagnósticos Actualización profesional constante Compromiso con la salud y seguridad del paciente Tecnología moderna aplicada a cada tratamiento Sobre nosotros En Dental Hub Consultorio Dental nacimos con el propósito de ofrecer un servicio profesional, cercano y confiable como dentista en Querétaro, enfocado en el bienestar integral de cada paciente. Creemos que una sonrisa sana transforma no solo la estética, sino también la seguridad y calidad de vida de las personas. Por eso, combinamos experiencia, actualización constante y tecnología moderna para brindar tratamientos efectivos y personalizados. Agenda tu cita Servicios Dentales en Querétaro En Dental Hub, tu mejor opción como dentista en Querétaro, ofrecemos tratamientos dentales integrales para prevenir, corregir y rehabilitar problemas bucales en pacientes de todas las edades. Nuestro enfoque combina diagnóstico preciso, tecnología moderna y atención personalizada para garantizar resultados duraderos. Agenda tu cita Información sobre tratamientos Consulta Limpieza Extracciones Extracciones muelas del juicio Blanqueamiento Prótesis fija y removible Implantes dentales Odontopediatría Periodoncia Endodoncia Ortodoncia Alineadores invisibles Resinas Resinas Como consultorio dental en Querétaro, ofrecemos una amplia gama de tratamientos adaptados a tus necesidades. Atención dental rápida, confiable y sin dolor Tu sonrisa en manos expertas En nuestro consultorio entendemos que los problemas dentales pueden surgir en cualquier momento. Por eso ofrecemos atención oportuna, tratamientos efectivos y disponibilidad incluso en domingo, para que nunca tengas que esperar con dolor. Atención inmediata para urgencias dentales Tratamientos enfocados en eliminar el dolor Servicio dispo"
+  },
+  {
+    "nombre": "Dentártica",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Dentártica\nDirección: Ignacio Pérez 73, Centro Histórico, Querétaro, Qro.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Clínica Dental SMA",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Clínica Dental SMA\nDirección: Salida a Celaya 22, Allende, 37760 San Miguel de Allende, Gto.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "R&P Dental Office",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: R&P Dental Office\nDirección: José Manuel Zavala 44, San Miguel de Allende, Gto.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Aurodent",
+    "preNota": 2,
+    "senales": "Cierra 17:00 · No se pudo leer su web",
+    "contexto": "Negocio: Aurodent\nDirección: Calle Codo 9, int. A, 2o piso, Zona Centro, San Miguel de Allende, Gto.\nCalificación en Google: sin calificación\nHorario: lunes: Cerrado · martes: Cerrado · miércoles: 10:00–17:00 · jueves: 10:00–17:00 · viernes: 10:00–17:00 · sábado: 11:00–14:00 · domingo: Cerrado\nWeb: https://www.aurodent.mx/ (no se pudo leer)\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Micro Dental de San Miguel",
+    "preNota": 2,
+    "senales": "Sin chat en la web",
+    "contexto": "Negocio: Micro Dental de San Miguel\nDirección: San Francisco 35, Zona Centro, San Miguel de Allende, Gto.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: http://micro-dental.com.mx/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nInicio - Dentistas en San Miguel de Allende Ir al contenido principal Menú 415-152-4966 georgekarman1@hotmail.com San Francisco 35 Zona Centro 37700 San Miguel de Allende, Gto. Horario de atención 09:00 am - 02:00 pm Recibe ayuda de experimentados dentistas en San Miguel de Allende ¡Contáctanos! ¡Contáctanos! Features and awards Column Column Micro Dental de San Miguel: ¡Luce una sonrisa sana! ¡Recibe cuidados profesionales bajo la mejor atención! En Micro Dental de San Miguel somos experimentados dentistas en San Miguel de Allende , Guanajuato . Desde hace 32 años atendemos a un gran número de pacientes. Fila contraíble Contáctanos para conocer todos los detalles de nuestros servicios Gracias al profesionalismo de nuestro equipo, a la calidad de los servicios y al compromiso de la empresa, nos hemos ganado la confianza de una extensa lista de clientes, quienes nos recomiendan y respaldan la labor que realizamos. Somos una clínica dental con 32 años dedicados a brindar servicios dentales efectivos, así que te invitamos a reservar una consulta para ser valorado por dentistas expertos, ya que contamos con el respaldo de la Asociación Dental Mexicana. Te invitamos a conocer nuestro amplio catálogo de servicios, en el que encontrarás prótesis dentales , endodoncias , limpiezas, cirugía de terceros molares , blanqueamiento , implantes , entre otros. Fila contraíble ¿Por qué confiar en Micro Dental de San Miguel ? Porque brindamos una excelente atención al paciente con breves tiempos de respuesta; nuestros servicios se brindan de forma personalizada para encontrar el tratamiento adecuado. Gracias a nuestra amplia experiencia, desarrollamos la capacidad de atender de forma inmediata las necesidades de los pacientes. Contáctanos, cuanto antes responderemos y resolveremos tus dudas. ¿Necesitas asesoría u orientación personalizada? Nos rodeamos de personal capacitado y ampliamente preparado para poder cubrir cada uno de tus requerimientos, bajo la atención que todo paciente merece. 32 años de trayectoria, combinados con los excelentes servicios que brinda el personal de Micro Dental de San Miguel , nos permite posicionarnos como la clínica dental más confiable de la región. Recupera la belleza de tu sonrisa Micro Dental de San Miguel ofrece: Fila contraíble Prótesis Endodoncia Limpieza Fila contraíble Cirugía de terceros molares Blanqueamiento Implantes 0 ¿Necesitas más información? Contáctanos y te atenderemos de inmediato Información 415-152-4966 georgekarman1@hot"
   }
 ]

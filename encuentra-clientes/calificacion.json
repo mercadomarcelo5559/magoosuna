@@ -1,8 +1,8 @@
 [
   {
     "output": {
-      "nota": 6,
-      "motivo": "Horario cambia cada día, viernes cierra 15:00 y sábado no abre; sin web.",
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; cierra 19:30 y domingo.",
       "evidencia": "",
       "servicios": []
     }
@@ -10,15 +10,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Sin web ni agenda en línea; sábado no abre según su ficha.",
       "evidencia": "",
       "servicios": []
     }
@@ -33,17 +25,38 @@
   },
   {
     "output": {
-      "nota": 6,
-      "motivo": "Entre semana solo abre de 16:00 a 19:00; sin web ni agenda en línea.",
+      "nota": 5,
+      "motivo": "Agenda por WhatsApp en su web, sin chat que conteste solo.",
       "evidencia": "",
       "servicios": [
-        "Ortodoncia"
+        "Limpieza dental",
+        "Blanqueamiento",
+        "Resinas dentales",
+        "Prótesis dental",
+        "Implantes dentales",
+        "Extracciones"
       ]
     }
   },
   {
     "output": {
       "nota": 5,
+      "motivo": "Dos ubicaciones y agenda por llamada o WhatsApp, sin chat que conteste solo.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Cierra 20:00, sábado 16:00 y domingo solo con cita; no se pudo leer su web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
@@ -52,14 +65,6 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Solo abre de 16:00 a 20:00; ya tiene perfil para agendar en AgendaPro.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
@@ -68,7 +73,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Endodoncia sin web ni agenda en línea; pacientes con dolor llaman a cualquier hora.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
@@ -76,36 +81,15 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Cierra de 14:00 a 16:00; sin web ni agenda en línea.",
+      "motivo": "Cierra 17:00, sábado 14:00 y no abre domingo; no se pudo leer su web.",
       "evidencia": "",
       "servicios": []
     }
   },
   {
     "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; no abre fines de semana según su ficha.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 3,
-      "motivo": "Ya agenda en línea, atiende domingo y cotiza por WhatsApp.",
-      "evidencia": "",
-      "servicios": [
-        "Ortodoncia",
-        "Endodoncia",
-        "Blanqueamiento dental",
-        "Carillas dentales"
-      ]
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Clínica de especialidades; no se pudo leer su web.",
+      "nota": 6,
+      "motivo": "Su web marca horario de 9:00 a 14:00, sin chat ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }

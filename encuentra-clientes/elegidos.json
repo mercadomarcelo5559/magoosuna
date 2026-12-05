@@ -1,106 +1,90 @@
 [
   {
-    "id": "wqd1xjypppop",
+    "id": "45s1uk6z44wi",
     "nota": 6,
-    "nombre": "Odontología Especializada Chetumal",
-    "motivo": "Entre semana solo abre de 16:00 a 19:00; sin web ni agenda en línea.",
-    "senales": "Cierra 19:00 · Sin web",
+    "nombre": "Aurodent",
+    "motivo": "Cierra 17:00, sábado 14:00 y no abre domingo; no se pudo leer su web.",
+    "senales": "Cierra 17:00 · No se pudo leer su web",
     "evidencia": ""
   },
   {
-    "id": "jgo3377k5x4d",
+    "id": "1gsw816hea9r",
     "nota": 6,
-    "nombre": "Clínica Dental en Tlaxcala",
-    "motivo": "Cierra de 14:00 a 16:00; sin web ni agenda en línea.",
-    "senales": "Cierra 20:00 · Sin web",
+    "nombre": "Micro Dental de San Miguel",
+    "motivo": "Su web marca horario de 9:00 a 14:00, sin chat ni agenda en línea.",
+    "senales": "Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "mh783207mc70",
-    "nota": 6,
-    "nombre": "Clínica Dental Dentizion",
-    "motivo": "Horario cambia cada día, viernes cierra 15:00 y sábado no abre; sin web.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "eyofyuc7mb4g",
+    "id": "jhhtar7prmd9",
     "nota": 5,
-    "nombre": "Dental Group Puebla",
-    "motivo": "Sin web ni agenda en línea; no abre fines de semana según su ficha.",
+    "nombre": "Dental Hub",
+    "motivo": "Cierra 20:00, sábado 16:00 y domingo solo con cita; no se pudo leer su web.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "5sx58traeibf",
+    "nota": 5,
+    "nombre": "Dentiréz Consultorio Dental",
+    "motivo": "Sin web ni agenda en línea; cierra 19:30 y domingo.",
     "senales": "Cierra 19:30 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "0qfbbpsoriur",
+    "id": "votvpbw4d8ol",
     "nota": 5,
-    "nombre": "Dental Life Chetumal",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
-    "senales": "Cierra 20:30 · Sin web",
+    "nombre": "DTDental",
+    "motivo": "Dos ubicaciones y agenda por llamada o WhatsApp, sin chat que conteste solo.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "hxu4e5d1nvjr",
+    "id": "yrktv6v4fwzk",
     "nota": 5,
-    "nombre": "Centro de Atención Especializada en Odontología",
+    "nombre": "Consultorio Dental Similares",
+    "motivo": "Sin web ni agenda en línea; sábado no abre según su ficha.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "tatlee9m4tpk",
+    "nota": 5,
+    "nombre": "Dentaly Clínica Dental",
+    "motivo": "Agenda por WhatsApp en su web, sin chat que conteste solo.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "46prb8ir4e2i",
+    "nota": 5,
+    "nombre": "Clínica Dental SMA",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "b4u7evz2niv1",
+    "id": "cizy405dfr36",
     "nota": 5,
-    "nombre": "Clínica de Endodoncia · Especialidades Odontológicas",
-    "motivo": "Endodoncia sin web ni agenda en línea; pacientes con dolor llaman a cualquier hora.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "vdjtp1stp4en",
-    "nota": 5,
-    "nombre": "Clínica Dental (Av. Sicilia)",
+    "nombre": "Consultorio Dental (Calle 76)",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "w3l7z2m3ze08",
+    "id": "ccuhmlrhg8mb",
     "nota": 5,
-    "nombre": "Clínica Dental Integral Cosmética",
+    "nombre": "Dentártica",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "nlcbjujty5mk",
+    "id": "2g2o2crvzw9i",
     "nota": 5,
-    "nombre": "Clínica Médico-Dental Zaragoza",
+    "nombre": "R&P Dental Office",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "fcw5lp531t1b",
-    "nota": 5,
-    "nombre": "DentAl Tlaxcala Centro",
-    "motivo": "Solo abre de 16:00 a 20:00; ya tiene perfil para agendar en AgendaPro.",
-    "senales": "Cierra 20:00 · No se pudo leer su web · Agenda en línea",
-    "evidencia": ""
-  },
-  {
-    "id": "kujsl359zjqt",
-    "nota": 4,
-    "nombre": "WeDenth Expertos Dentales",
-    "motivo": "Clínica de especialidades; no se pudo leer su web.",
-    "senales": "No se pudo leer su web",
-    "evidencia": ""
-  },
-  {
-    "id": "4wa08ido0ajo",
-    "nota": 3,
-    "nombre": "SerenityDent",
-    "motivo": "Ya agenda en línea, atiende domingo y cotiza por WhatsApp.",
-    "senales": "Sin chat en la web · Agenda en línea · ★4.9 (181 reseñas)",
     "evidencia": ""
   }
 ]

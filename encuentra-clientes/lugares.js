@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-04: Chetumal, Tlaxcala y San Andrés Cholula.
+// Lote del 2026-12-05: Mérida Centro, Querétaro Centro Histórico y San Miguel de Allende.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,32 +40,30 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Chetumal Centro, Chetumal, Quintana Roo',
+    textQuery: 'dentista en Mérida Centro, Mérida, Yucatán',
     places: [
-      lugar('dentizion-chetumal', 'Clínica Dental Dentizion', 'San Salvador 398, entre Génova y Milán, Col. Italia, Chetumal, Q.R.', '+52 983 334 9280', '', { h: { 1: [12, 20], 2: [12, 20], 3: [12, 20], 4: [9, 20], 5: [9, 15], 0: [9, 20] } }),
-      lugar('dental-life-chetumal', 'Dental Life Chetumal', 'Calle Curazao, Caribe, Chetumal, Q.R.', '+52 983 134 9478', '', { h: { ...LV([10, 20.5]), 6: [9, 15] } }),
-      lugar('clinica-dental-sicilia-chetumal', 'Clínica Dental (Av. Sicilia)', 'Av. Sicilia 246, Col. Italia, Chetumal, Q.R.', '+52 983 832 9927', ''),
-      lugar('medico-dental-zaragoza', 'Clínica Médico-Dental Zaragoza', 'Av. Ignacio Zaragoza 211, Chetumal, Q.R.', '+52 983 832 0939', ''),
-      lugar('odontologia-especializada-chetumal', 'Odontología Especializada Chetumal', 'Av. Javier Rojo Gómez 428, Chetumal, Q.R.', '+52 55 2966 9719', '', { h: { ...LV([16, 19]), 6: [10, 15] } }),
+      lugar('dentirez', 'Dentiréz Consultorio Dental', 'C. 71 450 x 48, Centro, 97000 Mérida, Yuc.', '+52 999 246 0854', '', { h: { ...LV([9, 19.5]), 6: [8, 17] } }),
+      lugar('dental-similares-58', 'Consultorio Dental Similares', 'C. 58 511, Centro, 97000 Mérida, Yuc.', '+52 999 546 7343', '', { h: { ...LV([9.5, 19]), 0: [10, 14] } }),
+      lugar('consultorio-dental-calle-76', 'Consultorio Dental (Calle 76)', 'Calle 76 455, Centro, 97000 Mérida, Yuc.', '+52 999 928 9368', ''),
+      lugar('smile-center-merida', 'Smile Center Mérida', 'Calle 7 #215a int. 206 x 32 y 34, García Ginerés, 97070 Mérida, Yuc.', '+52 999 943 9183', 'https://smilecentermerida.com/', { h: { ...LV([[9, 13.5], [16.5, 20]]), 6: [9, 14] } }),
+      lugar('dentaly-merida', 'Dentaly Clínica Dental', 'Calle 50 #657H x 95 y 97, Dolores Otero, 97270 Mérida, Yuc.', '+52 999 960 6652', 'https://dentaly.website/dentistaenmerida/'),
+      lugar('dtdental-merida', 'DTDental', 'Calle 19 #201 x 34 y 34-A, Chenkú, Mérida, Yuc.', '+52 999 112 8075', 'https://dtdental.com.mx/citas-merida/', { h: LV([10, 20]) }),
     ],
   },
   {
-    textQuery: 'dentista en Tlaxcala Centro, Tlaxcala, Tlaxcala',
+    textQuery: 'dentista en Querétaro Centro Histórico, Querétaro, Querétaro',
     places: [
-      lugar('dental-integral-cosmetica-tlax', 'Clínica Dental Integral Cosmética', 'Carretera Ocotlán 34, Centro, 90102 Tlaxcala, Tlax.', '+52 246 466 1391', ''),
-      lugar('dental-tlaxcala-centro', 'DentAl Tlaxcala Centro', 'Vicente Guerrero 13, local 2, Centro, Tlaxcala, Tlax.', '+52 246 217 4022', 'https://agendapro.com/mp/mx/pl/dental-tlaxcala-centro/110822', { h: LS([16, 20]) }),
-      lugar('caeo-tlaxcala', 'Centro de Atención Especializada en Odontología', 'Av. Miguel de Lardizábal y Uribe 25, Centro, Tlaxcala, Tlax.', '+52 246 466 4307', ''),
-      lugar('endodoncia-tlaxcala', 'Clínica de Endodoncia · Especialidades Odontológicas', 'Primera de Guridi y Alcocer 42, Centro, Tlaxcala, Tlax.', '+52 246 466 6289', ''),
-      lugar('clinica-dental-en-tlaxcala', 'Clínica Dental en Tlaxcala', 'Justo Sierra 8a, San Gabriel Cuauhtla, 90117 Tlaxcala, Tlax.', '+52 246 101 0529', '', { h: LS([[9, 14], [16, 20]]) }),
+      lugar('dental-hub-qro', 'Dental Hub', 'Privada Ignacio Zaragoza 16, Hospital H+, Torre 3, piso 8, cons. 813, Centro, Querétaro, Qro.', '+52 442 788 9882', 'https://dentalhub.mx/', { h: { ...LV([9, 20]), 6: [10, 16] } }),
+      lugar('dentartica', 'Dentártica', 'Ignacio Pérez 73, Centro Histórico, Querétaro, Qro.', '+52 442 363 7926', ''),
     ],
   },
   {
-    textQuery: 'dentista en Cholula, San Andrés Cholula, Puebla',
+    textQuery: 'dentista en San Miguel de Allende Centro, San Miguel de Allende, Guanajuato',
     places: [
-      lugar('dental-group-puebla', 'Dental Group Puebla', 'Antiguo Camino Real a Cholula 8713, 72160 San Bernardino Tlaxcalancingo, Pue.', '+52 222 169 6690', '', { h: LV([10, 19.5]) }),
-      lugar('clinica-dental-77', 'Clínica Dental 77', 'Anillo Periférico Ecológico 3507, Tlaxcalancingo, San Andrés Cholula, Pue.', '+52 221 187 5666', 'https://www.facebook.com/clinica.dental77.puebla/'),
-      lugar('serenitydent', 'SerenityDent', 'Federal Puebla-Atlixco 5001, Plaza Anáhuac, San Andrés Cholula, Pue.', '+52 221 367 6937', 'https://www.serenitydent.com.mx/', { rating: 4.9, total: 181 }),
-      lugar('wedenth', 'WeDenth Expertos Dentales', 'Paseo Ópera 11, Adagio Townplaza, piso 2, local 117, Lomas de Angelópolis II, 72830 San Andrés Cholula, Pue.', '+52 222 241 9172', 'https://wedenth.com/'),
+      lugar('clinica-dental-sma', 'Clínica Dental SMA', 'Salida a Celaya 22, Allende, 37760 San Miguel de Allende, Gto.', '+52 415 152 2065', ''),
+      lugar('rp-dental-office', 'R&P Dental Office', 'José Manuel Zavala 44, San Miguel de Allende, Gto.', '+52 415 126 4846', ''),
+      lugar('aurodent', 'Aurodent', 'Calle Codo 9, int. A, 2o piso, Zona Centro, San Miguel de Allende, Gto.', '+52 415 108 5007', 'https://www.aurodent.mx/', { h: { 3: [10, 17], 4: [10, 17], 5: [10, 17], 6: [11, 14] } }),
+      lugar('micro-dental-sma', 'Micro Dental de San Miguel', 'San Francisco 35, Zona Centro, San Miguel de Allende, Gto.', '+52 415 152 4966', 'http://micro-dental.com.mx/'),
     ],
   },
 ];
