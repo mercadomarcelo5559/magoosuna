@@ -1,90 +1,162 @@
 [
   {
-    "id": "45s1uk6z44wi",
+    "id": "6p8qq2pcj6so",
     "nota": 6,
-    "nombre": "Aurodent",
-    "motivo": "Cierra 17:00, sábado 14:00 y no abre domingo; no se pudo leer su web.",
-    "senales": "Cierra 17:00 · No se pudo leer su web",
+    "nombre": "ImplantPro Clínica Dental · Dr. Ricardo Villalobos",
+    "motivo": "Cierra de 13:30 a 16:00; su web solo dice \"Llámanos\", sin chat ni WhatsApp.",
+    "senales": "Cierra 19:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "1gsw816hea9r",
+    "id": "u55wihvysdbv",
     "nota": 6,
-    "nombre": "Micro Dental de San Miguel",
-    "motivo": "Su web marca horario de 9:00 a 14:00, sin chat ni agenda en línea.",
-    "senales": "Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "jhhtar7prmd9",
-    "nota": 5,
-    "nombre": "Dental Hub",
-    "motivo": "Cierra 20:00, sábado 16:00 y domingo solo con cita; no se pudo leer su web.",
-    "senales": "Cierra 20:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "5sx58traeibf",
-    "nota": 5,
-    "nombre": "Dentiréz Consultorio Dental",
-    "motivo": "Sin web ni agenda en línea; cierra 19:30 y domingo.",
-    "senales": "Cierra 19:30 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "votvpbw4d8ol",
-    "nota": 5,
-    "nombre": "DTDental",
-    "motivo": "Dos ubicaciones y agenda por llamada o WhatsApp, sin chat que conteste solo.",
-    "senales": "Cierra 20:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "yrktv6v4fwzk",
-    "nota": 5,
-    "nombre": "Consultorio Dental Similares",
-    "motivo": "Sin web ni agenda en línea; sábado no abre según su ficha.",
+    "nombre": "Border Dental Center",
+    "motivo": "Atiende de lunes a jueves; viernes a domingo nadie contesta. Sin web.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "tatlee9m4tpk",
+    "id": "odj7d0ovch4y",
+    "nota": 6,
+    "nombre": "Cefadent Centro Familiar Dental",
+    "motivo": "Entre semana solo abre de 14:00 a 18:00; sin web ni agenda en línea.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "bczp6imghduk",
+    "nota": 6,
+    "nombre": "Clínica Dental Smile Center Ortodoncia y Estética",
+    "motivo": "Cierra de 13:00 a 15:00 y sábado 14:00; sin web ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "kxyptelxdxn4",
+    "nota": 6,
+    "nombre": "Diente de León Consultorio Dental",
+    "motivo": "Entre semana solo abre de 15:00 a 19:00; sin web ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "0vxou3d4xavx",
+    "nota": 6,
+    "nombre": "Pro Dental & Health",
+    "motivo": "En el Centro, atiende de lunes a jueves; sin web ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "fz5mmsfvb6ta",
     "nota": 5,
-    "nombre": "Dentaly Clínica Dental",
-    "motivo": "Agenda por WhatsApp en su web, sin chat que conteste solo.",
+    "nombre": "Amatista Dental Group",
+    "motivo": "Cierra 18:00 y domingo; sin web ni agenda en línea.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "2q762l085avz",
+    "nota": 5,
+    "nombre": "Clínica Dental del Centro",
+    "motivo": "Cierra 18:00; sin web ni agenda en línea.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "dzi37d8mm30v",
+    "nota": 5,
+    "nombre": "Clínica Dental Matamoros S.A.",
+    "motivo": "Cierra 18:30 y sábado 15:30; sin web ni agenda en línea.",
+    "senales": "Cierra 18:30 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "61aavzjjpl0x",
+    "nota": 5,
+    "nombre": "Consultorio Dental Dent-Smile",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 15:30.",
+    "senales": "Cierra 19:30 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "tfztvfjolx01",
+    "nota": 5,
+    "nombre": "Dental Life Matamoros",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "e2iw60qxd7gy",
+    "nota": 5,
+    "nombre": "Dentalike",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 17:00.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "stpotdygdt4f",
+    "nota": 5,
+    "nombre": "Dr. Humberto Puente García",
+    "motivo": "Web con servicios y promociones, sin chat, WhatsApp ni agenda en línea.",
     "senales": "Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "46prb8ir4e2i",
+    "id": "fddh14tqe6we",
     "nota": 5,
-    "nombre": "Clínica Dental SMA",
+    "nombre": "Dr. Martín Artola",
+    "motivo": "Su web pide llamar al consultorio, sin chat, WhatsApp ni agenda en línea.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "un3wcil9dxxw",
+    "nota": 5,
+    "nombre": "Nova Dental",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 18:00.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "gw0qz5w6qe63",
+    "nota": 5,
+    "nombre": "Clínica Dental Novadent",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "cizy405dfr36",
+    "id": "hn9popcdftof",
     "nota": 5,
-    "nombre": "Consultorio Dental (Calle 76)",
+    "nombre": "Clínica Dental Sun",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ccuhmlrhg8mb",
+    "id": "l3138iknaf5w",
     "nota": 5,
-    "nombre": "Dentártica",
+    "nombre": "EcoDen Allende · Clínica Dental",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "2g2o2crvzw9i",
+    "id": "e0c01eba1kok",
     "nota": 5,
-    "nombre": "R&P Dental Office",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "nombre": "Médica Cristal · Clínica Dental",
+    "motivo": "Sábado cierra 15:00 y domingo no abre; sin web.",
     "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "ng4e89k4dksz",
+    "nota": 4,
+    "nombre": "Clínica Dental Cadem",
+    "motivo": "Tiene WhatsApp aparte del teléfono; no se pudo leer su web.",
+    "senales": "Cierra 20:00 · No se pudo leer su web",
     "evidencia": ""
   }
 ]
