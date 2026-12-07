@@ -88,10 +88,10 @@ San Miguel de Allende Centro, San Miguel de Allende, Guanajuato
 Nuevo Laredo Centro, Nuevo Laredo, Tamaulipas
 Matamoros Centro, Matamoros, Tamaulipas
 Los Mochis Centro, Ahome, Sinaloa
-# PENDIENTES
 Ciudad Obregón Centro, Cajeme, Sonora
 Nogales Centro, Nogales, Sonora
 Navojoa Centro, Navojoa, Sonora
+# PENDIENTES
 Gómez Palacio Centro, Gómez Palacio, Durango
 Monclova Centro, Monclova, Coahuila
 Ciudad Victoria Centro, Ciudad Victoria, Tamaulipas
