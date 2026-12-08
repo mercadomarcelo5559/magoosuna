@@ -91,10 +91,10 @@ Los Mochis Centro, Ahome, Sinaloa
 Ciudad Obregón Centro, Cajeme, Sonora
 Nogales Centro, Nogales, Sonora
 Navojoa Centro, Navojoa, Sonora
-# PENDIENTES
 Gómez Palacio Centro, Gómez Palacio, Durango
 Monclova Centro, Monclova, Coahuila
 Ciudad Victoria Centro, Ciudad Victoria, Tamaulipas
+# PENDIENTES
 Ciudad Madero Centro, Ciudad Madero, Tamaulipas
 Poza Rica Centro, Poza Rica, Veracruz
 Coatzacoalcos Centro, Coatzacoalcos, Veracruz

@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-07: Ciudad Obregón, Nogales y Navojoa.
+// Lote del 2026-12-08: Gómez Palacio, Monclova y Ciudad Victoria.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,39 +40,38 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Ciudad Obregón Centro, Cajeme, Sonora',
+    textQuery: 'dentista en Gómez Palacio Centro, Gómez Palacio, Durango',
     places: [
-      lugar('linea-dental-obregon', 'Línea Dental', 'Calle Chihuahua 220, entre Guerrero y No Reelección, Centro, Cd. Obregón, Son.', '+52 644 172 3821', 'https://lineadental.mx/', { h: { ...LV([9, 19]), 6: [9, 16] } }),
-      lugar('neodent-obregon', 'Neodent Clínica Dental', 'Coahuila 869, Centro, Cd. Obregón, Son.', '+52 644 180 8082', 'https://www.neodentclinicadental.com.mx/contacto', { h: { ...LV([9, 19]), 6: [10, 15] } }),
-      lugar('dentalex-obregon', 'Dentalex', 'Guillermo Prieto 420, Centro, Cd. Obregón, Son.', '+52 644 412 3459', 'https://dentalex.ueniweb.com/', { h: { ...LV([9, 20]), 6: [9, 13] } }),
-      lugar('cd-miguel-canizares', 'Consultorio Dental C.D. Miguel Cañizares Rivera', 'Coahuila 1694, Cd. Obregón, Son.', '+52 644 132 4502', '', { h: { ...LV([9, 19 + 25 / 60]), 6: [9, 17], 0: [9, 17] } }),
-      lugar('dentalie-obregon', 'Dentalie', 'Calle California 1915, Hermanos Talamantes, Cd. Obregón, Son.', '+52 644 162 2320', 'https://dentalie.ueniweb.com/', { h: { 2: [16, 20], 3: [16, 20], 4: [16, 20], 5: [16, 20] } }),
-      lugar('dental-burgos-obregon', 'Clínica Dental Burgos', 'Cd. Obregón, Son.', '+52 644 116 2601', ''),
-      lugar('dental-california-obregon', 'Clínica Dental California', 'Cd. Obregón, Son.', '+52 644 416 7628', ''),
+      lugar('dental-aranza', 'Clínica Dental Aranza', 'C. Mariano Urrea 356, Zona Centro, 35000 Gómez Palacio, Dgo.', '+52 871 714 7190', '', { h: { ...LV([9.5, 19.5]), 6: [10, 18.5] } }),
+      lugar('clinica-el-sol-gp', 'Clínica El Sol · Especialidades Odontológicas', 'Av. Hidalgo 413 Sur, Gómez Palacio, Dgo.', '+52 871 723 5535', '', { h: { ...LV([15, 19]), 6: [10, 14] } }),
+      lugar('mundo-dental-gp', 'Mundo Dental', 'Av. Hidalgo 118, Zona Centro, 35000 Gómez Palacio, Dgo.', '+52 871 714 0691', '', { h: LV([10, 19]) }),
+      lugar('consultorio-dental-mr', 'Consultorio Dental MR', 'Av. Filadelfia esq. C. Veinte 147, Gómez Palacio, Dgo.', '+52 871 223 5481', '', { h: { ...LV([11, 19]), 6: [11, 15] } }),
+      lugar('imagen-dental-gp', 'Imagen Dental Gómez Palacio', 'Blvd. Miguel Alemán 625, Plaza Alsuper, El Campestre, Gómez Palacio, Dgo.', '+52 871 688 4085', ''),
+      lugar('clinica-dental-valle-campestre', 'Clínica Dental (Blvd. Miguel Alemán 871)', 'Blvd. Miguel Alemán 871, Valle del Campestre, Gómez Palacio, Dgo.', '+52 871 174 9682', '', { h: { ...LV([[10, 13.5], [16, 19]]), 6: [10, 14] } }),
+      lugar('odontologia-especializada-gp', 'Clínica Dental Odontología Especializada', 'Av. Victoria 1845, Gómez Palacio, Dgo.', '+52 871 714 2134', ''),
     ],
   },
   {
-    textQuery: 'dentista en Nogales Centro, Nogales, Sonora',
+    textQuery: 'dentista en Monclova Centro, Monclova, Coahuila',
     places: [
-      lugar('dental-arts-nogales', 'Dental Arts', 'Av. John F. Kennedy 91, Nogales Mall Kennedy, Nogales, Son.', '+52 631 314 9157', 'https://www.dentalarts.mx/', { h: { ...LV([[9, 13], [15, 19]]), 6: [9, 14] } }),
-      lugar('golden-dental-nogales', 'Golden Dental Nogales', 'Av. Álvaro Obregón 98, Nogales, Son.', '+52 631 148 1480', '', { h: { ...LV([9, 17]), 6: [9, 13] } }),
-      lugar('white-avenue-dental', 'White Avenue Dental Clinic', 'Nogales, Son.', '+52 631 249 8243', 'https://whiteavenuedentalclinic.com/', { h: LS([9, 19]) }),
-      lugar('dental-point-nogales', 'Dental Point Nogales', 'Ignacio Ramírez, Bolívar, Nogales, Son.', '+52 631 132 3964', '', { h: { ...LV([9, 18]), 6: [9, 17] } }),
-      lugar('sonora-dental-nogales', 'Sonora Dental', 'Av. Álvaro Obregón 29, Centro, Nogales, Son.', '+1 520 841 3951', '', { h: { ...LV([15, 18]), 6: [9, 15] } }),
-      lugar('dr-manuel-garcia-dominguez', 'Dr. Manuel Martín García Domínguez', 'C. Elías 1780, local 2, Moderna, Nogales, Son.', '+52 631 313 5511', ''),
-      lugar('dental-ordonez', 'Dental Ordóñez', 'Av. Álvaro Obregón 735, Nogales, Son.', '+52 631 312 5526', ''),
+      lugar('dental-santos-monclova', 'Clínica Dental Santos', 'Juan Gil 326, 25790 Monclova, Coah.', '+52 866 651 6784', '', { h: { ...LV([9.5, 20]), 6: [9.5, 16] } }),
+      lugar('clinica-dental-pape', 'Clínica Dental (Blvd. Harold R. Pape)', 'Blvd. Harold R. Pape 1230 A, Estancias de San Juan Bautista, 25710 Monclova, Coah.', '+52 866 639 0595', '', { h: { ...LV([9, 20]), 6: [10, 14] } }),
+      lugar('dra-alejandra-chavez', 'Dra. Alejandra Chávez · Periodoncia e Implantes', 'Corregidora 1001, local 32, Tecnológico, 25710 Monclova, Coah.', '+52 866 120 6824', 'https://drachavezperio.com/', { h: { ...LV([10, 19]), 6: [10, 14] } }),
+      lugar('gabinete-dental-prisma', 'Gabinete Dental Prisma', 'Calle Miguel Blanco Ote. 123, Centro, 25700 Monclova, Coah.', '+52 866 632 2302', 'https://www.gabinetedentalprisma.com/', { h: { ...LV([9, 18]), 6: [9, 16] } }),
+      lugar('dr-jorge-favela', 'Dr. Jorge Eduardo Favela Vázquez', 'C. de la Fuente 207, Zona Centro, Monclova, Coah.', '+52 866 633 0133', '', { h: { ...LV([9, 20]), 6: [9, 13.5] } }),
+      lugar('dra-cristina-villegas', 'Dra. Cristina Villegas · Odontopediatra', 'C. Manuel Acuña 408, Pípila, 25748 Monclova, Coah.', '+52 866 101 8230', '', { h: LS([10, 19]) }),
+      lugar('dental-monclova', 'Dental Monclova', 'Benito Juárez, Centro, Monclova, Coah.', '+52 866 156 5029', ''),
     ],
   },
   {
-    textQuery: 'dentista en Navojoa Centro, Navojoa, Sonora',
+    textQuery: 'dentista en Ciudad Victoria Centro, Ciudad Victoria, Tamaulipas',
     places: [
-      lugar('dental-kameta', 'Clínica Dental Kameta', 'Av. Nicolás Bravo 205, Centro, 85800 Navojoa, Son.', '+52 642 107 7507', '', { h: { ...LV([15, 19]), 6: [9, 13.5] } }),
-      lugar('dra-rosalva-pineda', 'Clínica Dental Dra. Rosalva Pineda', 'Jesús Salido y Tamaulipas 2111, Juárez, 85870 Navojoa, Son.', '+52 642 422 1161', 'https://drarosalvapineda.com/', { h: { ...LV([[9, 13], [15, 18]]), 6: [9, 13] } }),
-      lugar('artistics-dental', 'Artistics Clínica Dental', 'Blvd. Sonora 612, 85890 Navojoa, Son.', '+52 642 117 1768', '', { h: { ...LV([16, 20]), 6: [9, 14] } }),
-      lugar('dental-2m', 'Clínica Dental 2M', '#220, Reforma, 85830 Navojoa, Son.', '+52 642 114 5895', '', { h: { 1: [15, 19], 2: [9, 13], 3: [15, 19], 4: [15, 19], 5: [15, 19], 6: [9, 13] } }),
-      lugar('dental-sonorense', 'Clínica Dental Sonorense', 'Gral. Otero Norte 407, int. B, 85800 Navojoa, Son.', '+52 642 422 2141', '', { h: { ...LV([9, 18]), 6: [9, 14] } }),
-      lugar('omar-schraidt', 'Cirujano Dental Omar Schraidt', 'Blvd. No Reelección 616, Centro, 85800 Navojoa, Son.', '+52 642 421 5600', ''),
-      lugar('dr-everardo-guajardo', 'Consultorio Dental Dr. Everardo Guajardo L.', 'Calle Club de Leones, Tierra Blanca, 85820 Navojoa, Son.', '+52 642 421 0875', '', { h: LV([15.5, 19]) }),
+      lugar('mcdental-victoria', 'McDental Victoria', 'C. Miguel Hidalgo 418, Zona Centro, 87000 Cd. Victoria, Tamps.', '+52 834 315 5948', 'https://cita.mcdental.com.mx/sucursal/victoria', { h: LS([9, 20]) }),
+      lugar('dental-victoria', 'Dental Victoria', 'Mariano Matamoros 425, Zona Centro, 87000 Cd. Victoria, Tamps.', '+52 834 305 0449', '', { h: { ...LV([9, 19]), 6: [8, 16] } }),
+      lugar('dra-norma-grauzas', 'Dra. Norma Grauzas Rubio', 'Zacatecas 616, Valle de Aguayo, 87020 Cd. Victoria, Tamps.', '+52 834 118 2360', ''),
+      lugar('zurit-dental', 'Zurit Dental Studio', 'Calle 16, Norberto Treviño Zapata, 87020 Cd. Victoria, Tamps.', '+52 834 428 5820', '', { h: { ...LV([9, 20]), 6: [9, 14] } }),
+      lugar('dental-pro-victoria', 'Dental Pro Clínica Dental', 'Calle 16 Norberto Treviño Zapata 120, Cd. Victoria, Tamps.', '+52 834 118 7943', ''),
+      lugar('fri-dental', 'Fri-Dental', 'Miguel Alemán Valdés, Col. Rosa, 87030 Cd. Victoria, Tamps.', '+52 834 196 9471', '', { h: { ...LV([17, 21]), 6: [12, 17], 0: [12, 17] } }),
     ],
   },
 ];
