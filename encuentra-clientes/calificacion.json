@@ -2,47 +2,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; cierra 19:30.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Ofrece emergencias pero entre semana solo abre de 15:00 a 19:00; sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; cierra 19:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Atiende adultos y niños; sin web ni agenda en línea, sábado cierra 15:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Cierra de 13:30 a 16:00 y sábado 14:00; sin web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -58,7 +18,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 16:00.",
+      "motivo": "Especialistas sin web ni agenda en línea; sábado cierra 17:00.",
       "evidencia": "",
       "servicios": []
     }
@@ -66,42 +26,17 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Periodoncista con WhatsApp en su web, sin chat que conteste solo.",
+      "motivo": "Ortodoncista con WhatsApp en su página, sin chat ni agenda en línea.",
       "evidencia": "",
       "servicios": [
-        "Limpieza dental",
-        "Implantes dentales"
+        "Ortodoncia"
       ]
     }
   },
   {
     "output": {
-      "nota": 4,
-      "motivo": "Agenda y WhatsApp en su web; cierra 18:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 13:30.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Odontopediatra sin web ni agenda en línea; los papás escriben de noche.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
@@ -116,32 +51,8 @@
   },
   {
     "output": {
-      "nota": 3,
-      "motivo": "Cadena con agenda en línea; no se pudo leer su web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Agenda por teléfono; sábado solo de 10:30 a 13:30.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Agenda por teléfono; sábado cierra 16:00 y domingo no abre.",
       "evidencia": "",
       "servicios": []
     }
@@ -149,7 +60,71 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Entre semana solo abre de 17:00 a 21:00; sin web ni agenda en línea.",
+      "motivo": "Cierra 19:30 y sábado 14:00; sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Especialidades sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }

@@ -94,10 +94,10 @@ Navojoa Centro, Navojoa, Sonora
 Gómez Palacio Centro, Gómez Palacio, Durango
 Monclova Centro, Monclova, Coahuila
 Ciudad Victoria Centro, Ciudad Victoria, Tamaulipas
-# PENDIENTES
 Ciudad Madero Centro, Ciudad Madero, Tamaulipas
 Poza Rica Centro, Poza Rica, Veracruz
 Coatzacoalcos Centro, Coatzacoalcos, Veracruz
+# PENDIENTES
 Córdoba Centro, Córdoba, Veracruz
 Orizaba Centro, Orizaba, Veracruz
 Tehuacán Centro, Tehuacán, Puebla

@@ -1,154 +1,130 @@
 [
   {
-    "id": "xrmunwe88g0u",
+    "id": "2rmay04c2zpm",
     "nota": 6,
-    "nombre": "Clínica Dental (Blvd. Miguel Alemán 871)",
-    "motivo": "Cierra de 13:30 a 16:00 y sábado 14:00; sin web ni agenda en línea.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "pbhq6op8871a",
-    "nota": 6,
-    "nombre": "Clínica El Sol · Especialidades Odontológicas",
-    "motivo": "Ofrece emergencias pero entre semana solo abre de 15:00 a 19:00; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "oz9cbiqeaz1w",
-    "nota": 6,
-    "nombre": "Fri-Dental",
-    "motivo": "Entre semana solo abre de 17:00 a 21:00; sin web ni agenda en línea.",
-    "senales": "Cierra 21:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "apu8v6serj6g",
-    "nota": 5,
-    "nombre": "Clínica Dental Aranza",
-    "motivo": "Sin web ni agenda en línea; cierra 19:30.",
+    "nombre": "Clínica Dental de Vanguardia",
+    "motivo": "Cierra 19:30 y sábado 14:00; sin web ni agenda en línea.",
     "senales": "Cierra 19:30 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "86rh5slkq5r6",
+    "id": "es4swlh9ckp7",
     "nota": 5,
-    "nombre": "Consultorio Dental MR",
-    "motivo": "Atiende adultos y niños; sin web ni agenda en línea, sábado cierra 15:00.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "bhmcgevwgeh4",
-    "nota": 5,
-    "nombre": "Dental Victoria",
-    "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "flmki317ogi1",
-    "nota": 5,
-    "nombre": "Dra. Cristina Villegas · Odontopediatra",
-    "motivo": "Odontopediatra sin web ni agenda en línea; los papás escriben de noche.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "3yvi44rvbjzu",
-    "nota": 5,
-    "nombre": "Mundo Dental",
-    "motivo": "Sin web ni agenda en línea; cierra 19:00.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "qewf8hjhxmmn",
-    "nota": 5,
-    "nombre": "Clínica Dental (Blvd. Harold R. Pape)",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
+    "nombre": "Dentika Clínica Dental",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "1fpas518ayyf",
+    "id": "82b1d3ly0d45",
     "nota": 5,
-    "nombre": "Clínica Dental Santos",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 16:00.",
+    "nombre": "Molar-Dent",
+    "motivo": "Agenda por teléfono; sábado cierra 16:00 y domingo no abre.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "m54cbxpey72j",
+    "nota": 5,
+    "nombre": "One Dent Especialistas Odontológicos",
+    "motivo": "Especialistas sin web ni agenda en línea; sábado cierra 17:00.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "mmnoao3z8cde",
+    "id": "it7wfx0xaivv",
     "nota": 5,
-    "nombre": "Dr. Jorge Eduardo Favela Vázquez",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 13:30.",
-    "senales": "Cierra 20:00 · Sin web",
+    "nombre": "Style Dental",
+    "motivo": "Ortodoncista con WhatsApp en su página, sin chat ni agenda en línea.",
+    "senales": "Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "x13r5t66kt4z",
+    "id": "qbvmnhl019db",
     "nota": 5,
-    "nombre": "Clínica Dental Odontología Especializada",
+    "nombre": "Centro de Cuidado Dental",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "l27q0gbi60lq",
+    "id": "p8f1domqsb4a",
     "nota": 5,
-    "nombre": "Dental Monclova",
+    "nombre": "Clínica de Especialidades Dentales Bauza",
+    "motivo": "Especialidades sin web ni agenda en línea.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "h0fph2h0qba0",
+    "nota": 5,
+    "nombre": "Clínica Dental 52",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "a4geyw4hb6oi",
+    "id": "hvectakjfag4",
     "nota": 5,
-    "nombre": "Dental Pro Clínica Dental",
+    "nombre": "Clínica Dental AC",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "m0u1nb7kvddp",
+    "id": "7eblcp5o5bw7",
     "nota": 5,
-    "nombre": "Dra. Norma Grauzas Rubio",
-    "motivo": "Agenda por teléfono; sábado solo de 10:30 a 13:30.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "wmtu70ewtgni",
-    "nota": 5,
-    "nombre": "Imagen Dental Gómez Palacio",
+    "nombre": "Clínica Dental del Golfo",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "fjza8ynjjaf4",
-    "nota": 4,
-    "nombre": "Dra. Alejandra Chávez · Periodoncia e Implantes",
-    "motivo": "Periodoncista con WhatsApp en su web, sin chat que conteste solo.",
-    "senales": "Cierra 19:00 · Sin chat en la web",
+    "id": "ad7m5h3eczfb",
+    "nota": 5,
+    "nombre": "Consultorio Dental Coatzacoalcos",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "p9t1u5k7cejj",
-    "nota": 4,
-    "nombre": "Gabinete Dental Prisma",
-    "motivo": "Agenda y WhatsApp en su web; cierra 18:00.",
-    "senales": "Cierra 18:00 · Sin chat en la web · Agenda en línea",
+    "id": "o7242vda9r1d",
+    "nota": 5,
+    "nombre": "Consultorio Dental Doctora Jalil",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "egul4iephquw",
-    "nota": 3,
-    "nombre": "McDental Victoria",
-    "motivo": "Cadena con agenda en línea; no se pudo leer su web.",
-    "senales": "Cierra 20:00 · No se pudo leer su web",
+    "id": "cn0fq72s4shx",
+    "nota": 5,
+    "nombre": "Dental Health México Clinic",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "xk8bm2fs5d3c",
+    "nota": 5,
+    "nombre": "Dental Oscis",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "y0s9dcodcz9i",
+    "nota": 5,
+    "nombre": "Luvory Dental Clinic",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "x7uv672rxv31",
+    "nota": 5,
+    "nombre": "One Dent (Calle Carranza)",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
     "evidencia": ""
   }
 ]

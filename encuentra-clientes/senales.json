@@ -1,116 +1,98 @@
 [
   {
-    "nombre": "Clínica Dental Aranza",
+    "nombre": "Luvory Dental Clinic",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Luvory Dental Clinic\nDirección: Av. Jalisco 209, Monte Verde, 89420 Cd. Madero, Tamps.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "One Dent (Calle Carranza)",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: One Dent (Calle Carranza)\nDirección: Genovevo Rivas Guillén 300, 89510 Cd. Madero, Tamps.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "One Dent Especialistas Odontológicos",
+    "preNota": 2,
+    "senales": "Cierra 20:00 · Sin web",
+    "contexto": "Negocio: One Dent Especialistas Odontológicos\nDirección: B. Juárez 104, 89450 Cd. Madero, Tamps.\nCalificación en Google: sin calificación\nHorario: lunes: 9:30–20:00 · martes: 9:30–20:00 · miércoles: 9:30–20:00 · jueves: 9:30–20:00 · viernes: 9:30–20:00 · sábado: 10:00–17:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Style Dental",
+    "preNota": 2,
+    "senales": "Sin chat en la web",
+    "contexto": "Negocio: Style Dental\nDirección: Jaumave 506, Vicente Guerrero, 89570 Cd. Madero, Tamps.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: https://style-dental.ueniweb.com/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nStyle Dental | Clínica dental en Ciudad Madero Acerca de mí Facilidades Tratamiento dental ortodoncia Opiniones Ubicación Contacto Compartir : 0 Acerca de mí Facilidades Tratamiento dental ortodoncia Opiniones Ubicación Contacto Compartir : 0 Dra. Carmen Gonzalez Esp. Ortodoncia Clinica de especialidades dentales 833 323 4431 Enviar Mensaje 1 Opiniones powered by Google Descripción Mejor clínica dental en la zona Encontrar a una buena clínica dental no es tan fácil como lo sabemos todos. En Style Dental somos expertos en la higiene dental y nos enorgullecemos de poner la última tecnología dental a disposición de nuestros clientes. Ofrecemos una amplia gama de servicios y un ambiente relajado, los cuáles son factores imprescindibles a la hora de cuidar a tu salud bucodental. No somos únicamente una clínica dental, sino también un equipo humano que hace que nuestros clientes se sientan a gusto. Si buscas a un dentista que te ayude a mantener tu dentadura intacta, a la misma vez que consiga que no sientas pánico al sentarte en el sillón dental, nosotros somos tu respuesta. Estamos aquí para ayudarte. Limpieza dental profesional ¿Te pones nervioso cada vez que vas al dentista? Entendemos que la odontofobia (miedo a los dentistas) es algo muy común, pero nuestro equipo, te aseguramos que es experto en hacerte sentir bien. Llevaremos todos los trabajos a tu ritmo y te explicaremos cada tratamiento en su totalidad. Ten la seguridad de que tanto tú como tus dientes están en buenas manos con nosotros. Carillas dentales Las carillas dentales implican la aplicación de una capa de material sobre el diente para mejorar su apariencia y proteger el diente original de daños. Las carillas están hechas a medida para cada diente y son la solución perfecta si tienes dientes descoloridos o desiguales y buscas la sonrisa de una estrella de Hollywood. Las carillas duran hasta 10 años y, por lo general, tardan de 1 a 2 semanas en implementarse, lo que las convierte en una excelente inversión. Facilidades Disponibilidad las 24 horas Bueno para niños Aparcamiento disponible Se aceptan tarjetas de crédito y débito Solo con cita previa Tratamiento dental Resinas 500,00 $ Las resinas dentales son restauraciones estéticas de los dientes, que se pueden utilizar en dientes dañados o cariados en las cuales el material que se utiliza es precisamente la resina. Ésta se trabaja al color del diente, por lo que el resultado … Más información Añadir al carrito Limpieza con ultrasonido 500,00 $ "
+  },
+  {
+    "nombre": "Clínica Dental AC",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Clínica Dental AC\nDirección: América del Norte 201, Cd. Madero, Tamps.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Consultorio Dental Doctora Jalil",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Consultorio Dental Doctora Jalil\nDirección: Francia 1209, Cd. Madero, Tamps.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Molar-Dent",
+    "preNota": 2,
+    "senales": "Sin web",
+    "contexto": "Negocio: Molar-Dent\nDirección: Leona Vicario 6, Santa Emilia, 93210 Poza Rica, Ver.\nCalificación en Google: sin calificación\nHorario: lunes: Cerrado · martes: Cerrado · miércoles: Cerrado · jueves: Cerrado · viernes: Cerrado · sábado: 10:00–16:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Clínica Dental de Vanguardia",
     "preNota": 3,
     "senales": "Cierra 19:30 · Sin web",
-    "contexto": "Negocio: Clínica Dental Aranza\nDirección: C. Mariano Urrea 356, Zona Centro, 35000 Gómez Palacio, Dgo.\nCalificación en Google: sin calificación\nHorario: lunes: 9:30–19:30 · martes: 9:30–19:30 · miércoles: 9:30–19:30 · jueves: 9:30–19:30 · viernes: 9:30–19:30 · sábado: 10:00–18:30 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica Dental de Vanguardia\nDirección: Calle 6 426, Cazones, Poza Rica, Ver.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–19:30 · martes: 9:00–19:30 · miércoles: 9:00–19:30 · jueves: 9:00–19:30 · viernes: 9:00–19:30 · sábado: 10:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica El Sol · Especialidades Odontológicas",
-    "preNota": 3,
-    "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Clínica El Sol · Especialidades Odontológicas\nDirección: Av. Hidalgo 413 Sur, Gómez Palacio, Dgo.\nCalificación en Google: sin calificación\nHorario: lunes: 15:00–19:00 · martes: 15:00–19:00 · miércoles: 15:00–19:00 · jueves: 15:00–19:00 · viernes: 15:00–19:00 · sábado: 10:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Mundo Dental",
-    "preNota": 3,
-    "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Mundo Dental\nDirección: Av. Hidalgo 118, Zona Centro, 35000 Gómez Palacio, Dgo.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–19:00 · martes: 10:00–19:00 · miércoles: 10:00–19:00 · jueves: 10:00–19:00 · viernes: 10:00–19:00 · sábado: Cerrado · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Consultorio Dental MR",
-    "preNota": 3,
-    "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Consultorio Dental MR\nDirección: Av. Filadelfia esq. C. Veinte 147, Gómez Palacio, Dgo.\nCalificación en Google: sin calificación\nHorario: lunes: 11:00–19:00 · martes: 11:00–19:00 · miércoles: 11:00–19:00 · jueves: 11:00–19:00 · viernes: 11:00–19:00 · sábado: 11:00–15:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Imagen Dental Gómez Palacio",
+    "nombre": "Clínica Dental 52",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Imagen Dental Gómez Palacio\nDirección: Blvd. Miguel Alemán 625, Plaza Alsuper, El Campestre, Gómez Palacio, Dgo.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica Dental 52\nDirección: Av. Independencia 302, Manuel Ávila Camacho, 93220 Poza Rica, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental (Blvd. Miguel Alemán 871)",
-    "preNota": 3,
-    "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Clínica Dental (Blvd. Miguel Alemán 871)\nDirección: Blvd. Miguel Alemán 871, Valle del Campestre, Gómez Palacio, Dgo.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–13:30, 16:00–19:00 · martes: 10:00–13:30, 16:00–19:00 · miércoles: 10:00–13:30, 16:00–19:00 · jueves: 10:00–13:30, 16:00–19:00 · viernes: 10:00–13:30, 16:00–19:00 · sábado: 10:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica Dental Odontología Especializada",
+    "nombre": "Clínica de Especialidades Dentales Bauza",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Odontología Especializada\nDirección: Av. Victoria 1845, Gómez Palacio, Dgo.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica de Especialidades Dentales Bauza\nDirección: Heriberto Kehoe Vicent 3, Altos, Obrera, 93260 Poza Rica, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental Santos",
+    "nombre": "Dental Health México Clinic",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Dental Health México Clinic\nDirección: Blvd. Adolfo Ruiz Cortines 1502, Cazones, 93230 Poza Rica, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Centro de Cuidado Dental",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Centro de Cuidado Dental\nDirección: Constitución 711, Tajín, Poza Rica, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Dentika Clínica Dental",
     "preNota": 2,
     "senales": "Cierra 20:00 · Sin web",
-    "contexto": "Negocio: Clínica Dental Santos\nDirección: Juan Gil 326, 25790 Monclova, Coah.\nCalificación en Google: sin calificación\nHorario: lunes: 9:30–20:00 · martes: 9:30–20:00 · miércoles: 9:30–20:00 · jueves: 9:30–20:00 · viernes: 9:30–20:00 · sábado: 9:30–16:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Dentika Clínica Dental\nDirección: Av. Gutiérrez Zamora 402B, Centro, Coatzacoalcos, Ver.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–20:00 · martes: 10:00–20:00 · miércoles: 10:00–20:00 · jueves: 10:00–20:00 · viernes: 10:00–20:00 · sábado: 10:00–15:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental (Blvd. Harold R. Pape)",
-    "preNota": 2,
-    "senales": "Cierra 20:00 · Sin web",
-    "contexto": "Negocio: Clínica Dental (Blvd. Harold R. Pape)\nDirección: Blvd. Harold R. Pape 1230 A, Estancias de San Juan Bautista, 25710 Monclova, Coah.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 10:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dra. Alejandra Chávez · Periodoncia e Implantes",
-    "preNota": 4,
-    "senales": "Cierra 19:00 · Sin chat en la web",
-    "contexto": "Negocio: Dra. Alejandra Chávez · Periodoncia e Implantes\nDirección: Corregidora 1001, local 32, Tecnológico, 25710 Monclova, Coah.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–19:00 · martes: 10:00–19:00 · miércoles: 10:00–19:00 · jueves: 10:00–19:00 · viernes: 10:00–19:00 · sábado: 10:00–14:00 · domingo: Cerrado\nWeb: https://drachavezperio.com/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDentista en Monclova | Dra. Alejandra Chávez | Periodoncista D R A . A L E J A N D R A C H V E Z Cargando Phone-volume Whatsapp Inicio Conóceme Tratamientos Limpieza Dental sin Dolor Implantes Dentales Testimonios Contacto Inicio Conóceme Tratamientos Limpieza Dental sin Dolor Implantes Dentales Testimonios Contacto Inicio Conóceme Tratamientos Limpieza Dental sin Dolor Implantes Dentales Testimonios Contacto Inicio Conóceme Tratamientos Limpieza Dental sin Dolor Implantes Dentales Testimonios Contacto Agendar Cita Dra. Alejandra Chávez Dentista en Monclova Estoy certificada por el Consejo Mexicano de Periodoncia y me especializo en la salud de las encías y tratamientos de implantes dentales. Agenda hoy mismo y recupera tu sonrisa. Llamar Agendar Cita Periodoncista en Monclova Soy la Dra. Alejandra Chávez , periodoncista certificada por el Consejo Mexicano de Periodoncia, con años de experiencia en el cuidado de la salud gingival. Mi enfoque está en ofrecer un trato personalizado y en utilizar técnicas avanzadas para asegurar que mis pacientes reciban el mejor tratamiento posible. A lo largo de mi carrera, he tenido el privilegio de formarme en prestigiosas instituciones y de obtener varias certificaciones que respaldan mi experiencia y compromiso con la salud bucal. Mis especialidades incluyen el tratamiento de enfermedades periodontales, implantes dentales y cirugía periodontal. Mi misión es ayudarte a lograr una sonrisa sana y duradera, priorizando siempre tu bienestar. Tratamientos Especializados en salud periodontal e implantes dentales para cuidar tus encías y mejorar tu sonrisa. Limpieza sin dolor Limpieza dental en Monclova con la avanzada tecnología Airflow, que elimina eficazmente la placa bacteriana y las manchas sin causar molestias. Ver Más Implantes Dentales Recupera la funcionalidad y estética de tu sonrisa con nuestros implantes dentales en Monclova, diseñados para ofrecer resultados duraderos y naturales. Ver Más Recubrimiento de encías Corrige la retracción gingival y mejora la apariencia de tu sonrisa con nuestro tratamiento de recubrimiento de encías en Monclova Recontorneo estético Mejora la armonía de tu sonrisa mediante el recontorneo estético en Monclova, ajustando el contorno de tus encías para una apariencia más equilibrada. IMPLANTES DENTALES Recupera tu sonrisa con implantes Straumann Recuperar los dientes perdidos es posible. En nuestra clínica trabajamos con sistemas de implantes dentales Straumann, una marca reconocida en el "
-  },
-  {
-    "nombre": "Gabinete Dental Prisma",
-    "preNota": 4,
-    "senales": "Cierra 18:00 · Sin chat en la web · Agenda en línea",
-    "contexto": "Negocio: Gabinete Dental Prisma\nDirección: Calle Miguel Blanco Ote. 123, Centro, 25700 Monclova, Coah.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–18:00 · martes: 9:00–18:00 · miércoles: 9:00–18:00 · jueves: 9:00–18:00 · viernes: 9:00–18:00 · sábado: 9:00–16:00 · domingo: Cerrado\nWeb: https://www.gabinetedentalprisma.com/\nChat o bot en la web: no se encontró\nAgenda en línea: sí\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nMédico Cirujano Dentista en Monclova INICIO SERVICIOS CONTACTO 866-632-2302 Acude con un médico dentista en Monclova que cuida de ti y tu salud bucal: Dr. Óscar Mario Medina Martínez Agenda una cita Acerca de Gabinete Dental Prisma Dr. Oscar Mario Medina Martínez Si lo que buscas es un médico dentista en Monclova especialista y profesional en el ramo, te ofrecemos nuestros servicios en el Gabinete Dental Prisma Dr. Oscar Mario Medina Martínez . Otorgamos una amplia gama de servicios con los cuales te ayudaremos a recuperar y mantener tu salud bucal . Contamos con un consultorio completamente equipado con instrumental y medicamentos para ayudarte a lucir una sonrisa y dentadura hermosas. El Dr. Oscar Mario Medina Martínez se mantiene en constante capacitación, por lo que brinda las mejores soluciones a tus necesidades. Además, pone a tu disposición los presupuestos más accesibles del medio, garantizando trabajos profesionales. Consúltalo, es uno de los mejores dentistas en la zona y te proporciona soluciones integrales a tus necesidades . Comunícate, te atenderá a la brevedad posible. Somos un consultorio dental con 10 años de experiencia y con especialistas certificados, así como con la mejor tecnología y atención personalizada Al ser cirujano dentista se especializa en: Rehabilitación bucal Prótesis fijas y removibles Cirugía con terceros molares Endodoncia Ortodoncia Blanqueamiento dental Button Button Button Agenda tu cita con un dentista profesional en Monclova Contact Us Nombre: Email: Teléfono: Mensaje: Gracias por contactarnos. Nos pondremos en contacto con usted tan pronto como sea posible Ups, hubo un error al enviar tu mensaje. Por favor, inténtelo de nuevo más tarde Dirección CALLE MIGUEL BLANCO OTE. 123 CENTRO, MONCLOVA, COAHUILA 25700 Cómo llegar Lun - Vie 09:00 - 18:00 Sábado 09:00 - 16:00 Domingo Cerrado Teléfonos Horario 866-632-2302 866-633-6805 866-120-8880 WhatsApp Email medinadr054@gmail.com 26.901280 -101.423160 10 15 false Médico Cirujano: Oscar Mario Medina Martínez Cédula Prof: 0595704 Institución: Universidad Autónoma De Nuevo León Profesión: Licenciatura como Médico Cirujano Dentista Aceptamos las siguientes formas de pago: AMEX Cheque Depósito Efectivo Mastercard Paypal Transferencia Vales Visa Tarjeta de Crédito Tarjeta de Débito Oxxo SPEI Claro pay Samsung pay CoDi Apple pay Baz Mercado pago Seven Eleven Carnet Engage --- Guardar Estilo del botón Calendario &copy; 2026 GABINETE DENTAL PRISMA DR. OSCAR MARIO MEDINA MARTÍNEZ Shar"
-  },
-  {
-    "nombre": "Dr. Jorge Eduardo Favela Vázquez",
-    "preNota": 2,
-    "senales": "Cierra 20:00 · Sin web",
-    "contexto": "Negocio: Dr. Jorge Eduardo Favela Vázquez\nDirección: C. de la Fuente 207, Zona Centro, Monclova, Coah.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 9:00–13:30 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dra. Cristina Villegas · Odontopediatra",
-    "preNota": 3,
-    "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Dra. Cristina Villegas · Odontopediatra\nDirección: C. Manuel Acuña 408, Pípila, 25748 Monclova, Coah.\nCalificación en Google: sin calificación\nHorario: lunes: 10:00–19:00 · martes: 10:00–19:00 · miércoles: 10:00–19:00 · jueves: 10:00–19:00 · viernes: 10:00–19:00 · sábado: 10:00–19:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dental Monclova",
+    "nombre": "Clínica Dental del Golfo",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Dental Monclova\nDirección: Benito Juárez, Centro, Monclova, Coah.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Clínica Dental del Golfo\nDirección: Av. Benito Juárez 302, Centro, 96400 Coatzacoalcos, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "McDental Victoria",
-    "preNota": 1,
-    "senales": "Cierra 20:00 · No se pudo leer su web",
-    "contexto": "Negocio: McDental Victoria\nDirección: C. Miguel Hidalgo 418, Zona Centro, 87000 Cd. Victoria, Tamps.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 9:00–20:00 · domingo: Cerrado\nWeb: https://cita.mcdental.com.mx/sucursal/victoria (no se pudo leer)\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dental Victoria",
-    "preNota": 3,
-    "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Dental Victoria\nDirección: Mariano Matamoros 425, Zona Centro, 87000 Cd. Victoria, Tamps.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–19:00 · martes: 9:00–19:00 · miércoles: 9:00–19:00 · jueves: 9:00–19:00 · viernes: 9:00–19:00 · sábado: 8:00–16:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dra. Norma Grauzas Rubio",
+    "nombre": "Consultorio Dental Coatzacoalcos",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Dra. Norma Grauzas Rubio\nDirección: Zacatecas 616, Valle de Aguayo, 87020 Cd. Victoria, Tamps.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Consultorio Dental Coatzacoalcos\nDirección: 18 de Marzo 224A, Centro, Coatzacoalcos, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Dental Pro Clínica Dental",
+    "nombre": "Dental Oscis",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Dental Pro Clínica Dental\nDirección: Calle 16 Norberto Treviño Zapata 120, Cd. Victoria, Tamps.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Fri-Dental",
-    "preNota": 1,
-    "senales": "Cierra 21:00 · Sin web",
-    "contexto": "Negocio: Fri-Dental\nDirección: Miguel Alemán Valdés, Col. Rosa, 87030 Cd. Victoria, Tamps.\nCalificación en Google: sin calificación\nHorario: lunes: 17:00–21:00 · martes: 17:00–21:00 · miércoles: 17:00–21:00 · jueves: 17:00–21:00 · viernes: 17:00–21:00 · sábado: 12:00–17:00 · domingo: 12:00–17:00\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Dental Oscis\nDirección: Av. Hilario Rodríguez Malpica 209, Centro, 96400 Coatzacoalcos, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   }
 ]

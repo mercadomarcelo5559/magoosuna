@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-08: Gómez Palacio, Monclova y Ciudad Victoria.
+// Lote del 2026-12-09: Ciudad Madero, Poza Rica y Coatzacoalcos.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -37,41 +37,37 @@ const lugar = (id, nombre, direccion, tel, web, extra = {}) => ({
 });
 
 const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
-const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Gómez Palacio Centro, Gómez Palacio, Durango',
+    textQuery: 'dentista en Ciudad Madero Centro, Ciudad Madero, Tamaulipas',
     places: [
-      lugar('dental-aranza', 'Clínica Dental Aranza', 'C. Mariano Urrea 356, Zona Centro, 35000 Gómez Palacio, Dgo.', '+52 871 714 7190', '', { h: { ...LV([9.5, 19.5]), 6: [10, 18.5] } }),
-      lugar('clinica-el-sol-gp', 'Clínica El Sol · Especialidades Odontológicas', 'Av. Hidalgo 413 Sur, Gómez Palacio, Dgo.', '+52 871 723 5535', '', { h: { ...LV([15, 19]), 6: [10, 14] } }),
-      lugar('mundo-dental-gp', 'Mundo Dental', 'Av. Hidalgo 118, Zona Centro, 35000 Gómez Palacio, Dgo.', '+52 871 714 0691', '', { h: LV([10, 19]) }),
-      lugar('consultorio-dental-mr', 'Consultorio Dental MR', 'Av. Filadelfia esq. C. Veinte 147, Gómez Palacio, Dgo.', '+52 871 223 5481', '', { h: { ...LV([11, 19]), 6: [11, 15] } }),
-      lugar('imagen-dental-gp', 'Imagen Dental Gómez Palacio', 'Blvd. Miguel Alemán 625, Plaza Alsuper, El Campestre, Gómez Palacio, Dgo.', '+52 871 688 4085', ''),
-      lugar('clinica-dental-valle-campestre', 'Clínica Dental (Blvd. Miguel Alemán 871)', 'Blvd. Miguel Alemán 871, Valle del Campestre, Gómez Palacio, Dgo.', '+52 871 174 9682', '', { h: { ...LV([[10, 13.5], [16, 19]]), 6: [10, 14] } }),
-      lugar('odontologia-especializada-gp', 'Clínica Dental Odontología Especializada', 'Av. Victoria 1845, Gómez Palacio, Dgo.', '+52 871 714 2134', ''),
+      lugar('luvory-dental', 'Luvory Dental Clinic', 'Av. Jalisco 209, Monte Verde, 89420 Cd. Madero, Tamps.', '+52 833 149 5952', ''),
+      lugar('one-dent-carranza', 'One Dent (Calle Carranza)', 'Genovevo Rivas Guillén 300, 89510 Cd. Madero, Tamps.', '+52 833 215 0204', ''),
+      lugar('one-dent-especialistas', 'One Dent Especialistas Odontológicos', 'B. Juárez 104, 89450 Cd. Madero, Tamps.', '+52 833 210 0246', '', { h: { ...LV([9.5, 20]), 6: [10, 17] } }),
+      lugar('style-dental-madero', 'Style Dental', 'Jaumave 506, Vicente Guerrero, 89570 Cd. Madero, Tamps.', '+52 833 323 4431', 'https://style-dental.ueniweb.com/'),
+      lugar('clinica-dental-ac-madero', 'Clínica Dental AC', 'América del Norte 201, Cd. Madero, Tamps.', '+52 833 210 1685', ''),
+      lugar('dra-jalil-madero', 'Consultorio Dental Doctora Jalil', 'Francia 1209, Cd. Madero, Tamps.', '+52 833 221 2745', ''),
     ],
   },
   {
-    textQuery: 'dentista en Monclova Centro, Monclova, Coahuila',
+    textQuery: 'dentista en Poza Rica Centro, Poza Rica, Veracruz',
     places: [
-      lugar('dental-santos-monclova', 'Clínica Dental Santos', 'Juan Gil 326, 25790 Monclova, Coah.', '+52 866 651 6784', '', { h: { ...LV([9.5, 20]), 6: [9.5, 16] } }),
-      lugar('clinica-dental-pape', 'Clínica Dental (Blvd. Harold R. Pape)', 'Blvd. Harold R. Pape 1230 A, Estancias de San Juan Bautista, 25710 Monclova, Coah.', '+52 866 639 0595', '', { h: { ...LV([9, 20]), 6: [10, 14] } }),
-      lugar('dra-alejandra-chavez', 'Dra. Alejandra Chávez · Periodoncia e Implantes', 'Corregidora 1001, local 32, Tecnológico, 25710 Monclova, Coah.', '+52 866 120 6824', 'https://drachavezperio.com/', { h: { ...LV([10, 19]), 6: [10, 14] } }),
-      lugar('gabinete-dental-prisma', 'Gabinete Dental Prisma', 'Calle Miguel Blanco Ote. 123, Centro, 25700 Monclova, Coah.', '+52 866 632 2302', 'https://www.gabinetedentalprisma.com/', { h: { ...LV([9, 18]), 6: [9, 16] } }),
-      lugar('dr-jorge-favela', 'Dr. Jorge Eduardo Favela Vázquez', 'C. de la Fuente 207, Zona Centro, Monclova, Coah.', '+52 866 633 0133', '', { h: { ...LV([9, 20]), 6: [9, 13.5] } }),
-      lugar('dra-cristina-villegas', 'Dra. Cristina Villegas · Odontopediatra', 'C. Manuel Acuña 408, Pípila, 25748 Monclova, Coah.', '+52 866 101 8230', '', { h: LS([10, 19]) }),
-      lugar('dental-monclova', 'Dental Monclova', 'Benito Juárez, Centro, Monclova, Coah.', '+52 866 156 5029', ''),
+      lugar('molar-dent', 'Molar-Dent', 'Leona Vicario 6, Santa Emilia, 93210 Poza Rica, Ver.', '+52 782 145 1204', '', { h: { 6: [10, 16] } }),
+      lugar('dental-vanguardia-pr', 'Clínica Dental de Vanguardia', 'Calle 6 426, Cazones, Poza Rica, Ver.', '+52 782 822 3996', '', { h: { ...LV([9, 19.5]), 6: [10, 14] } }),
+      lugar('clinica-dental-52', 'Clínica Dental 52', 'Av. Independencia 302, Manuel Ávila Camacho, 93220 Poza Rica, Ver.', '+52 782 147 2525', ''),
+      lugar('dental-bauza', 'Clínica de Especialidades Dentales Bauza', 'Heriberto Kehoe Vicent 3, Altos, Obrera, 93260 Poza Rica, Ver.', '+52 782 824 6426', ''),
+      lugar('dental-health-mexico', 'Dental Health México Clinic', 'Blvd. Adolfo Ruiz Cortines 1502, Cazones, 93230 Poza Rica, Ver.', '+52 782 161 4375', ''),
+      lugar('centro-cuidado-dental-pr', 'Centro de Cuidado Dental', 'Constitución 711, Tajín, Poza Rica, Ver.', '+52 782 117 6337', ''),
     ],
   },
   {
-    textQuery: 'dentista en Ciudad Victoria Centro, Ciudad Victoria, Tamaulipas',
+    textQuery: 'dentista en Coatzacoalcos Centro, Coatzacoalcos, Veracruz',
     places: [
-      lugar('mcdental-victoria', 'McDental Victoria', 'C. Miguel Hidalgo 418, Zona Centro, 87000 Cd. Victoria, Tamps.', '+52 834 315 5948', 'https://cita.mcdental.com.mx/sucursal/victoria', { h: LS([9, 20]) }),
-      lugar('dental-victoria', 'Dental Victoria', 'Mariano Matamoros 425, Zona Centro, 87000 Cd. Victoria, Tamps.', '+52 834 305 0449', '', { h: { ...LV([9, 19]), 6: [8, 16] } }),
-      lugar('dra-norma-grauzas', 'Dra. Norma Grauzas Rubio', 'Zacatecas 616, Valle de Aguayo, 87020 Cd. Victoria, Tamps.', '+52 834 118 2360', ''),
-      lugar('zurit-dental', 'Zurit Dental Studio', 'Calle 16, Norberto Treviño Zapata, 87020 Cd. Victoria, Tamps.', '+52 834 428 5820', '', { h: { ...LV([9, 20]), 6: [9, 14] } }),
-      lugar('dental-pro-victoria', 'Dental Pro Clínica Dental', 'Calle 16 Norberto Treviño Zapata 120, Cd. Victoria, Tamps.', '+52 834 118 7943', ''),
-      lugar('fri-dental', 'Fri-Dental', 'Miguel Alemán Valdés, Col. Rosa, 87030 Cd. Victoria, Tamps.', '+52 834 196 9471', '', { h: { ...LV([17, 21]), 6: [12, 17], 0: [12, 17] } }),
+      lugar('dentika-coatza', 'Dentika Clínica Dental', 'Av. Gutiérrez Zamora 402B, Centro, Coatzacoalcos, Ver.', '+52 921 212 1084', '', { h: { ...LV([10, 20]), 6: [10, 15] } }),
+      lugar('dentalcare-coatza', 'Clínica Dentalcare', 'Francisco I. Madero 2900, Puerto México, Coatzacoalcos, Ver.', '+52 921 104 3908', '', { h: { ...LV([[8, 14], [16, 20]]), 6: [8, 14] } }),
+      lugar('dental-del-golfo-coatza', 'Clínica Dental del Golfo', 'Av. Benito Juárez 302, Centro, 96400 Coatzacoalcos, Ver.', '+52 921 109 9266', ''),
+      lugar('consultorio-dental-coatza', 'Consultorio Dental Coatzacoalcos', '18 de Marzo 224A, Centro, Coatzacoalcos, Ver.', '+52 922 109 6940', ''),
+      lugar('dental-oscis', 'Dental Oscis', 'Av. Hilario Rodríguez Malpica 209, Centro, 96400 Coatzacoalcos, Ver.', '+52 921 142 0062', ''),
     ],
   },
 ];
