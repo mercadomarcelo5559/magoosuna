@@ -1,130 +1,154 @@
 [
   {
-    "id": "2rmay04c2zpm",
+    "id": "i1wmkb00fphd",
     "nota": 6,
-    "nombre": "Clínica Dental de Vanguardia",
-    "motivo": "Cierra 19:30 y sábado 14:00; sin web ni agenda en línea.",
+    "nombre": "Clínica Dental Mar",
+    "motivo": "Cierra 19:00 y no abre fines de semana según su ficha; sin web.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "k23q4kjadpga",
+    "nota": 6,
+    "nombre": "Consultorio Clínico Dental (Dentista Tehuacán)",
+    "motivo": "Cierra de 14:00 a 16:00 y sábado 14:00; sin web ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "qxjgpcg1jgty",
+    "nota": 6,
+    "nombre": "Dr. Herbert Fuentes Peraza · Cirugía Maxilofacial",
+    "motivo": "Cirujano maxilofacial que solo abre de 16:00 a 20:00 entre semana; WhatsApp en su web, sin chat.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "9nppqbvxvl6l",
+    "nota": 6,
+    "nombre": "Consultorio Dental Viodent",
+    "motivo": "Entre semana solo abre de 14:30 a 21:00; sin web ni agenda en línea.",
+    "senales": "Cierra 21:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "39yylfbwqwdh",
+    "nota": 5,
+    "nombre": "Dr. Francisco José Valencia Cruz",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
     "senales": "Cierra 19:30 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "es4swlh9ckp7",
+    "id": "wdkxksesk66u",
     "nota": 5,
-    "nombre": "Dentika Clínica Dental",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
+    "nombre": "Go Dentist Consultorio Dental",
+    "motivo": "Consultorio familiar sin web ni agenda en línea; sábado cierra 15:00.",
+    "senales": "Cierra 19:30 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "vwae91bhq6nb",
+    "nota": 5,
+    "nombre": "C.D. Elsa Patricia Méndez Vergara",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "82b1d3ly0d45",
+    "id": "1cxsa84voeg6",
     "nota": 5,
-    "nombre": "Molar-Dent",
-    "motivo": "Agenda por teléfono; sábado cierra 16:00 y domingo no abre.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "m54cbxpey72j",
-    "nota": 5,
-    "nombre": "One Dent Especialistas Odontológicos",
-    "motivo": "Especialistas sin web ni agenda en línea; sábado cierra 17:00.",
+    "nombre": "Clínica Dental \"del Ángel\"",
+    "motivo": "Sin web ni agenda en línea; cierra 20:00 y domingo.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "it7wfx0xaivv",
+    "id": "c46zx72fblpt",
     "nota": 5,
-    "nombre": "Style Dental",
-    "motivo": "Ortodoncista con WhatsApp en su página, sin chat ni agenda en línea.",
-    "senales": "Sin chat en la web",
+    "nombre": "Clínica Dental Guadalupe",
+    "motivo": "Sin web ni agenda en línea; domingo no abre.",
+    "senales": "Cierra 20:30 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "qbvmnhl019db",
+    "id": "4f7p5hy1nax7",
     "nota": 5,
-    "nombre": "Centro de Cuidado Dental",
+    "nombre": "Clínica Dental Zerón",
+    "motivo": "Sin web ni agenda en línea; domingo no abre.",
+    "senales": "Cierra 20:30 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "2bkmu76uhpt9",
+    "nota": 5,
+    "nombre": "Consultorio Dental Dr. Gonzalo Perea",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "1s6h1w6fddpq",
+    "nota": 5,
+    "nombre": "Dr. Miguel Ángel López Solís",
+    "motivo": "Sin web ni agenda en línea; cierra 20:00 y domingo.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "5tcl6qard7gg",
+    "nota": 5,
+    "nombre": "Clínica Dental Tehuacán",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "p8f1domqsb4a",
+    "id": "g16vi199trtf",
     "nota": 5,
-    "nombre": "Clínica de Especialidades Dentales Bauza",
-    "motivo": "Especialidades sin web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "h0fph2h0qba0",
-    "nota": 5,
-    "nombre": "Clínica Dental 52",
+    "nombre": "Consultorio Dental (Av. 4 #503)",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "hvectakjfag4",
+    "id": "an1a8qjjmxrg",
     "nota": 5,
-    "nombre": "Clínica Dental AC",
+    "nombre": "Consultorio Dental Velmar",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "7eblcp5o5bw7",
+    "id": "77yzgonrjnqe",
     "nota": 5,
-    "nombre": "Clínica Dental del Golfo",
+    "nombre": "Dentis Clínica Dental",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ad7m5h3eczfb",
+    "id": "dykuazm8oanh",
     "nota": 5,
-    "nombre": "Consultorio Dental Coatzacoalcos",
+    "nombre": "Dentista Gustavo Gaytán Salim",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "o7242vda9r1d",
+    "id": "z093kl7oo0h7",
     "nota": 5,
-    "nombre": "Consultorio Dental Doctora Jalil",
+    "nombre": "Dentista Víctor Fernández Corona",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "cn0fq72s4shx",
-    "nota": 5,
-    "nombre": "Dental Health México Clinic",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "xk8bm2fs5d3c",
-    "nota": 5,
-    "nombre": "Dental Oscis",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "y0s9dcodcz9i",
-    "nota": 5,
-    "nombre": "Luvory Dental Clinic",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "x7uv672rxv31",
-    "nota": 5,
-    "nombre": "One Dent (Calle Carranza)",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
+    "id": "s1fswgsv6oy2",
+    "nota": 3,
+    "nombre": "Dentalist Tehuacán",
+    "motivo": "Cadena con agenda en línea en su web.",
+    "senales": "Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
 ]

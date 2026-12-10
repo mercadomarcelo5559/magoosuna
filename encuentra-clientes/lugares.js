@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-09: Ciudad Madero, Poza Rica y Coatzacoalcos.
+// Lote del 2026-12-10: Córdoba, Orizaba y Tehuacán.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -37,37 +37,40 @@ const lugar = (id, nombre, direccion, tel, web, extra = {}) => ({
 });
 
 const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
+const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Ciudad Madero Centro, Ciudad Madero, Tamaulipas',
+    textQuery: 'dentista en Córdoba Centro, Córdoba, Veracruz',
     places: [
-      lugar('luvory-dental', 'Luvory Dental Clinic', 'Av. Jalisco 209, Monte Verde, 89420 Cd. Madero, Tamps.', '+52 833 149 5952', ''),
-      lugar('one-dent-carranza', 'One Dent (Calle Carranza)', 'Genovevo Rivas Guillén 300, 89510 Cd. Madero, Tamps.', '+52 833 215 0204', ''),
-      lugar('one-dent-especialistas', 'One Dent Especialistas Odontológicos', 'B. Juárez 104, 89450 Cd. Madero, Tamps.', '+52 833 210 0246', '', { h: { ...LV([9.5, 20]), 6: [10, 17] } }),
-      lugar('style-dental-madero', 'Style Dental', 'Jaumave 506, Vicente Guerrero, 89570 Cd. Madero, Tamps.', '+52 833 323 4431', 'https://style-dental.ueniweb.com/'),
-      lugar('clinica-dental-ac-madero', 'Clínica Dental AC', 'América del Norte 201, Cd. Madero, Tamps.', '+52 833 210 1685', ''),
-      lugar('dra-jalil-madero', 'Consultorio Dental Doctora Jalil', 'Francia 1209, Cd. Madero, Tamps.', '+52 833 221 2745', ''),
+      lugar('dr-herbert-fuentes', 'Dr. Herbert Fuentes Peraza · Cirugía Maxilofacial', 'Calle 10 #722 entre Av. 7 y 9, San José, Córdoba, Ver.', '+52 271 714 2054', 'https://www.cirugiamaxilofacialdecordoba.com/index.html', { h: { ...LV([16, 20]), 6: [11, 14] } }),
+      lugar('consultorio-dental-av4-cordoba', 'Consultorio Dental (Av. 4 #503)', 'Av. 4 #503, Centro, 94500 Córdoba, Ver.', '+52 271 714 6226', ''),
+      lugar('dentis-cordoba', 'Dentis Clínica Dental', 'Av. 22 #1203, Los Filtros, 94510 Córdoba, Ver.', '+52 271 712 5341', ''),
+      lugar('dental-velmar', 'Consultorio Dental Velmar', 'Calle 7 #520, Centro, 94500 Córdoba, Ver.', '+52 271 128 3627', ''),
+      lugar('dr-miguel-lopez-solis', 'Dr. Miguel Ángel López Solís', 'Av. 4 #924-A, Centro, 94500 Córdoba, Ver.', '+52 271 712 5891', '', { h: LS([9, 20]) }),
+      lugar('dr-victor-fernandez-corona', 'Dentista Víctor Fernández Corona', 'Av. 4 #1106, Centro, 94500 Córdoba, Ver.', '+52 271 114 6400', ''),
+      lugar('cd-elsa-mendez', 'C.D. Elsa Patricia Méndez Vergara', 'Calle 17 #606, Miguel Hidalgo, 94500 Córdoba, Ver.', '+52 271 709 0926', '', { h: LV([9.5, 20]) }),
     ],
   },
   {
-    textQuery: 'dentista en Poza Rica Centro, Poza Rica, Veracruz',
+    textQuery: 'dentista en Orizaba Centro, Orizaba, Veracruz',
     places: [
-      lugar('molar-dent', 'Molar-Dent', 'Leona Vicario 6, Santa Emilia, 93210 Poza Rica, Ver.', '+52 782 145 1204', '', { h: { 6: [10, 16] } }),
-      lugar('dental-vanguardia-pr', 'Clínica Dental de Vanguardia', 'Calle 6 426, Cazones, Poza Rica, Ver.', '+52 782 822 3996', '', { h: { ...LV([9, 19.5]), 6: [10, 14] } }),
-      lugar('clinica-dental-52', 'Clínica Dental 52', 'Av. Independencia 302, Manuel Ávila Camacho, 93220 Poza Rica, Ver.', '+52 782 147 2525', ''),
-      lugar('dental-bauza', 'Clínica de Especialidades Dentales Bauza', 'Heriberto Kehoe Vicent 3, Altos, Obrera, 93260 Poza Rica, Ver.', '+52 782 824 6426', ''),
-      lugar('dental-health-mexico', 'Dental Health México Clinic', 'Blvd. Adolfo Ruiz Cortines 1502, Cazones, 93230 Poza Rica, Ver.', '+52 782 161 4375', ''),
-      lugar('centro-cuidado-dental-pr', 'Centro de Cuidado Dental', 'Constitución 711, Tajín, Poza Rica, Ver.', '+52 782 117 6337', ''),
+      lugar('dental-del-angel', 'Clínica Dental "del Ángel"', 'Norte 3 esq. Poniente 14 #711, 94300 Orizaba, Ver.', '+52 272 146 0790', '', { h: { ...LV([10, 20]), 6: [10, 17] } }),
+      lugar('go-dentist', 'Go Dentist Consultorio Dental', 'Norte 2 y Oriente 35, San Juan Bautista, 94310 Orizaba, Ver.', '+52 272 280 9658', '', { h: { ...LV([10, 19.5]), 6: [10, 15] } }),
+      lugar('dr-gustavo-gaytan', 'Dentista Gustavo Gaytán Salim', 'Sur 4 #94, entre Poniente 7 y 9, Centro, 94300 Orizaba, Ver.', '+52 272 123 9068', ''),
+      lugar('viodent', 'Consultorio Dental Viodent', 'Norte 20-A #114, entre Oriente 15 y 17, Emiliano Zapata Norte, 94320 Orizaba, Ver.', '+52 272 722 1544', '', { h: { ...LV([14.5, 21]), 6: [9, 19] } }),
+      lugar('dr-gonzalo-perea', 'Consultorio Dental Dr. Gonzalo Perea', 'Oriente 7 #607, Centro, 94300 Orizaba, Ver.', '+52 272 141 8802', '', { h: { ...LV([10, 20]), 6: [9, 14] } }),
+      lugar('clinica-dental-mar', 'Clínica Dental Mar', '16 de Septiembre entre Madero y de la Fuente, El Espinal, 94330 Orizaba, Ver.', '+52 272 703 9767', '', { h: LV([10, 19]) }),
     ],
   },
   {
-    textQuery: 'dentista en Coatzacoalcos Centro, Coatzacoalcos, Veracruz',
+    textQuery: 'dentista en Tehuacán Centro, Tehuacán, Puebla',
     places: [
-      lugar('dentika-coatza', 'Dentika Clínica Dental', 'Av. Gutiérrez Zamora 402B, Centro, Coatzacoalcos, Ver.', '+52 921 212 1084', '', { h: { ...LV([10, 20]), 6: [10, 15] } }),
-      lugar('dentalcare-coatza', 'Clínica Dentalcare', 'Francisco I. Madero 2900, Puerto México, Coatzacoalcos, Ver.', '+52 921 104 3908', '', { h: { ...LV([[8, 14], [16, 20]]), 6: [8, 14] } }),
-      lugar('dental-del-golfo-coatza', 'Clínica Dental del Golfo', 'Av. Benito Juárez 302, Centro, 96400 Coatzacoalcos, Ver.', '+52 921 109 9266', ''),
-      lugar('consultorio-dental-coatza', 'Consultorio Dental Coatzacoalcos', '18 de Marzo 224A, Centro, Coatzacoalcos, Ver.', '+52 922 109 6940', ''),
-      lugar('dental-oscis', 'Dental Oscis', 'Av. Hilario Rodríguez Malpica 209, Centro, 96400 Coatzacoalcos, Ver.', '+52 921 142 0062', ''),
+      lugar('dental-guadalupe-tehuacan', 'Clínica Dental Guadalupe', 'Independencia Oriente 502, Centro, Tehuacán, Pue.', '+52 238 383 0522', '', { h: LS([9.5, 20.5]) }),
+      lugar('dental-zeron', 'Clínica Dental Zerón', 'Calle 9 Sur 318-320, La Purísima, Tehuacán, Pue.', '+52 238 401 6960', '', { h: LS([9.5, 20.5]) }),
+      lugar('consultorio-clinico-dental-tehuacan', 'Consultorio Clínico Dental (Dentista Tehuacán)', 'Calle 2 Oriente 123, Centro, Tehuacán, Pue.', '+52 238 383 3668', '', { h: { ...LV([[9, 14], [16, 19]]), 6: [10, 14] } }),
+      lugar('clinica-dental-tehuacan', 'Clínica Dental Tehuacán', 'Calle 1 Norte 133, Centro, 75700 Tehuacán, Pue.', '+52 238 382 4498', ''),
+      lugar('dentalist-tehuacan', 'Dentalist Tehuacán', 'De la 30 Norte 116, Zona Alta, Tehuacán, Pue.', '+52 238 120 2270', 'https://dentalist.mx/'),
+      lugar('dr-francisco-valencia', 'Dr. Francisco José Valencia Cruz', '1 Poniente 106, int. 8, Tehuacán, Pue.', '+52 238 382 4089', '', { h: { ...LV([10, 19.5]), 6: [10, 15] } }),
     ],
   },
 ];

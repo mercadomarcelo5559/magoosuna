@@ -97,10 +97,10 @@ Ciudad Victoria Centro, Ciudad Victoria, Tamaulipas
 Ciudad Madero Centro, Ciudad Madero, Tamaulipas
 Poza Rica Centro, Poza Rica, Veracruz
 Coatzacoalcos Centro, Coatzacoalcos, Veracruz
-# PENDIENTES
 Córdoba Centro, Córdoba, Veracruz
 Orizaba Centro, Orizaba, Veracruz
 Tehuacán Centro, Tehuacán, Puebla
+# PENDIENTES
 Tulancingo Centro, Tulancingo, Hidalgo
 Zamora Centro, Zamora, Michoacán
 Acapulco Costera, Acapulco, Guerrero
