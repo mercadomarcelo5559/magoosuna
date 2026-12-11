@@ -1,154 +1,130 @@
 [
   {
-    "id": "i1wmkb00fphd",
-    "nota": 6,
-    "nombre": "Clínica Dental Mar",
-    "motivo": "Cierra 19:00 y no abre fines de semana según su ficha; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
+    "id": "gkqdna1gttbc",
+    "nota": 7,
+    "nombre": "Dental Diproy",
+    "motivo": "Atiende pacientes en español e inglés (tiene número de Canadá/EE. UU.); su web solo da teléfono y correo, sin chat ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "k23q4kjadpga",
+    "id": "6mjwrx1lvo3n",
     "nota": 6,
-    "nombre": "Consultorio Clínico Dental (Dentista Tehuacán)",
-    "motivo": "Cierra de 14:00 a 16:00 y sábado 14:00; sin web ni agenda en línea.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "qxjgpcg1jgty",
-    "nota": 6,
-    "nombre": "Dr. Herbert Fuentes Peraza · Cirugía Maxilofacial",
-    "motivo": "Cirujano maxilofacial que solo abre de 16:00 a 20:00 entre semana; WhatsApp en su web, sin chat.",
-    "senales": "Cierra 20:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "9nppqbvxvl6l",
-    "nota": 6,
-    "nombre": "Consultorio Dental Viodent",
-    "motivo": "Entre semana solo abre de 14:30 a 21:00; sin web ni agenda en línea.",
-    "senales": "Cierra 21:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "39yylfbwqwdh",
-    "nota": 5,
-    "nombre": "Dr. Francisco José Valencia Cruz",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
+    "nombre": "Anteea Clínica Dental",
+    "motivo": "Cierra 19:30 y sábado 15:30; sin web ni agenda en línea.",
     "senales": "Cierra 19:30 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "wdkxksesk66u",
-    "nota": 5,
-    "nombre": "Go Dentist Consultorio Dental",
-    "motivo": "Consultorio familiar sin web ni agenda en línea; sábado cierra 15:00.",
-    "senales": "Cierra 19:30 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "vwae91bhq6nb",
-    "nota": 5,
-    "nombre": "C.D. Elsa Patricia Méndez Vergara",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
+    "id": "vv0igjeaxqu1",
+    "nota": 6,
+    "nombre": "CEO Clinic",
+    "motivo": "Entre semana solo abre de 16:00 a 20:00; sin web ni agenda en línea.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "1cxsa84voeg6",
+    "id": "rsf1st7huhfz",
     "nota": 5,
-    "nombre": "Clínica Dental \"del Ángel\"",
+    "nombre": "Clínica Dental Dra. Ivonne A. Malagón",
+    "motivo": "Sin web ni agenda en línea; sábado solo abre por la tarde.",
+    "senales": "Cierra 20:30 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "cjtxj21buol0",
+    "nota": 5,
+    "nombre": "Clínica Dental Orthodontics",
     "motivo": "Sin web ni agenda en línea; cierra 20:00 y domingo.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "c46zx72fblpt",
+    "id": "bzlre5jde08f",
     "nota": 5,
-    "nombre": "Clínica Dental Guadalupe",
-    "motivo": "Sin web ni agenda en línea; domingo no abre.",
-    "senales": "Cierra 20:30 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "4f7p5hy1nax7",
-    "nota": 5,
-    "nombre": "Clínica Dental Zerón",
-    "motivo": "Sin web ni agenda en línea; domingo no abre.",
-    "senales": "Cierra 20:30 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "2bkmu76uhpt9",
-    "nota": 5,
-    "nombre": "Consultorio Dental Dr. Gonzalo Perea",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
+    "nombre": "Clínica Dental ProDent Zamora",
+    "motivo": "Sin web ni agenda en línea; no abre fines de semana según su ficha.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "1s6h1w6fddpq",
+    "id": "5mohnextpyxc",
     "nota": 5,
-    "nombre": "Dr. Miguel Ángel López Solís",
-    "motivo": "Sin web ni agenda en línea; cierra 20:00 y domingo.",
+    "nombre": "Dental Plus Clínica de Especialidades Odontológicas",
+    "motivo": "Clínica de especialidades sin web ni agenda en línea; sábado cierra 14:00.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "5tcl6qard7gg",
+    "id": "xdyvb3ayk7ud",
     "nota": 5,
-    "nombre": "Clínica Dental Tehuacán",
+    "nombre": "Clínica Dental y Facial Jenifer Diego",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "g16vi199trtf",
+    "id": "ka2ak16avsuv",
     "nota": 5,
-    "nombre": "Consultorio Dental (Av. 4 #503)",
+    "nombre": "Clínica Médico Dental",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "an1a8qjjmxrg",
+    "id": "6vu1vodd26ku",
     "nota": 5,
-    "nombre": "Consultorio Dental Velmar",
+    "nombre": "Consultorio Dental Coral",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "77yzgonrjnqe",
+    "id": "cskfaaaarces",
     "nota": 5,
-    "nombre": "Dentis Clínica Dental",
+    "nombre": "Consultorio Dental Medic",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "dykuazm8oanh",
+    "id": "cgtnmoabof5u",
     "nota": 5,
-    "nombre": "Dentista Gustavo Gaytán Salim",
+    "nombre": "Dentista Acapulco",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "z093kl7oo0h7",
+    "id": "r4z443kqphzd",
     "nota": 5,
-    "nombre": "Dentista Víctor Fernández Corona",
+    "nombre": "Odontoclinik",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "s1fswgsv6oy2",
-    "nota": 3,
-    "nombre": "Dentalist Tehuacán",
-    "motivo": "Cadena con agenda en línea en su web.",
-    "senales": "Sin chat en la web · Agenda en línea",
+    "id": "ibc3eevdxey4",
+    "nota": 5,
+    "nombre": "Ortodoncia Dentista",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "x42i0a6fsxa8",
+    "nota": 5,
+    "nombre": "Vgdent Clínica de Especialidades Odontológicas",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "ps23sk7qnjni",
+    "nota": 5,
+    "nombre": "Vit Dent Tulancingo",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
     "evidencia": ""
   }
 ]

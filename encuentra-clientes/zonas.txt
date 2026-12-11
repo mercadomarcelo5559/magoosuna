@@ -100,10 +100,10 @@ Coatzacoalcos Centro, Coatzacoalcos, Veracruz
 Córdoba Centro, Córdoba, Veracruz
 Orizaba Centro, Orizaba, Veracruz
 Tehuacán Centro, Tehuacán, Puebla
-# PENDIENTES
 Tulancingo Centro, Tulancingo, Hidalgo
 Zamora Centro, Zamora, Michoacán
 Acapulco Costera, Acapulco, Guerrero
+# PENDIENTES
 Chilpancingo Centro, Chilpancingo, Guerrero
 Tapachula Centro, Tapachula, Chiapas
 San Cristóbal de las Casas Centro, San Cristóbal de las Casas, Chiapas

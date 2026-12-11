@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-10: Córdoba, Orizaba y Tehuacán.
+// Lote del 2026-12-11: Tulancingo, Zamora y Acapulco (Costera).
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,37 +40,36 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Córdoba Centro, Córdoba, Veracruz',
+    textQuery: 'dentista en Tulancingo Centro, Tulancingo, Hidalgo',
     places: [
-      lugar('dr-herbert-fuentes', 'Dr. Herbert Fuentes Peraza · Cirugía Maxilofacial', 'Calle 10 #722 entre Av. 7 y 9, San José, Córdoba, Ver.', '+52 271 714 2054', 'https://www.cirugiamaxilofacialdecordoba.com/index.html', { h: { ...LV([16, 20]), 6: [11, 14] } }),
-      lugar('consultorio-dental-av4-cordoba', 'Consultorio Dental (Av. 4 #503)', 'Av. 4 #503, Centro, 94500 Córdoba, Ver.', '+52 271 714 6226', ''),
-      lugar('dentis-cordoba', 'Dentis Clínica Dental', 'Av. 22 #1203, Los Filtros, 94510 Córdoba, Ver.', '+52 271 712 5341', ''),
-      lugar('dental-velmar', 'Consultorio Dental Velmar', 'Calle 7 #520, Centro, 94500 Córdoba, Ver.', '+52 271 128 3627', ''),
-      lugar('dr-miguel-lopez-solis', 'Dr. Miguel Ángel López Solís', 'Av. 4 #924-A, Centro, 94500 Córdoba, Ver.', '+52 271 712 5891', '', { h: LS([9, 20]) }),
-      lugar('dr-victor-fernandez-corona', 'Dentista Víctor Fernández Corona', 'Av. 4 #1106, Centro, 94500 Córdoba, Ver.', '+52 271 114 6400', ''),
-      lugar('cd-elsa-mendez', 'C.D. Elsa Patricia Méndez Vergara', 'Calle 17 #606, Miguel Hidalgo, 94500 Córdoba, Ver.', '+52 271 709 0926', '', { h: LV([9.5, 20]) }),
+      lugar('anteea-dental', 'Anteea Clínica Dental', 'Calle Luis M. Ponce 501, Centro, 43600 Tulancingo, Hgo.', '+52 775 235 5470', '', { h: { ...LV([10, 19.5]), 6: [10.5, 15.5] } }),
+      lugar('dental-orthodontics-tulancingo', 'Clínica Dental Orthodontics', 'José María Morelos Ote. 100, Centro, 43600 Tulancingo, Hgo.', '+52 775 758 3469', '', { h: LS([9, 20]) }),
+      lugar('vit-dent-tulancingo', 'Vit Dent Tulancingo', 'Calz. 5 de Mayo Sur 116-A, Centro, 43600 Tulancingo, Hgo.', '+52 775 130 6368', ''),
+      lugar('dental-del-angel-tulancingo', 'Consultorio Dental Del Ángel', 'Calle Luis M. Ponce 411, Fracc. del Villar, Tulancingo, Hgo.', '+52 775 107 7724', '', { h: LS([9, 20]) }),
+      lugar('clinica-medico-dental-tulancingo', 'Clínica Médico Dental', 'Doria Oriente 300, Centro, Tulancingo, Hgo.', '+52 775 753 9171', ''),
+      lugar('dental-coral', 'Consultorio Dental Coral', 'Calle Libertad 403, Centro, Tulancingo, Hgo.', '+52 775 755 1445', ''),
+      lugar('odontoclinik', 'Odontoclinik', 'Del 57 #132, San Luis, Tulancingo, Hgo.', '+52 775 120 3123', ''),
     ],
   },
   {
-    textQuery: 'dentista en Orizaba Centro, Orizaba, Veracruz',
+    textQuery: 'dentista en Zamora Centro, Zamora, Michoacán',
     places: [
-      lugar('dental-del-angel', 'Clínica Dental "del Ángel"', 'Norte 3 esq. Poniente 14 #711, 94300 Orizaba, Ver.', '+52 272 146 0790', '', { h: { ...LV([10, 20]), 6: [10, 17] } }),
-      lugar('go-dentist', 'Go Dentist Consultorio Dental', 'Norte 2 y Oriente 35, San Juan Bautista, 94310 Orizaba, Ver.', '+52 272 280 9658', '', { h: { ...LV([10, 19.5]), 6: [10, 15] } }),
-      lugar('dr-gustavo-gaytan', 'Dentista Gustavo Gaytán Salim', 'Sur 4 #94, entre Poniente 7 y 9, Centro, 94300 Orizaba, Ver.', '+52 272 123 9068', ''),
-      lugar('viodent', 'Consultorio Dental Viodent', 'Norte 20-A #114, entre Oriente 15 y 17, Emiliano Zapata Norte, 94320 Orizaba, Ver.', '+52 272 722 1544', '', { h: { ...LV([14.5, 21]), 6: [9, 19] } }),
-      lugar('dr-gonzalo-perea', 'Consultorio Dental Dr. Gonzalo Perea', 'Oriente 7 #607, Centro, 94300 Orizaba, Ver.', '+52 272 141 8802', '', { h: { ...LV([10, 20]), 6: [9, 14] } }),
-      lugar('clinica-dental-mar', 'Clínica Dental Mar', '16 de Septiembre entre Madero y de la Fuente, El Espinal, 94330 Orizaba, Ver.', '+52 272 703 9767', '', { h: LV([10, 19]) }),
+      lugar('dra-ivonne-malagon', 'Clínica Dental Dra. Ivonne A. Malagón', 'Francisco I. Madero Norte 198, Centro, 59600 Zamora, Mich.', '+52 351 548 1550', '', { h: { ...LV([9.5, 20.5]), 6: [14, 20] } }),
+      lugar('dental-plus-zamora', 'Dental Plus Clínica de Especialidades Odontológicas', 'Prol. Bruselas 136, La Luneta Oriente, Zamora, Mich.', '+52 351 515 1544', '', { h: { ...LV([10, 20]), 6: [10, 14] } }),
+      lugar('clinica-dental-mexico-zamora', 'Clínica Dental México', 'Aquiles Serdán Sur 154, Centro, 59600 Zamora, Mich.', '+52 351 515 1577', ''),
+      lugar('prodent-zamora', 'Clínica Dental ProDent Zamora', 'Colón 335, int. 5, Jardines de Catedral, Zamora, Mich.', '+52 351 515 5341', '', { h: LV([9, 20]) }),
+      lugar('ceo-clinic-zamora', 'CEO Clinic', 'P.º de las Galeanas 200, Valle Esmeralda, Zamora, Mich.', '+52 351 515 5553', '', { h: { ...LV([16, 20]), 6: [9, 14] } }),
+      lugar('vgdent', 'Vgdent Clínica de Especialidades Odontológicas', 'Aquiles Serdán Sur 106b, Zamora, Mich.', '+52 351 515 7222', ''),
+      lugar('dental-medic-zamora', 'Consultorio Dental Medic', 'Vicente Guerrero Pte. 140, Zamora, Mich.', '+52 351 132 5371', ''),
     ],
   },
   {
-    textQuery: 'dentista en Tehuacán Centro, Tehuacán, Puebla',
+    textQuery: 'dentista en Acapulco Costera, Acapulco, Guerrero',
     places: [
-      lugar('dental-guadalupe-tehuacan', 'Clínica Dental Guadalupe', 'Independencia Oriente 502, Centro, Tehuacán, Pue.', '+52 238 383 0522', '', { h: LS([9.5, 20.5]) }),
-      lugar('dental-zeron', 'Clínica Dental Zerón', 'Calle 9 Sur 318-320, La Purísima, Tehuacán, Pue.', '+52 238 401 6960', '', { h: LS([9.5, 20.5]) }),
-      lugar('consultorio-clinico-dental-tehuacan', 'Consultorio Clínico Dental (Dentista Tehuacán)', 'Calle 2 Oriente 123, Centro, Tehuacán, Pue.', '+52 238 383 3668', '', { h: { ...LV([[9, 14], [16, 19]]), 6: [10, 14] } }),
-      lugar('clinica-dental-tehuacan', 'Clínica Dental Tehuacán', 'Calle 1 Norte 133, Centro, 75700 Tehuacán, Pue.', '+52 238 382 4498', ''),
-      lugar('dentalist-tehuacan', 'Dentalist Tehuacán', 'De la 30 Norte 116, Zona Alta, Tehuacán, Pue.', '+52 238 120 2270', 'https://dentalist.mx/'),
-      lugar('dr-francisco-valencia', 'Dr. Francisco José Valencia Cruz', '1 Poniente 106, int. 8, Tehuacán, Pue.', '+52 238 382 4089', '', { h: { ...LV([10, 19.5]), 6: [10, 15] } }),
+      lugar('dental-diproy', 'Dental Diproy', 'Av. Costera Miguel Alemán 218, 1er piso, Magallanes, 39670 Acapulco, Gro.', '+52 744 188 4320', 'https://www.dentaldiproy.com/es/contacto', { h: LS([9, 19]) }),
+      lugar('dentista-acapulco-213', 'Dentista Acapulco', 'Av. Costera Miguel Alemán 218, 2o piso, cons. 213, Magallanes, 39670 Acapulco, Gro.', '+52 744 319 2305', ''),
+      lugar('ortodoncia-dentista-acapulco', 'Ortodoncia Dentista', 'Costera Miguel Alemán s/n, Centro, 39390 Acapulco, Gro.', '+52 744 440 0657', ''),
+      lugar('jenifer-diego-dental', 'Clínica Dental y Facial Jenifer Diego', 'La Torre de Acapulco, Av. Costera Miguel Alemán s/n, piso 1, La Condesa, 39690 Acapulco, Gro.', '+52 744 295 2692', ''),
     ],
   },
 ];
