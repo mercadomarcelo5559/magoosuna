@@ -1,130 +1,122 @@
 [
   {
-    "id": "gkqdna1gttbc",
+    "id": "f77vcd6hv3rz",
     "nota": 7,
-    "nombre": "Dental Diproy",
-    "motivo": "Atiende pacientes en español e inglés (tiene número de Canadá/EE. UU.); su web solo da teléfono y correo, sin chat ni agenda en línea.",
-    "senales": "Cierra 19:00 · Sin chat en la web",
+    "nombre": "Dental Serrano Tapachula",
+    "motivo": "Atiende de lunes a domingo y todas las citas se piden por WhatsApp o teléfono; sin chat ni agenda en línea en su web.",
+    "senales": "Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "6mjwrx1lvo3n",
+    "id": "e9ji67jhxn99",
     "nota": 6,
-    "nombre": "Anteea Clínica Dental",
-    "motivo": "Cierra 19:30 y sábado 15:30; sin web ni agenda en línea.",
-    "senales": "Cierra 19:30 · Sin web",
+    "nombre": "Clínica Dental Del Norte",
+    "motivo": "Cierra 19:00 y sábado 14:00; sin web ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "vv0igjeaxqu1",
+    "id": "92up0nmgey01",
     "nota": 6,
-    "nombre": "CEO Clinic",
-    "motivo": "Entre semana solo abre de 16:00 a 20:00; sin web ni agenda en línea.",
+    "nombre": "Clínica Dental Suárez",
+    "motivo": "Según el directorio solo atiende de 16:00 a 18:00 entre semana; sin web.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "c5xqhaiphctc",
+    "nota": 6,
+    "nombre": "M.G. Salud Bucal",
+    "motivo": "Cierra 19:00 de lunes a jueves y 17:30 viernes y sábado; sin web ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "kanytth9604f",
+    "nota": 5,
+    "nombre": "Bucalis San Cristóbal",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "rsf1st7huhfz",
+    "id": "gfxcvqmpu3og",
     "nota": 5,
-    "nombre": "Clínica Dental Dra. Ivonne A. Malagón",
-    "motivo": "Sin web ni agenda en línea; sábado solo abre por la tarde.",
-    "senales": "Cierra 20:30 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "cjtxj21buol0",
-    "nota": 5,
-    "nombre": "Clínica Dental Orthodontics",
-    "motivo": "Sin web ni agenda en línea; cierra 20:00 y domingo.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "bzlre5jde08f",
-    "nota": 5,
-    "nombre": "Clínica Dental ProDent Zamora",
-    "motivo": "Sin web ni agenda en línea; no abre fines de semana según su ficha.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "5mohnextpyxc",
-    "nota": 5,
-    "nombre": "Dental Plus Clínica de Especialidades Odontológicas",
+    "nombre": "Clínica Sonrisas",
     "motivo": "Clínica de especialidades sin web ni agenda en línea; sábado cierra 14:00.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "xdyvb3ayk7ud",
+    "id": "4numrpalrp9v",
     "nota": 5,
-    "nombre": "Clínica Dental y Facial Jenifer Diego",
+    "nombre": "Clínica Central del Sureste",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ka2ak16avsuv",
+    "id": "z618a6y28tuk",
     "nota": 5,
-    "nombre": "Clínica Médico Dental",
+    "nombre": "Clínica Dental Nájera",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "6vu1vodd26ku",
+    "id": "l5zbnrq7qvs9",
     "nota": 5,
-    "nombre": "Consultorio Dental Coral",
+    "nombre": "Clínica Odontológica Norte",
+    "motivo": "Su web no se pudo leer; cierra 20:00 y domingo.",
+    "senales": "Cierra 20:00 · No se pudo leer su web",
+    "evidencia": ""
+  },
+  {
+    "id": "i5nyxtbvw3e7",
+    "nota": 5,
+    "nombre": "Consultorio Dental 5 de Mayo",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "cskfaaaarces",
+    "id": "7c9jbi34o600",
     "nota": 5,
-    "nombre": "Consultorio Dental Medic",
+    "nombre": "Consultorio Dental Dr. Alfonso Montes",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "cgtnmoabof5u",
+    "id": "d9clwc41sopu",
     "nota": 5,
-    "nombre": "Dentista Acapulco",
+    "nombre": "Consultorio Dental Odontología Estética",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "r4z443kqphzd",
+    "id": "b16fodyyc7mf",
     "nota": 5,
-    "nombre": "Odontoclinik",
+    "nombre": "Dental San Cristóbal",
+    "motivo": "Cierra al mediodía y el sábado a las 14:30; sin web.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "6xsf1dbt2gqr",
+    "nota": 5,
+    "nombre": "Protesic Dent",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ibc3eevdxey4",
-    "nota": 5,
-    "nombre": "Ortodoncia Dentista",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "x42i0a6fsxa8",
-    "nota": 5,
-    "nombre": "Vgdent Clínica de Especialidades Odontológicas",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "ps23sk7qnjni",
-    "nota": 5,
-    "nombre": "Vit Dent Tulancingo",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
+    "id": "o6gv0xgilqg3",
+    "nota": 4,
+    "nombre": "Clínica Ángeles Odontología Integral",
+    "motivo": "Tiene web con botón para agendar y muchas especialidades; ya cubre parte de la atención.",
+    "senales": "Cierra 20:00 · Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
 ]

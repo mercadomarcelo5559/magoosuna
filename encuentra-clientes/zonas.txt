@@ -103,10 +103,10 @@ Tehuacán Centro, Tehuacán, Puebla
 Tulancingo Centro, Tulancingo, Hidalgo
 Zamora Centro, Zamora, Michoacán
 Acapulco Costera, Acapulco, Guerrero
-# PENDIENTES
 Chilpancingo Centro, Chilpancingo, Guerrero
 Tapachula Centro, Tapachula, Chiapas
 San Cristóbal de las Casas Centro, San Cristóbal de las Casas, Chiapas
+# PENDIENTES
 Ciudad del Carmen Centro, Carmen, Campeche
 Cozumel Centro, Cozumel, Quintana Roo
 Salamanca Centro, Salamanca, Guanajuato
