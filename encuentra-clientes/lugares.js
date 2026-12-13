@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-12: Chilpancingo, Tapachula y San Cristóbal de las Casas.
+// Lote del 2026-12-13: Ciudad del Carmen, Cozumel y Salamanca.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,34 +40,36 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Chilpancingo Centro, Chilpancingo, Guerrero',
+    textQuery: 'dentista en Ciudad del Carmen Centro, Carmen, Campeche',
     places: [
-      lugar('dental-5-de-mayo-chilpancingo', 'Consultorio Dental 5 de Mayo', 'Calle 5 de Mayo 25-A, Centro, 39000 Chilpancingo de los Bravo, Gro.', '+52 747 472 1073', ''),
-      lugar('odontologia-estetica-chilpancingo', 'Consultorio Dental Odontología Estética', 'Emiliano Zapata 19-A, Centro, 39000 Chilpancingo de los Bravo, Gro.', '+52 747 491 4616', ''),
+      lugar('dra-concepcion-gonzalez', 'Dra. Concepción González Mandujano · Odontopediatría', 'Calle 35 #30, Centro, 24100 Ciudad del Carmen, Camp.', '+52 938 382 5037', ''),
+      lugar('dental-jose-perez-suarez', 'Consultorio Dental José Pérez Suárez', 'Calle 22 #121, Centro, 24100 Ciudad del Carmen, Camp.', '+52 938 382 8170', ''),
+      lugar('cirujanos-dentistas-carmen', 'Cirujanos Dentistas (Calle 25)', 'Calle 25 #38, Centro, 24100 Ciudad del Carmen, Camp.', '+52 938 382 3095', ''),
+      lugar('centro-odontologico-carmen', 'Centro Odontológico (Av. Aviación)', 'Av. Aviación 98, Cuauhtémoc, Ciudad del Carmen, Camp.', '+52 938 382 2239', ''),
     ],
   },
   {
-    textQuery: 'dentista en Tapachula Centro, Tapachula, Chiapas',
+    textQuery: 'dentista en Cozumel Centro, Cozumel, Quintana Roo',
     places: [
-      lugar('dental-mas-tapachula', 'Dental Más Clínica Dental', 'Central Norte y Primera Calle Pte. esquina, Centro, 30830 Tapachula, Chis.', '+52 962 118 2549', '', { h: { ...LV([16, 19]), 6: [10, 15] } }),
-      lugar('mg-salud-bucal', 'M.G. Salud Bucal', '4a Norte 88C planta alta, entre 13 y 15 Pte., Los Naranjos, Centro, 30700 Tapachula, Chis.', '+52 961 180 8803', '', { h: { 1: [10, 19], 2: [10, 19], 3: [10, 19], 4: [10, 19], 5: [8.5, 17.5], 6: [8.5, 17.5] } }),
-      lugar('dental-serrano', 'Dental Serrano Tapachula', '2a Av. Norte 68, esq. 11 Poniente, Centro, Tapachula, Chis.', '+52 962 202 6656', 'https://dentalserrano.com/contacto/'),
-      lugar('odontologica-norte', 'Clínica Odontológica Norte', '31 Poniente entre 6a y 8a Norte, Col. 5 de Febrero, Tapachula, Chis.', '+52 962 127 8373', 'https://clinicaodontologicanorte.com/', { h: LS([8, 20]) }),
-      lugar('central-del-sureste', 'Clínica Central del Sureste', 'Central Norte 98, Centro, Tapachula, Chis.', '+52 962 626 1337', ''),
-      lugar('dental-najera', 'Clínica Dental Nájera', 'Octava Calle Poniente 17, Centro, Tapachula, Chis.', '+52 962 626 2508', ''),
-      lugar('dental-suarez-tapachula', 'Clínica Dental Suárez', 'Tapachula, Chis.', '+52 962 152 0794', '', { h: LV([16, 18]) }),
-      lugar('dr-alfonso-montes', 'Consultorio Dental Dr. Alfonso Montes', 'Calle Quinta Oriente 47B, Tapachula, Chis.', '+52 962 620 0051', ''),
-      lugar('angeles-odontologia', 'Clínica Ángeles Odontología Integral', 'Prolongación Las Palmas 13, Los Laureles, Tapachula, Chis.', '+52 962 625 1531', 'https://www.clinicaangelesodontologiaintegral.com/', { h: { ...LV([9, 20]), 6: [9, 14] } }),
+      lugar('cozumel-dental-services', 'Cozumel Servicios Dentales', 'Av. 20 entre Calle 7 Sur e Hidalgo, Centro, 77600 Cozumel, Q.R.', '+52 987 872 5753', 'https://cozumeldentalandmedicalservices.com/esp/index.php', { h: { ...LV([[9, 14], [16, 19]]), 6: [9, 13] } }),
+      lugar('ortodent-cozumel', 'Ortodent Cozumel', 'Av. 20 y Av. Rafael E. Melgar, Centro, 77600 Cozumel, Q.R.', '+52 987 103 4456', 'https://ortodentcozumel.com/home/', { h: { ...LV([8, 19]), 6: [8, 13] } }),
+      lugar('thedentalspa', 'The Dental Spa Cozumel', 'Calle 17 Sur 996 A, entre Av. 50 y 50 bis, Independencia, Cozumel, Q.R.', '+52 987 872 4186', '', { h: LV([9, 20]) }),
+      lugar('dental-care-cozumel', 'Dental Care Cozumel', 'Av. 10 y Calle 5 Sur, Centro, 77600 Cozumel, Q.R.', '+52 987 869 7857', '', { h: LS([9, 14]) }),
+      lugar('ortodoncia-estetica-cozumel', 'Centro de Ortodoncia y Estética Dental', 'Calle 3 Sur entre Av. 25 y 30, Centro, 77600 Cozumel, Q.R.', '+52 987 869 3225', '', { h: LV([9, 21]) }),
+      lugar('dental-integral-cozumel', 'Clínica Dental Integral de Cozumel', 'Cozumel, Q.R.', '+52 987 100 3414', ''),
+      lugar('advanced-dental-care-cozumel', 'Advanced Dental Care Cozumel', 'Cozumel, Q.R.', '+52 987 989 0191', ''),
+      lugar('centro-clinico-dental-cozumel', 'Centro Clínico Dental Cozumel', 'Cozumel, Q.R.', '+52 987 871 5662', ''),
     ],
   },
   {
-    textQuery: 'dentista en San Cristóbal de las Casas Centro, San Cristóbal de las Casas, Chiapas',
+    textQuery: 'dentista en Salamanca Centro, Salamanca, Guanajuato',
     places: [
-      lugar('clinica-sonrisas-sancris', 'Clínica Sonrisas', 'Wenceslao Domínguez 10, Santa Cecilia, San Cristóbal de las Casas, Chis.', '+52 967 141 4433', '', { h: { ...LV([8, 20]), 6: [8, 14] } }),
-      lugar('dental-del-norte-sancris', 'Clínica Dental Del Norte', 'Perif. Nte. 33, El Paraíso, San Cristóbal de las Casas, Chis.', '+52 967 135 2024', '', { h: { ...LV([9, 19]), 6: [9, 14] } }),
-      lugar('bucalis-sancris', 'Bucalis San Cristóbal', 'Av. Bernal Díaz del Castillo 6A, Barrio de Guadalupe, San Cristóbal de las Casas, Chis.', '+52 967 121 2705', '', { h: { ...LV([9.5, 20]), 6: [9.5, 15] } }),
-      lugar('protesic-dent', 'Protesic Dent', '5 de Mayo 66, Barrio de Mexicanos, San Cristóbal de las Casas, Chis.', '+52 967 165 2300', ''),
-      lugar('dental-san-cristobal', 'Dental San Cristóbal', 'Miguel Hidalgo 12B, Zona Centro, San Cristóbal de las Casas, Chis.', '+52 967 678 0712', ''),
+      lugar('san-agustin-salamanca', 'Centro Odontológico San Agustín', 'Albino García 303, Centro, 36700 Salamanca, Gto.', '+52 464 126 3754', ''),
+      lugar('odontologia-especialistas-salamanca', 'Odontología Especialistas', 'Juárez 132, Centro, 36700 Salamanca, Gto.', '+52 464 647 1911', ''),
+      lugar('consultorio-del-trabajo-706', 'Consultorio Dental (Del Trabajo 706)', 'Del Trabajo 706, Centro, 36740 Salamanca, Gto.', '+52 464 130 0368', ''),
+      lugar('dra-amairani-becerril', 'Dra. Amairani Becerril', 'Tenixtepec 424, Bellavista, Salamanca, Gto.', '+52 442 194 8589', '', { h: LV([9, 20]) }),
+      lugar('odontologia-especializada-salamanca', 'Clínica Dental de Odontología Especializada', 'Blvd. Manuel J. Clouthier 1016, Aztlán, 36720 Salamanca, Gto.', '+52 464 650 3277', ''),
+      lugar('dental-cuadras', 'Dental Cuadras', 'Calle Morelos 114, Centro, 36700 Salamanca, Gto.', '+52 464 648 4455', ''),
     ],
   },
 ];
