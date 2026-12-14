@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-13: Ciudad del Carmen, Cozumel y Salamanca.
+// Lote del 2026-12-14: Guanajuato, Lagos de Moreno y Manzanillo.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,36 +40,27 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Ciudad del Carmen Centro, Carmen, Campeche',
+    textQuery: 'dentista en Guanajuato Centro, Guanajuato, Guanajuato',
     places: [
-      lugar('dra-concepcion-gonzalez', 'Dra. Concepción González Mandujano · Odontopediatría', 'Calle 35 #30, Centro, 24100 Ciudad del Carmen, Camp.', '+52 938 382 5037', ''),
-      lugar('dental-jose-perez-suarez', 'Consultorio Dental José Pérez Suárez', 'Calle 22 #121, Centro, 24100 Ciudad del Carmen, Camp.', '+52 938 382 8170', ''),
-      lugar('cirujanos-dentistas-carmen', 'Cirujanos Dentistas (Calle 25)', 'Calle 25 #38, Centro, 24100 Ciudad del Carmen, Camp.', '+52 938 382 3095', ''),
-      lugar('centro-odontologico-carmen', 'Centro Odontológico (Av. Aviación)', 'Av. Aviación 98, Cuauhtémoc, Ciudad del Carmen, Camp.', '+52 938 382 2239', ''),
+      lugar('seb-clinica-dental', 'SEB Clínica Dental', 'Local 21, Plaza San Javier, 36020 Guanajuato, Gto.', '+52 473 137 9346', 'https://sebclinicadental.com/'),
+      lugar('dd-odontologics', 'DD Odontologics · Dr. David D\'Alcantara', 'Villas Manchegas Local 15, Marfil, Guanajuato, Gto.', '+52 473 652 2912', 'https://ddodontologics.com/', { h: { ...LV([12, 20]), 6: [12, 15] } }),
+      lugar('centro-dental-guanajuato', 'Centro Dental Guanajuato', 'Doctor Juárez 97, Centro, Guanajuato, Gto.', '+52 473 732 3714', ''),
     ],
   },
   {
-    textQuery: 'dentista en Cozumel Centro, Cozumel, Quintana Roo',
+    textQuery: 'dentista en Lagos de Moreno Centro, Lagos de Moreno, Jalisco',
     places: [
-      lugar('cozumel-dental-services', 'Cozumel Servicios Dentales', 'Av. 20 entre Calle 7 Sur e Hidalgo, Centro, 77600 Cozumel, Q.R.', '+52 987 872 5753', 'https://cozumeldentalandmedicalservices.com/esp/index.php', { h: { ...LV([[9, 14], [16, 19]]), 6: [9, 13] } }),
-      lugar('ortodent-cozumel', 'Ortodent Cozumel', 'Av. 20 y Av. Rafael E. Melgar, Centro, 77600 Cozumel, Q.R.', '+52 987 103 4456', 'https://ortodentcozumel.com/home/', { h: { ...LV([8, 19]), 6: [8, 13] } }),
-      lugar('thedentalspa', 'The Dental Spa Cozumel', 'Calle 17 Sur 996 A, entre Av. 50 y 50 bis, Independencia, Cozumel, Q.R.', '+52 987 872 4186', '', { h: LV([9, 20]) }),
-      lugar('dental-care-cozumel', 'Dental Care Cozumel', 'Av. 10 y Calle 5 Sur, Centro, 77600 Cozumel, Q.R.', '+52 987 869 7857', '', { h: LS([9, 14]) }),
-      lugar('ortodoncia-estetica-cozumel', 'Centro de Ortodoncia y Estética Dental', 'Calle 3 Sur entre Av. 25 y 30, Centro, 77600 Cozumel, Q.R.', '+52 987 869 3225', '', { h: LV([9, 21]) }),
-      lugar('dental-integral-cozumel', 'Clínica Dental Integral de Cozumel', 'Cozumel, Q.R.', '+52 987 100 3414', ''),
-      lugar('advanced-dental-care-cozumel', 'Advanced Dental Care Cozumel', 'Cozumel, Q.R.', '+52 987 989 0191', ''),
-      lugar('centro-clinico-dental-cozumel', 'Centro Clínico Dental Cozumel', 'Cozumel, Q.R.', '+52 987 871 5662', ''),
+      lugar('clinica-dental-bambu', 'Clínica Dental Bambú', 'Nicolás Bravo 681, Centro, 47400 Lagos de Moreno, Jal.', '+52 474 103 4477', 'https://clinicadentalbambu.com/'),
+      lugar('dental-vargas-lagos', 'Dental Vargas', 'C. Luis Moreno 86, Centro, 47400 Lagos de Moreno, Jal.', '+52 474 794 7141', '', { h: { ...LV([9, 20]), 6: [9, 16] } }),
+      lugar('dental-lagos', 'Dental Lagos', 'Calle Miguel Leandro Guerra 351, Centro, 47400 Lagos de Moreno, Jal.', '+52 474 742 1036', ''),
     ],
   },
   {
-    textQuery: 'dentista en Salamanca Centro, Salamanca, Guanajuato',
+    textQuery: 'dentista en Manzanillo Centro, Manzanillo, Colima',
     places: [
-      lugar('san-agustin-salamanca', 'Centro Odontológico San Agustín', 'Albino García 303, Centro, 36700 Salamanca, Gto.', '+52 464 126 3754', ''),
-      lugar('odontologia-especialistas-salamanca', 'Odontología Especialistas', 'Juárez 132, Centro, 36700 Salamanca, Gto.', '+52 464 647 1911', ''),
-      lugar('consultorio-del-trabajo-706', 'Consultorio Dental (Del Trabajo 706)', 'Del Trabajo 706, Centro, 36740 Salamanca, Gto.', '+52 464 130 0368', ''),
-      lugar('dra-amairani-becerril', 'Dra. Amairani Becerril', 'Tenixtepec 424, Bellavista, Salamanca, Gto.', '+52 442 194 8589', '', { h: LV([9, 20]) }),
-      lugar('odontologia-especializada-salamanca', 'Clínica Dental de Odontología Especializada', 'Blvd. Manuel J. Clouthier 1016, Aztlán, 36720 Salamanca, Gto.', '+52 464 650 3277', ''),
-      lugar('dental-cuadras', 'Dental Cuadras', 'Calle Morelos 114, Centro, 36700 Salamanca, Gto.', '+52 464 648 4455', ''),
+      lugar('centro-dental-hidalgo', 'Centro Dental Hidalgo', 'Miguel Hidalgo 662, Libertad, Manzanillo, Col.', '+52 314 332 2171', '', { h: { ...LV([9, 19]), 6: [9, 13] } }),
+      lugar('dental-lop-cal', 'Clínica Dental Lop Cal', 'Emiliano Zapata 43, San José, Manzanillo, Col.', '+52 314 109 4547', ''),
+      lugar('manzanillo-dental-specialties', 'Manzanillo Dental Specialties', 'Independencia 30, Santiago, Manzanillo, Col.', '+52 314 333 1212', ''),
     ],
   },
 ];

@@ -1,144 +1,72 @@
 [
   {
-    "id": "ol33e5nr9f1j",
+    "id": "3ja2uq8c7gto",
+    "nota": 8,
+    "nombre": "Clínica Dental Bambú",
+    "motivo": "Clínica grande (10 doctores, 9 especialidades según su web) donde las citas se agendan por WhatsApp; mucho volumen de mensajes que atender a",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "jq3igz6du9et",
     "nota": 7,
-    "nombre": "Cozumel Servicios Dentales",
-    "motivo": "Cierra de 2 a 4 entre semana y el sábado a la 1; web en español e inglés en zona turística, sin chat ni agenda en línea.",
-    "senales": "Cierra 19:00 · Sin chat en la web",
+    "nombre": "SEB Clínica Dental",
+    "motivo": "Clínica con varias especialidades donde las citas se piden por teléfono, WhatsApp o correo; sin chat ni agenda en línea en su web.",
+    "senales": "Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "782c9fn72iqp",
+    "id": "xvqiwf3cut55",
     "nota": 6,
-    "nombre": "Ortodent Cozumel",
-    "motivo": "Web con muchos tratamientos pero sin chat, agenda en línea ni WhatsApp; sábado cierra 13:00.",
-    "senales": "Cierra 19:00 · Sin chat en la web",
+    "nombre": "Centro Dental Hidalgo",
+    "motivo": "Cierra 19:00 y sábado 13:00; sin web ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "bdn1c4flj0je",
+    "id": "5aqa2vqgokjx",
     "nota": 6,
-    "nombre": "Dental Care Cozumel",
-    "motivo": "Según su ficha solo abre de 9:00 a 14:00; en la tarde nadie contesta.",
-    "senales": "Cierra 14:00 · Sin web",
+    "nombre": "DD Odontologics · Dr. David D'Alcantara",
+    "motivo": "Abre a las 12:00 y agenda por WhatsApp; en la mañana los mensajes esperan.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "bde2x5rc3p3n",
+    "id": "gcpd9axkrn70",
     "nota": 5,
-    "nombre": "Centro de Ortodoncia y Estética Dental",
-    "motivo": "Sin web ni agenda en línea; no abre fines de semana según su ficha.",
-    "senales": "Cierra 21:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "64b3hz1n5vox",
-    "nota": 5,
-    "nombre": "Dra. Amairani Becerril",
-    "motivo": "Sin web ni agenda en línea; no abre fines de semana según su ficha.",
+    "nombre": "Dental Vargas",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 16:00.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "deizmbcetphx",
+    "id": "y9qutcbbgrm6",
     "nota": 5,
-    "nombre": "The Dental Spa Cozumel",
-    "motivo": "Sin web ni agenda en línea; no abre fines de semana según su ficha.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "8exuxrh7lpvp",
-    "nota": 5,
-    "nombre": "Advanced Dental Care Cozumel",
+    "nombre": "Centro Dental Guanajuato",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "sudiv6r9lbrk",
+    "id": "c5m743jnphnl",
     "nota": 5,
-    "nombre": "Centro Clínico Dental Cozumel",
+    "nombre": "Clínica Dental Lop Cal",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "elzm7hqeu8aj",
+    "id": "j9koonm8uezl",
     "nota": 5,
-    "nombre": "Centro Odontológico (Av. Aviación)",
+    "nombre": "Dental Lagos",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "a6awm06xg01q",
+    "id": "g5r3gljovqc3",
     "nota": 5,
-    "nombre": "Centro Odontológico San Agustín",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "09bz8z2un559",
-    "nota": 5,
-    "nombre": "Cirujanos Dentistas (Calle 25)",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "e4z9cjl67ea1",
-    "nota": 5,
-    "nombre": "Clínica Dental de Odontología Especializada",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "y3r1zdh6lh3n",
-    "nota": 5,
-    "nombre": "Clínica Dental Integral de Cozumel",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "joe98pmt43k3",
-    "nota": 5,
-    "nombre": "Consultorio Dental (Del Trabajo 706)",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "eaeblg9giwsq",
-    "nota": 5,
-    "nombre": "Consultorio Dental José Pérez Suárez",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "mys3hwn8m2hi",
-    "nota": 5,
-    "nombre": "Dental Cuadras",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "yjy3f8ms6efq",
-    "nota": 5,
-    "nombre": "Dra. Concepción González Mandujano · Odontopediatría",
-    "motivo": "Odontopediatría sin web ni agenda en línea; los papás solo pueden llamar.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "ld8lcigeq12c",
-    "nota": 5,
-    "nombre": "Odontología Especialistas",
+    "nombre": "Manzanillo Dental Specialties",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
