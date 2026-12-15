@@ -112,10 +112,10 @@ Salamanca Centro, Salamanca, Guanajuato
 Guanajuato Centro, Guanajuato, Guanajuato
 Lagos de Moreno Centro, Lagos de Moreno, Jalisco
 Manzanillo Centro, Manzanillo, Colima
-# PENDIENTES
 Fresnillo Centro, Fresnillo, Zacatecas
 Ciudad Valles Centro, Ciudad Valles, San Luis Potosí
 Cuautla Centro, Cuautla, Morelos
+# PENDIENTES
 Delicias Centro, Delicias, Chihuahua
 Guasave Centro, Guasave, Sinaloa
 San Luis Río Colorado Centro, San Luis Río Colorado, Sonora
