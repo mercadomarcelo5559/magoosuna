@@ -1,34 +1,14 @@
 [
   {
     "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "nota": 6,
+      "motivo": "Varias especialidades y citas por WhatsApp o teléfono; sin chat ni agenda en línea en su web.",
       "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Dentista familiar sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Clínica de especialidades sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
+      "servicios": [
+        "Ortodoncia miofuncional",
+        "Prótesis y rehabilitación oral",
+        "Odontopediatría"
+      ]
     }
   },
   {
@@ -41,8 +21,57 @@
   },
   {
     "output": {
-      "nota": 3,
-      "motivo": "Ya recibe citas en línea por Doctoralia.",
+      "nota": 4,
+      "motivo": "Su web ya tiene opción para agendar en línea.",
+      "evidencia": "",
+      "servicios": [
+        "Ortodoncia",
+        "Odontología infantil",
+        "Implantes",
+        "Endodoncias",
+        "Prótesis",
+        "Cirugía oral",
+        "Periodoncia",
+        "Ortopedia maxilar"
+      ]
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
@@ -50,7 +79,45 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Cierra 18:00 de lunes a sábado; sin web ni agenda en línea.",
+      "motivo": "Su web solo invita a llamar por teléfono; sin chat, WhatsApp ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 8,
+      "motivo": "Atiende pacientes de México y EE. UU. (tiene número de EE. UU.), no abre sábado y el domingo solo con cita; su web no tiene chat ni WhatsApp.",
+      "evidencia": "",
+      "servicios": [
+        "Cosmetic Dentistry",
+        "Orthodontics",
+        "Periodontics",
+        "Maxillofacial Surgery",
+        "Pediatric Dentistry",
+        "Same-Day Crowns",
+        "Teeth Whitening"
+      ]
+    }
+  },
+  {
+    "output": {
+      "nota": 8,
+      "motivo": "Clínica de frontera con pacientes de ambos lados, cierra de 2 a 4 y las citas se piden por teléfono o WhatsApp; sin chat ni agenda en línea.",
+      "evidencia": "",
+      "servicios": [
+        "Orthodontics",
+        "Endodontics",
+        "Pediatric Dentistry",
+        "Periodontics",
+        "Maxillofacial Surgery"
+      ]
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Ya tiene reservas en línea en su web.",
       "evidencia": "",
       "servicios": []
     }
@@ -58,31 +125,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; domingo no abre.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Entre semana solo abre de 16:00 a 19:00; en la mañana nadie contesta. Sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Cierra de 14:00 a 16:00 y domingo; sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 16:00.",
+      "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
       "evidencia": "",
       "servicios": []
     }

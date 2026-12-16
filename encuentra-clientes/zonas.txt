@@ -115,7 +115,37 @@ Manzanillo Centro, Manzanillo, Colima
 Fresnillo Centro, Fresnillo, Zacatecas
 Ciudad Valles Centro, Ciudad Valles, San Luis Potosí
 Cuautla Centro, Cuautla, Morelos
-# PENDIENTES
 Delicias Centro, Delicias, Chihuahua
 Guasave Centro, Guasave, Sinaloa
 San Luis Río Colorado Centro, San Luis Río Colorado, Sonora
+# PENDIENTES
+Piedras Negras Centro, Piedras Negras, Coahuila
+Ciudad Acuña Centro, Ciudad Acuña, Coahuila
+Hidalgo del Parral Centro, Hidalgo del Parral, Chihuahua
+Cuauhtémoc Centro, Cuauhtémoc, Chihuahua
+Guaymas Centro, Guaymas, Sonora
+Caborca Centro, Caborca, Sonora
+Agua Prieta Centro, Agua Prieta, Sonora
+Tecate Centro, Tecate, Baja California
+Rosarito Centro, Rosarito, Baja California
+Comitán Centro, Comitán, Chiapas
+Tuxtepec Centro, Tuxtepec, Oaxaca
+Salina Cruz Centro, Salina Cruz, Oaxaca
+Puerto Escondido Centro, Puerto Escondido, Oaxaca
+Iguala Centro, Iguala, Guerrero
+Zihuatanejo Centro, Zihuatanejo, Guerrero
+Lázaro Cárdenas Centro, Lázaro Cárdenas, Michoacán
+Apatzingán Centro, Apatzingán, Michoacán
+La Piedad Centro, La Piedad, Michoacán
+Ciudad Guzmán Centro, Ciudad Guzmán, Jalisco
+Tepatitlán Centro, Tepatitlán, Jalisco
+San Juan del Río Centro, San Juan del Río, Querétaro
+Tuxpan Centro, Tuxpan, Veracruz
+Minatitlán Centro, Minatitlán, Veracruz
+Valladolid Centro, Valladolid, Yucatán
+Tulum Centro, Tulum, Quintana Roo
+Matehuala Centro, Matehuala, San Luis Potosí
+Río Bravo Centro, Río Bravo, Tamaulipas
+Ciudad Mante Centro, Ciudad Mante, Tamaulipas
+Atlixco Centro, Atlixco, Puebla
+Texcoco Centro, Texcoco, Estado de México

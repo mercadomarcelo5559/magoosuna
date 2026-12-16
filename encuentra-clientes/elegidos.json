@@ -1,89 +1,105 @@
 [
   {
-    "id": "axxsca48hj4g",
-    "nota": 7,
-    "nombre": "Dental Center M&V",
-    "motivo": "Entre semana solo abre de 16:00 a 19:00; en la mañana nadie contesta. Sin web.",
+    "id": "7a1639s064k7",
+    "nota": 8,
+    "nombre": "Ozaine Dental Care",
+    "motivo": "Atiende pacientes de México y EE. UU. (tiene número de EE. UU.), no abre sábado y el domingo solo con cita; su web no tiene chat ni WhatsApp",
+    "senales": "Cierra 19:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "v8fz55st9eo7",
+    "nota": 8,
+    "nombre": "Clindent",
+    "motivo": "Clínica de frontera con pacientes de ambos lados, cierra de 2 a 4 y las citas se piden por teléfono o WhatsApp; sin chat ni agenda en línea.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "t70dcvgk80l1",
+    "nota": 6,
+    "nombre": "Almada Grupo Dental",
+    "motivo": "Su web solo invita a llamar por teléfono; sin chat, WhatsApp ni agenda en línea.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "s6ssfxx4q8xr",
+    "nota": 6,
+    "nombre": "El Dentista Delicias",
+    "motivo": "Varias especialidades y citas por WhatsApp o teléfono; sin chat ni agenda en línea en su web.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "rl9ns3oknmm9",
+    "nota": 5,
+    "nombre": "DENTE Ortodoncia y Estética Dental",
+    "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "9crkhcaj6pcy",
-    "nota": 6,
-    "nombre": "Cuautla Dental",
-    "motivo": "Cierra 18:00 de lunes a sábado; sin web ni agenda en línea.",
-    "senales": "Cierra 18:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "k9k7c4th8aq2",
-    "nota": 6,
-    "nombre": "Consultorio Dental Cuautla",
-    "motivo": "Cierra de 14:00 a 16:00 y domingo; sin web ni agenda en línea.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "369yai2ef42s",
+    "id": "m8elkbpuqw91",
     "nota": 5,
-    "nombre": "Clínica Dental Kor Dent",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 16:00.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "aniip8h708h2",
-    "nota": 5,
-    "nombre": "Consultorio Médico y Clínica Dental Franco",
-    "motivo": "Sin web ni agenda en línea; domingo no abre.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "ti5wqcisbcpm",
-    "nota": 5,
-    "nombre": "Biodent Fresnillo",
+    "nombre": "Centro de Salud Dental Sucursal Guasave",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ccv7vz5bb8p5",
+    "id": "dwl0u24rit5c",
     "nota": 5,
-    "nombre": "Dental Arcada · Dentista Familiar",
-    "motivo": "Dentista familiar sin web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "ckeewwrnndmq",
-    "nota": 5,
-    "nombre": "DentalSanjer",
+    "nombre": "Clínica de Salud Bucal",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "u5khz8nbtwjq",
+    "id": "9c585t16c6lv",
     "nota": 5,
-    "nombre": "Especialidades Dentales Biolaser Dra. Eloyna",
-    "motivo": "Clínica de especialidades sin web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "8s22fd2ifi7z",
-    "nota": 5,
-    "nombre": "Odontomares",
+    "nombre": "Consultorio Dental (Vicente Guerrero 696)",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "btcot5ebv8nz",
-    "nota": 3,
-    "nombre": "Dr. Juan Carlos Cabrera Ávila",
-    "motivo": "Ya recibe citas en línea por Doctoralia.",
+    "id": "dx193eujk234",
+    "nota": 5,
+    "nombre": "Dental Health",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "vkyg66w9h7a0",
+    "nota": 5,
+    "nombre": "Dental Studio Especialistas",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "1xfa5tp0u6jb",
+    "nota": 5,
+    "nombre": "Dra. Ana Flores",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "uj4k01ads4hb",
+    "nota": 4,
+    "nombre": "Rio Colorado Dental",
+    "motivo": "Ya tiene reservas en línea en su web.",
+    "senales": "Sin chat en la web · ★4.8 (30 reseñas)",
+    "evidencia": ""
+  },
+  {
+    "id": "i4eeiscpejbi",
+    "nota": 4,
+    "nombre": "NEXUS Dental Group",
+    "motivo": "Su web ya tiene opción para agendar en línea.",
     "senales": "Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
