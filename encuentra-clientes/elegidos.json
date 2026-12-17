@@ -1,106 +1,114 @@
 [
   {
-    "id": "7a1639s064k7",
-    "nota": 8,
-    "nombre": "Ozaine Dental Care",
-    "motivo": "Atiende pacientes de México y EE. UU. (tiene número de EE. UU.), no abre sábado y el domingo solo con cita; su web no tiene chat ni WhatsApp",
-    "senales": "Cierra 19:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "v8fz55st9eo7",
-    "nota": 8,
-    "nombre": "Clindent",
-    "motivo": "Clínica de frontera con pacientes de ambos lados, cierra de 2 a 4 y las citas se piden por teléfono o WhatsApp; sin chat ni agenda en línea.",
-    "senales": "Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "t70dcvgk80l1",
-    "nota": 6,
-    "nombre": "Almada Grupo Dental",
-    "motivo": "Su web solo invita a llamar por teléfono; sin chat, WhatsApp ni agenda en línea.",
-    "senales": "Cierra 20:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "s6ssfxx4q8xr",
-    "nota": 6,
-    "nombre": "El Dentista Delicias",
-    "motivo": "Varias especialidades y citas por WhatsApp o teléfono; sin chat ni agenda en línea en su web.",
-    "senales": "Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "rl9ns3oknmm9",
-    "nota": 5,
-    "nombre": "DENTE Ortodoncia y Estética Dental",
-    "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
+    "id": "a1a3331yr5cd",
+    "nota": 7,
+    "nombre": "Dental Care Parral",
+    "motivo": "Según el directorio solo atiende de 15:00 a 19:00; en la mañana nadie contesta. Sin web.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "m8elkbpuqw91",
+    "id": "6x6kzcuxp236",
+    "nota": 7,
+    "nombre": "Clínica de Especialidades Dentales Dr. Adolfo Berchelmann",
+    "motivo": "Clínica desde 1977 con web en español e inglés; las citas se piden por teléfono o correo, sin chat, WhatsApp ni agenda en línea.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "bjmyuobruq62",
+    "nota": 7,
+    "nombre": "Dra. Aidé Talamantes",
+    "motivo": "Atiende pacientes de EE. UU. con equipo bilingüe y las citas se piden por llamada o WhatsApp; sin chat ni agenda en línea.",
+    "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "eo4pehlpactj",
     "nota": 5,
-    "nombre": "Centro de Salud Dental Sucursal Guasave",
+    "nombre": "EMI Aesthetic Dental Clinic",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
+    "senales": "Cierra 19:30 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "nqva9fenv2yp",
+    "nota": 5,
+    "nombre": "Clínica Dental Parral",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "dwl0u24rit5c",
+    "id": "znnq8kec6fyy",
     "nota": 5,
-    "nombre": "Clínica de Salud Bucal",
+    "nombre": "Dental Faz",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "9c585t16c6lv",
+    "id": "kdz2ch3hv2ir",
     "nota": 5,
-    "nombre": "Consultorio Dental (Vicente Guerrero 696)",
+    "nombre": "Dentista Heber Chávez",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "dx193eujk234",
+    "id": "4ihsbhdzxzar",
     "nota": 5,
-    "nombre": "Dental Health",
+    "nombre": "Dr. Eduardo Juárez Floriano",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "vkyg66w9h7a0",
+    "id": "bakdm2yivo9c",
     "nota": 5,
-    "nombre": "Dental Studio Especialistas",
+    "nombre": "Dr. Luis Fernando Monárrez Saldívar",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "1xfa5tp0u6jb",
+    "id": "kifnaixycchk",
     "nota": 5,
-    "nombre": "Dra. Ana Flores",
+    "nombre": "Dra. Silvia Judith Uribe",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "uj4k01ads4hb",
+    "id": "phz530i4g4ve",
+    "nota": 5,
+    "nombre": "Integra Dental",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "9us8oq2alx70",
+    "nota": 5,
+    "nombre": "Zona Dental Parral",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "5plhljele4s9",
+    "nota": 5,
+    "nombre": "Clínica de Estética Dental Dr. Juan Cabral Rodríguez",
+    "motivo": "Su web no se pudo leer; no se ve chat ni agenda en línea.",
+    "senales": "No se pudo leer su web",
+    "evidencia": ""
+  },
+  {
+    "id": "ul82es2eyo12",
     "nota": 4,
-    "nombre": "Rio Colorado Dental",
-    "motivo": "Ya tiene reservas en línea en su web.",
-    "senales": "Sin chat en la web · ★4.8 (30 reseñas)",
-    "evidencia": ""
-  },
-  {
-    "id": "i4eeiscpejbi",
-    "nota": 4,
-    "nombre": "NEXUS Dental Group",
-    "motivo": "Su web ya tiene opción para agendar en línea.",
-    "senales": "Sin chat en la web · Agenda en línea",
+    "nombre": "Dental Piedras Negras · Dr. Alonso M. Treviño",
+    "motivo": "Su web ya ofrece reservar cita en línea.",
+    "senales": "Cierra 19:00 · Sin chat en la web",
     "evidencia": ""
   }
 ]

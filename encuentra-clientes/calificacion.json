@@ -1,20 +1,24 @@
 [
   {
     "output": {
-      "nota": 6,
-      "motivo": "Varias especialidades y citas por WhatsApp o teléfono; sin chat ni agenda en línea en su web.",
+      "nota": 5,
+      "motivo": "Su web no se pudo leer; no se ve chat ni agenda en línea.",
       "evidencia": "",
-      "servicios": [
-        "Ortodoncia miofuncional",
-        "Prótesis y rehabilitación oral",
-        "Odontopediatría"
-      ]
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Clínica desde 1977 con web en español e inglés; las citas se piden por teléfono o correo, sin chat, WhatsApp ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
     }
   },
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
       "evidencia": "",
       "servicios": []
     }
@@ -22,18 +26,49 @@
   {
     "output": {
       "nota": 4,
-      "motivo": "Su web ya tiene opción para agendar en línea.",
+      "motivo": "Su web ya ofrece reservar cita en línea.",
       "evidencia": "",
-      "servicios": [
-        "Ortodoncia",
-        "Odontología infantil",
-        "Implantes",
-        "Endodoncias",
-        "Prótesis",
-        "Cirugía oral",
-        "Periodoncia",
-        "Ortopedia maxilar"
-      ]
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Atiende pacientes de EE. UU. con equipo bilingüe y las citas se piden por llamada o WhatsApp; sin chat ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Según el directorio solo atiende de 15:00 a 19:00; en la mañana nadie contesta. Sin web.",
+      "evidencia": "",
+      "servicios": []
     }
   },
   {
@@ -72,60 +107,6 @@
     "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Su web solo invita a llamar por teléfono; sin chat, WhatsApp ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 8,
-      "motivo": "Atiende pacientes de México y EE. UU. (tiene número de EE. UU.), no abre sábado y el domingo solo con cita; su web no tiene chat ni WhatsApp.",
-      "evidencia": "",
-      "servicios": [
-        "Cosmetic Dentistry",
-        "Orthodontics",
-        "Periodontics",
-        "Maxillofacial Surgery",
-        "Pediatric Dentistry",
-        "Same-Day Crowns",
-        "Teeth Whitening"
-      ]
-    }
-  },
-  {
-    "output": {
-      "nota": 8,
-      "motivo": "Clínica de frontera con pacientes de ambos lados, cierra de 2 a 4 y las citas se piden por teléfono o WhatsApp; sin chat ni agenda en línea.",
-      "evidencia": "",
-      "servicios": [
-        "Orthodontics",
-        "Endodontics",
-        "Pediatric Dentistry",
-        "Periodontics",
-        "Maxillofacial Surgery"
-      ]
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Ya tiene reservas en línea en su web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
       "evidencia": "",
       "servicios": []
     }

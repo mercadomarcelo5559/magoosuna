@@ -118,10 +118,10 @@ Cuautla Centro, Cuautla, Morelos
 Delicias Centro, Delicias, Chihuahua
 Guasave Centro, Guasave, Sinaloa
 San Luis Río Colorado Centro, San Luis Río Colorado, Sonora
-# PENDIENTES
 Piedras Negras Centro, Piedras Negras, Coahuila
 Ciudad Acuña Centro, Ciudad Acuña, Coahuila
 Hidalgo del Parral Centro, Hidalgo del Parral, Chihuahua
+# PENDIENTES
 Cuauhtémoc Centro, Cuauhtémoc, Chihuahua
 Guaymas Centro, Guaymas, Sonora
 Caborca Centro, Caborca, Sonora

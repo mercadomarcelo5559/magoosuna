@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-16: Delicias, Guasave y San Luis Río Colorado.
+// Lote del 2026-12-17: Piedras Negras, Ciudad Acuña e Hidalgo del Parral.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,31 +40,33 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Delicias Centro, Delicias, Chihuahua',
+    textQuery: 'dentista en Piedras Negras Centro, Piedras Negras, Coahuila',
     places: [
-      lugar('el-dentista-delicias', 'El Dentista Delicias', 'Av. 4a Norte 607, Centro, 33000 Delicias, Chih.', '+52 639 112 0314', 'https://eldentistadelicias.com.mx/'),
-      lugar('dental-studio-especialistas', 'Dental Studio Especialistas', 'Av. 3a Ote. 402 Int. C, Centro, 33000 Delicias, Chih.', '+52 639 132 1331', ''),
-      lugar('nexus-dental-group', 'NEXUS Dental Group', 'Calle Río Florido Oriente 300, Centro, Delicias, Chih.', '+52 639 474 6920', 'https://www.nexusdentalgroup.com.mx/'),
-      lugar('salud-bucal-delicias', 'Clínica de Salud Bucal', 'Av. 1 Sur 106, Centro, Delicias, Chih.', '+52 639 474 2934', ''),
+      lugar('dr-juan-cabral', 'Clínica de Estética Dental Dr. Juan Cabral Rodríguez', 'Matamoros 205 Ote., Centro, Piedras Negras, Coah.', '+52 878 782 4140', 'https://www.drjuancabralrodriguez.com.mx/'),
+      lugar('odent-piedras-negras', "O'DENT Clínica Dental", 'Morelos 309 Norte, Centro, Piedras Negras, Coah.', '+52 878 782 5482', 'https://www.odentclinicadental.com/'),
+      lugar('dr-adolfo-berchelmann', 'Clínica de Especialidades Dentales Dr. Adolfo Berchelmann', 'Abasolo 211 Pte., Centro, Piedras Negras, Coah.', '+52 878 114 5688', 'https://adolfoberchelmann.com/en/'),
+      lugar('emi-aesthetic-dental', 'EMI Aesthetic Dental Clinic', 'Padre de las Casas 405 esq. Abasolo, Centro, Piedras Negras, Coah.', '+52 878 784 0071', '', { h: { ...LV([9.5, 19.5]), 6: [9, 15] } }),
+      lugar('dental-piedras-negras', 'Dental Piedras Negras · Dr. Alonso M. Treviño', 'Blvd. Fidel Villarreal 610, Col. Tecnológico, Piedras Negras, Coah.', '+52 878 789 5831', 'https://www.dentalpiedrasnegras.mx/', { h: { ...LV([10, 19]), 6: [10, 17] } }),
     ],
   },
   {
-    textQuery: 'dentista en Guasave Centro, Guasave, Sinaloa',
+    textQuery: 'dentista en Ciudad Acuña Centro, Ciudad Acuña, Coahuila',
     places: [
-      lugar('consultorio-guerrero-696', 'Consultorio Dental (Vicente Guerrero 696)', 'Vicente Guerrero 696, Centro, 81000 Guasave, Sin.', '+52 687 872 4046', ''),
-      lugar('dra-ana-flores-guasave', 'Dra. Ana Flores', 'Gral. Leyva Solano entre 16 de Sep. y Av. Antonio Norzagaray, Centro, 81000 Guasave, Sin.', '+52 687 174 0905', ''),
-      lugar('dental-health-guasave', 'Dental Health', 'Teófilo Noris 201, Centro, 81000 Guasave, Sin.', '+52 687 142 2640', ''),
-      lugar('centro-salud-dental-guasave', 'Centro de Salud Dental Sucursal Guasave', 'Blvd. Romualdo Ruiz Payán, Col. San Fernando, 81045 Guasave, Sin.', '+52 687 688 0262', ''),
+      lugar('dental-faz', 'Dental Faz', 'Matamoros 285 Sur, Zona Centro, 26200 Ciudad Acuña, Coah.', '+52 877 772 6537', ''),
+      lugar('dra-aide-talamantes', 'Dra. Aidé Talamantes', 'Bravo 385, Centro, Ciudad Acuña, Coah.', '+1 830 765 3403', 'https://www.mydentistinacuna.com/'),
     ],
   },
   {
-    textQuery: 'dentista en San Luis Río Colorado Centro, San Luis Río Colorado, Sonora',
+    textQuery: 'dentista en Hidalgo del Parral Centro, Hidalgo del Parral, Chihuahua',
     places: [
-      lugar('almada-grupo-dental', 'Almada Grupo Dental', 'Calle Cuarta 263, Col. Comercial, San Luis Río Colorado, Son.', '+52 653 534 1049', 'https://almadagrupodental.miadn.mx/', { h: { ...LV([9, 20]), 6: [9, 14] } }),
-      lugar('ozaine-dental-care', 'Ozaine Dental Care', 'Av. Álvaro Obregón 216, Col. Comercial, San Luis Río Colorado, Son.', '+52 653 515 1902', 'https://ozainedentalcare.com/', { h: LV([9, 19]) }),
-      lugar('clindent', 'Clindent', 'Av. Revolución y Calle 17, San Luis Río Colorado, Son.', '+52 653 536 1567', 'https://clindent.mx/en/'),
-      lugar('rio-colorado-dental', 'Rio Colorado Dental', 'Av. 16 de Septiembre y Calle 7 #99, San Luis Río Colorado, Son.', '+52 653 690 6163', 'https://riodental.com.mx/', { rating: 4.8, total: 30 }),
-      lugar('dente-ortodoncia', 'DENTE Ortodoncia y Estética Dental', 'Hidalgo y Calle 26 #2600, Col. Burócrata, San Luis Río Colorado, Son.', '+52 653 596 1773', '', { h: LS([9, 19]) }),
+      lugar('clinica-dental-parral', 'Clínica Dental Parral', 'Del Cerro 21 B, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 522 6953', ''),
+      lugar('integra-dental-parral', 'Integra Dental', 'Ignacio Zaragoza 83, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 525 9300', ''),
+      lugar('dental-care-parral', 'Dental Care Parral', 'Av. Ortiz Mena 206 B, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 101 6316', '', { h: LS([15, 19]) }),
+      lugar('zona-dental-parral', 'Zona Dental Parral', 'Juárez 27, Centro, 33800 Hidalgo del Parral, Chih.', '+52 614 601 3383', ''),
+      lugar('dr-monarrez-saldivar', 'Dr. Luis Fernando Monárrez Saldívar', 'C. Cuauhtémoc 34, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 522 7100', ''),
+      lugar('dra-silvia-uribe', 'Dra. Silvia Judith Uribe', 'Ignacio Zaragoza 121, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 522 1066', ''),
+      lugar('dr-juarez-floriano', 'Dr. Eduardo Juárez Floriano', 'Guillermo Baca y Alfareña s/n, Centro, Hidalgo del Parral, Chih.', '+52 627 522 5816', ''),
+      lugar('dentista-heber-chavez', 'Dentista Heber Chávez', 'Ignacio Zaragoza 133, Centro, Hidalgo del Parral, Chih.', '+52 627 104 1068', ''),
     ],
   },
 ];
