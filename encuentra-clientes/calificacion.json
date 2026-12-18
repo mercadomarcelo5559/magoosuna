@@ -2,7 +2,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Su web no se pudo leer; no se ve chat ni agenda en línea.",
+      "motivo": "Trabaja con cita previa y no tiene web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -10,7 +10,23 @@
   {
     "output": {
       "nota": 7,
-      "motivo": "Clínica desde 1977 con web en español e inglés; las citas se piden por teléfono o correo, sin chat, WhatsApp ni agenda en línea.",
+      "motivo": "Entre semana solo abre de 15:00 a 19:00; en la mañana nadie contesta. Sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Según su ficha solo da consulta martes por la tarde y sábado; el resto de la semana nadie contesta.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Entre semana cierra a las 13:00; toda la tarde los mensajes esperan. Sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -18,15 +34,71 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
+      "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
       "evidencia": "",
       "servicios": []
     }
   },
   {
     "output": {
-      "nota": 4,
-      "motivo": "Su web ya ofrece reservar cita en línea.",
+      "nota": 6,
+      "motivo": "Cierra 17:00 y no abre fines de semana; sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Su web no se pudo leer; según ella cierra de 13:00 a 15:00.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
@@ -42,7 +114,7 @@
   {
     "output": {
       "nota": 7,
-      "motivo": "Atiende pacientes de EE. UU. con equipo bilingüe y las citas se piden por llamada o WhatsApp; sin chat ni agenda en línea.",
+      "motivo": "Solo abre de 16:00 a 20:00 entre semana; en la mañana nadie contesta. Sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -58,31 +130,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Según el directorio solo atiende de 15:00 a 19:00; en la mañana nadie contesta. Sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Tiene perfil en Doctoranytime pero no acepta citas en línea; sin web propia.",
       "evidencia": "",
       "servicios": []
     }

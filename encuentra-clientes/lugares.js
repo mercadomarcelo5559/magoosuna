@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-17: Piedras Negras, Ciudad Acuña e Hidalgo del Parral.
+// Lote del 2026-12-18: Cuauhtémoc, Guaymas y Caborca.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,33 +40,38 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Piedras Negras Centro, Piedras Negras, Coahuila',
+    textQuery: 'dentista en Cuauhtémoc Centro, Cuauhtémoc, Chihuahua',
     places: [
-      lugar('dr-juan-cabral', 'Clínica de Estética Dental Dr. Juan Cabral Rodríguez', 'Matamoros 205 Ote., Centro, Piedras Negras, Coah.', '+52 878 782 4140', 'https://www.drjuancabralrodriguez.com.mx/'),
-      lugar('odent-piedras-negras', "O'DENT Clínica Dental", 'Morelos 309 Norte, Centro, Piedras Negras, Coah.', '+52 878 782 5482', 'https://www.odentclinicadental.com/'),
-      lugar('dr-adolfo-berchelmann', 'Clínica de Especialidades Dentales Dr. Adolfo Berchelmann', 'Abasolo 211 Pte., Centro, Piedras Negras, Coah.', '+52 878 114 5688', 'https://adolfoberchelmann.com/en/'),
-      lugar('emi-aesthetic-dental', 'EMI Aesthetic Dental Clinic', 'Padre de las Casas 405 esq. Abasolo, Centro, Piedras Negras, Coah.', '+52 878 784 0071', '', { h: { ...LV([9.5, 19.5]), 6: [9, 15] } }),
-      lugar('dental-piedras-negras', 'Dental Piedras Negras · Dr. Alonso M. Treviño', 'Blvd. Fidel Villarreal 610, Col. Tecnológico, Piedras Negras, Coah.', '+52 878 789 5831', 'https://www.dentalpiedrasnegras.mx/', { h: { ...LV([10, 19]), 6: [10, 17] } }),
+      lugar('centro-dental-cuauhtemoc', 'Centro Dental Cuauhtémoc', 'Reforma 371, Centro, Cuauhtémoc, Chih.', '+52 625 581 1440', ''),
+      lugar('dentelo', 'Dentelo Clínica Dental', 'C. 11a 836, Centro, Cuauhtémoc, Chih.', '+52 625 101 9176', '', { h: { ...LV([15, 19]), 6: [10, 13] } }),
+      lugar('insignia-dental', 'Insignia Clínica Dental', 'Manuel Ojinaga 313, Centro, Cuauhtémoc, Chih.', '+52 625 594 5788', '', { h: { 2: [15.5, 18.5], 6: [9, 14] } }),
+      lugar('bio-medico-dental', 'Bio Médico Dental', 'Av. Agustín Melgar 804 Int. A, Cuauhtémoc, Chih.', '+52 625 581 0483', '', { h: { ...LV([9.5, 13]), 6: [9, 16] } }),
+      lugar('novadent-cuauhtemoc', 'Novadent', 'C. Decimoctava 565, Zona Centro, 31500 Cuauhtémoc, Chih.', '+52 625 581 1637', '', { h: { ...LV([9, 19]), 6: [9, 14] } }),
+      lugar('dental-ortodoncia-ctm', 'Consultorio Dental General y de Ortodoncia', 'Rep. de Guatemala 261, Col. CTM, Cuauhtémoc, Chih.', '+52 625 126 6725', '', { h: LV([10, 17]) }),
+      lugar('vitadent-cuauhtemoc', 'Dentistas Vitadent Cuauhtémoc', 'Privada Ignacio Allende 1246, Cuauhtémoc, Chih.', '+52 625 138 0770', ''),
+      lugar('code-cuauhtemoc', 'CODE Centro Odontológico Especializado', 'Cuauhtémoc 5170, Col. Benito Juárez, Cuauhtémoc, Chih.', '+52 625 145 4224', ''),
     ],
   },
   {
-    textQuery: 'dentista en Ciudad Acuña Centro, Ciudad Acuña, Coahuila',
+    textQuery: 'dentista en Guaymas Centro, Guaymas, Sonora',
     places: [
-      lugar('dental-faz', 'Dental Faz', 'Matamoros 285 Sur, Zona Centro, 26200 Ciudad Acuña, Coah.', '+52 877 772 6537', ''),
-      lugar('dra-aide-talamantes', 'Dra. Aidé Talamantes', 'Bravo 385, Centro, Ciudad Acuña, Coah.', '+1 830 765 3403', 'https://www.mydentistinacuna.com/'),
+      lugar('clinica-dental-guaymas', 'Clínica Dental Guaymas · Dr. Ricardo Aguilar', 'Av. XV 226, entre calles 16 y 17, Centro, Guaymas, Son.', '+52 622 855 4885', ''),
+      lugar('perfiles-dental', 'Perfiles Clínica Dental · Dr. Jorge Vega Imperial', 'Calle 10 #929-B, Guaymas, Son.', '+52 622 111 9323', 'https://perfilesdental.com/'),
+      lugar('clinica-dental-rios', 'Clínica Dental Ríos', 'García López Y #243, Centro, Guaymas, Son.', '+52 622 222 5375', ''),
+      lugar('clinica-dental-ham', 'Clínica Dental Ham', 'Abasolo s/n, Centro, 85400 Guaymas, Son.', '+52 622 223 4483', ''),
+      lugar('dental-ladent', 'Dental Ladent', 'Américo Vespucio 2, Las Juntas, Guaymas, Son.', '+52 622 223 0177', ''),
     ],
   },
   {
-    textQuery: 'dentista en Hidalgo del Parral Centro, Hidalgo del Parral, Chihuahua',
+    textQuery: 'dentista en Caborca Centro, Caborca, Sonora',
     places: [
-      lugar('clinica-dental-parral', 'Clínica Dental Parral', 'Del Cerro 21 B, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 522 6953', ''),
-      lugar('integra-dental-parral', 'Integra Dental', 'Ignacio Zaragoza 83, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 525 9300', ''),
-      lugar('dental-care-parral', 'Dental Care Parral', 'Av. Ortiz Mena 206 B, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 101 6316', '', { h: LS([15, 19]) }),
-      lugar('zona-dental-parral', 'Zona Dental Parral', 'Juárez 27, Centro, 33800 Hidalgo del Parral, Chih.', '+52 614 601 3383', ''),
-      lugar('dr-monarrez-saldivar', 'Dr. Luis Fernando Monárrez Saldívar', 'C. Cuauhtémoc 34, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 522 7100', ''),
-      lugar('dra-silvia-uribe', 'Dra. Silvia Judith Uribe', 'Ignacio Zaragoza 121, Centro, 33800 Hidalgo del Parral, Chih.', '+52 627 522 1066', ''),
-      lugar('dr-juarez-floriano', 'Dr. Eduardo Juárez Floriano', 'Guillermo Baca y Alfareña s/n, Centro, Hidalgo del Parral, Chih.', '+52 627 522 5816', ''),
-      lugar('dentista-heber-chavez', 'Dentista Heber Chávez', 'Ignacio Zaragoza 133, Centro, Hidalgo del Parral, Chih.', '+52 627 104 1068', ''),
+      lugar('dental-family-care-caborca', 'Dental Family Care', 'Av. Quiroz y Mora 46, Centro, 83600 Caborca, Son.', '+52 637 372 6161', ''),
+      lugar('guard-dent', 'Consultorio Dental Guard Dent', 'Aeropuerto 46A, Col. Aviación, Caborca, Son.', '+52 637 935 1582', '', { h: LV([16, 20]) }),
+      lugar('dr-francisco-juarez', 'Dr. Francisco Juárez Hernández', 'Quiroz y Mora 7, Centro, 83600 Caborca, Son.', '+52 637 372 0099', ''),
+      lugar('dr-jose-moreno-taube', 'Dr. José Moreno Taube', 'Luis Barreda 36, Centro, 83600 Caborca, Son.', '+52 637 372 0819', 'https://www.doctoranytime.mx/d/dentista/jose-moreno-taube'),
+      lugar('julian-arocha', 'Dr. Julián Arocha López', 'Benito Juárez 230, Centro, Caborca, Son.', '+52 637 372 3168', ''),
+      lugar('jesus-avendano', 'Dr. Jesús Feliciano Avendaño Espinoza', 'Av. Quiroz y Mora 58, Centro, Caborca, Son.', '+52 637 372 4700', ''),
+      lugar('jorge-mendia', 'Dr. Jorge Mendia Gómez', 'Adalberto Sotelo 3 Sur, Centro, Caborca, Son.', '+52 637 372 0607', ''),
     ],
   },
 ];
