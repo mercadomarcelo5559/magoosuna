@@ -2,7 +2,15 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Trabaja con cita previa y no tiene web ni agenda en línea.",
+      "motivo": "Consultorio para niños y adultos sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Ya tiene WhatsApp y agenda en su web, pero cierra de 13:00 a 18:00 entre semana.",
       "evidencia": "",
       "servicios": []
     }
@@ -17,16 +25,8 @@
   },
   {
     "output": {
-      "nota": 7,
-      "motivo": "Según su ficha solo da consulta martes por la tarde y sábado; el resto de la semana nadie contesta.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Entre semana cierra a las 13:00; toda la tarde los mensajes esperan. Sin web.",
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
@@ -34,17 +34,82 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Su web ya tiene chat (Zendesk); atiende sábado solo con cita.",
+      "evidencia": "",
+      "servicios": [
+        "Implantes dentales",
+        "Endodoncia",
+        "Carillas",
+        "Periodoncia",
+        "Odontología general",
+        "Blanqueamiento dental"
+      ]
     }
   },
   {
     "output": {
       "nota": 6,
-      "motivo": "Cierra 17:00 y no abre fines de semana; sin web.",
+      "motivo": "Atiende pacientes de EE. UU. (tiene número de EE. UU.); su web no tiene chat ni WhatsApp.",
       "evidencia": "",
-      "servicios": []
+      "servicios": [
+        "Cleanings and prevention",
+        "Cosmetic Dentistry",
+        "Crowns, Bridges, Dentures",
+        "Dental Implants",
+        "Endodontics",
+        "Oral Surgery"
+      ]
+    }
+  },
+  {
+    "output": {
+      "nota": 8,
+      "motivo": "Atiende pacientes de EE. UU. desde 1992, cierra de 1 a 3 y los miércoles; su web no tiene chat, WhatsApp ni agenda en línea.",
+      "evidencia": "",
+      "servicios": [
+        "Resin",
+        "Crowns",
+        "Bridges",
+        "Dental Implants",
+        "Teeth Whitening",
+        "Endodontics",
+        "Orthodontics",
+        "Periodontology",
+        "Pediatric Dentistry",
+        "Dental Surgery"
+      ]
     }
   },
   {
@@ -59,78 +124,6 @@
     "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Su web no se pudo leer; según ella cierra de 13:00 a 15:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Solo abre de 16:00 a 20:00 entre semana; en la mañana nadie contesta. Sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Tiene perfil en Doctoranytime pero no acepta citas en línea; sin web propia.",
       "evidencia": "",
       "servicios": []
     }

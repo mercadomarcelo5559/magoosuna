@@ -1,162 +1,130 @@
 [
   {
-    "id": "f0deolaseer3",
-    "nota": 7,
-    "nombre": "Bio Médico Dental",
-    "motivo": "Entre semana cierra a las 13:00; toda la tarde los mensajes esperan. Sin web.",
-    "senales": "Cierra 13:00 · Sin web",
+    "id": "62v6j1kwvy1v",
+    "nota": 8,
+    "nombre": "Dental Zamora Rosarito",
+    "motivo": "Atiende pacientes de EE. UU. desde 1992, cierra de 1 a 3 y los miércoles; su web no tiene chat, WhatsApp ni agenda en línea.",
+    "senales": "Cierra 18:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "eqp0cx6ikckf",
+    "id": "oclu9d94n213",
     "nota": 7,
-    "nombre": "Dentelo Clínica Dental",
+    "nombre": "Advanced Dental Care Agua Prieta",
     "motivo": "Entre semana solo abre de 15:00 a 19:00; en la mañana nadie contesta. Sin web.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "f84v1b7ad3s1",
-    "nota": 7,
-    "nombre": "Insignia Clínica Dental",
-    "motivo": "Según su ficha solo da consulta martes por la tarde y sábado; el resto de la semana nadie contesta.",
-    "senales": "Cierra 18:30 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "ov6lp9xq8phf",
-    "nota": 7,
-    "nombre": "Consultorio Dental Guard Dent",
-    "motivo": "Solo abre de 16:00 a 20:00 entre semana; en la mañana nadie contesta. Sin web.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "5367c0794fcu",
+    "id": "rraxb48gnd42",
     "nota": 6,
-    "nombre": "Consultorio Dental General y de Ortodoncia",
-    "motivo": "Cierra 17:00 y no abre fines de semana; sin web.",
-    "senales": "Cierra 17:00 · Sin web",
+    "nombre": "A&R Dental Care",
+    "motivo": "Atiende pacientes de EE. UU. (tiene número de EE. UU.); su web no tiene chat ni WhatsApp.",
+    "senales": "Cierra 18:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "8wqktwwqn8tq",
+    "id": "5eamzw8zgeki",
     "nota": 5,
-    "nombre": "Novadent",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
-    "senales": "Cierra 19:00 · Sin web",
+    "nombre": "ALMA Clínica Dental",
+    "motivo": "Ya tiene WhatsApp y agenda en su web, pero cierra de 13:00 a 18:00 entre semana.",
+    "senales": "Cierra 21:00 · Sin chat en la web · Agenda en línea",
     "evidencia": ""
   },
   {
-    "id": "gr45y1418puf",
+    "id": "qielnb3r58sh",
     "nota": 5,
-    "nombre": "Dr. José Moreno Taube",
-    "motivo": "Tiene perfil en Doctoranytime pero no acepta citas en línea; sin web propia.",
-    "senales": "Sin chat en la web · Agenda en línea",
-    "evidencia": ""
-  },
-  {
-    "id": "c8qaet21dflb",
-    "nota": 5,
-    "nombre": "Centro Dental Cuauhtémoc",
-    "motivo": "Trabaja con cita previa y no tiene web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "zeg5s6rhsao0",
-    "nota": 5,
-    "nombre": "Clínica Dental Guaymas · Dr. Ricardo Aguilar",
+    "nombre": "Clínica Dental Sedemex",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "u5odzh9nv83j",
+    "id": "3964wpquoftf",
     "nota": 5,
-    "nombre": "Clínica Dental Ham",
+    "nombre": "Dent-Art Center Rosarito",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "8uepd2p0x1bs",
+    "id": "bbqrg27fkt3w",
     "nota": 5,
-    "nombre": "Clínica Dental Ríos",
+    "nombre": "Dental & Medical Rosarito",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "hqhk1ivcnyso",
+    "id": "8vvejdpgn3jr",
     "nota": 5,
-    "nombre": "CODE Centro Odontológico Especializado",
+    "nombre": "Dental Center Agua Prieta",
+    "motivo": "Consultorio para niños y adultos sin web ni agenda en línea.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "f499br0gsd31",
+    "nota": 5,
+    "nombre": "Dental Corona",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "fkf7xtrkcab3",
+    "id": "wx13afa6p4k9",
     "nota": 5,
-    "nombre": "Dental Family Care",
+    "nombre": "Dental Moreno Rosarito",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "74bi41em12ef",
+    "id": "01bkdrx5bvbx",
     "nota": 5,
-    "nombre": "Dental Ladent",
+    "nombre": "Dental Sonora",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "idm294qo9eq2",
+    "id": "infsvi7se9i4",
     "nota": 5,
-    "nombre": "Dentistas Vitadent Cuauhtémoc",
+    "nombre": "Dr. Torres Dentista",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "cezfmxqhr6d7",
+    "id": "8fu7sjpyio65",
     "nota": 5,
-    "nombre": "Dr. Francisco Juárez Hernández",
+    "nombre": "Francis Dental Rosarito",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "lsal652vzb5v",
+    "id": "353j2u66ww30",
     "nota": 5,
-    "nombre": "Dr. Jesús Feliciano Avendaño Espinoza",
+    "nombre": "Grupo Dental AP",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "4md0ms8dgide",
+    "id": "yj4jue04npjo",
     "nota": 5,
-    "nombre": "Dr. Jorge Mendia Gómez",
+    "nombre": "Salud Dental Agua Prieta",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "95y0tinytwaw",
-    "nota": 5,
-    "nombre": "Dr. Julián Arocha López",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "29pzqdtghx9v",
-    "nota": 5,
-    "nombre": "Perfiles Clínica Dental · Dr. Jorge Vega Imperial",
-    "motivo": "Su web no se pudo leer; según ella cierra de 13:00 a 15:00.",
-    "senales": "No se pudo leer su web",
+    "id": "q4xe39kmy6b3",
+    "nota": 4,
+    "nombre": "Clínica Dental Adame",
+    "motivo": "Su web ya tiene chat (Zendesk); atiende sábado solo con cita.",
+    "senales": "Cierra 18:30 · Chat en la web (Zendesk)",
     "evidencia": ""
   }
 ]

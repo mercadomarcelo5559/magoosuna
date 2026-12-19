@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-18: Cuauhtémoc, Guaymas y Caborca.
+// Lote del 2026-12-19: Agua Prieta, Tecate y Rosarito.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,38 +40,35 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Cuauhtémoc Centro, Cuauhtémoc, Chihuahua',
+    textQuery: 'dentista en Agua Prieta Centro, Agua Prieta, Sonora',
     places: [
-      lugar('centro-dental-cuauhtemoc', 'Centro Dental Cuauhtémoc', 'Reforma 371, Centro, Cuauhtémoc, Chih.', '+52 625 581 1440', ''),
-      lugar('dentelo', 'Dentelo Clínica Dental', 'C. 11a 836, Centro, Cuauhtémoc, Chih.', '+52 625 101 9176', '', { h: { ...LV([15, 19]), 6: [10, 13] } }),
-      lugar('insignia-dental', 'Insignia Clínica Dental', 'Manuel Ojinaga 313, Centro, Cuauhtémoc, Chih.', '+52 625 594 5788', '', { h: { 2: [15.5, 18.5], 6: [9, 14] } }),
-      lugar('bio-medico-dental', 'Bio Médico Dental', 'Av. Agustín Melgar 804 Int. A, Cuauhtémoc, Chih.', '+52 625 581 0483', '', { h: { ...LV([9.5, 13]), 6: [9, 16] } }),
-      lugar('novadent-cuauhtemoc', 'Novadent', 'C. Decimoctava 565, Zona Centro, 31500 Cuauhtémoc, Chih.', '+52 625 581 1637', '', { h: { ...LV([9, 19]), 6: [9, 14] } }),
-      lugar('dental-ortodoncia-ctm', 'Consultorio Dental General y de Ortodoncia', 'Rep. de Guatemala 261, Col. CTM, Cuauhtémoc, Chih.', '+52 625 126 6725', '', { h: LV([10, 17]) }),
-      lugar('vitadent-cuauhtemoc', 'Dentistas Vitadent Cuauhtémoc', 'Privada Ignacio Allende 1246, Cuauhtémoc, Chih.', '+52 625 138 0770', ''),
-      lugar('code-cuauhtemoc', 'CODE Centro Odontológico Especializado', 'Cuauhtémoc 5170, Col. Benito Juárez, Cuauhtémoc, Chih.', '+52 625 145 4224', ''),
+      lugar('dental-center-agua-prieta', 'Dental Center Agua Prieta', 'Calle 28 y 29, Av. 10, Agua Prieta, Son.', '+52 633 334 5973', ''),
+      lugar('alma-clinica-dental', 'ALMA Clínica Dental', 'Calle 29 y 30, Av. 6, Agua Prieta, Son.', '+52 633 101 4639', 'https://www.clinicadentalalma.com.mx/', { h: { ...LV([[8, 13], [18, 21]]), 6: [10, 17] } }),
+      lugar('advanced-dental-care-ap', 'Advanced Dental Care Agua Prieta', 'Calle 7, Av. 5 y 6 #545, 84200 Agua Prieta, Son.', '+52 633 134 3060', '', { h: { ...LV([15, 19]), 6: [9, 14] } }),
+      lugar('grupo-dental-ap', 'Grupo Dental AP', 'Calle 34 y 35, Av. 18, 84269 Agua Prieta, Son.', '+52 633 130 0127', ''),
+      lugar('dental-corona', 'Dental Corona', 'C. 13 No. 2215, Militar, 84260 Agua Prieta, Son.', '+52 633 102 6398', ''),
+      lugar('dental-sonora', 'Dental Sonora', 'Av. 6, INFONAVIT 1, 84200 Agua Prieta, Son.', '+52 633 338 4460', ''),
+      lugar('salud-dental-ap', 'Salud Dental Agua Prieta', 'Av. 20 #1400, Centro, 84200 Agua Prieta, Son.', '+52 633 338 0403', ''),
+      lugar('dr-torres-ap', 'Dr. Torres Dentista', 'C. 3 #550, Sector Industrial, 84210 Agua Prieta, Son.', '+52 633 338 0155', ''),
     ],
   },
   {
-    textQuery: 'dentista en Guaymas Centro, Guaymas, Sonora',
+    textQuery: 'dentista en Tecate Centro, Tecate, Baja California',
     places: [
-      lugar('clinica-dental-guaymas', 'Clínica Dental Guaymas · Dr. Ricardo Aguilar', 'Av. XV 226, entre calles 16 y 17, Centro, Guaymas, Son.', '+52 622 855 4885', ''),
-      lugar('perfiles-dental', 'Perfiles Clínica Dental · Dr. Jorge Vega Imperial', 'Calle 10 #929-B, Guaymas, Son.', '+52 622 111 9323', 'https://perfilesdental.com/'),
-      lugar('clinica-dental-rios', 'Clínica Dental Ríos', 'García López Y #243, Centro, Guaymas, Son.', '+52 622 222 5375', ''),
-      lugar('clinica-dental-ham', 'Clínica Dental Ham', 'Abasolo s/n, Centro, 85400 Guaymas, Son.', '+52 622 223 4483', ''),
-      lugar('dental-ladent', 'Dental Ladent', 'Américo Vespucio 2, Las Juntas, Guaymas, Son.', '+52 622 223 0177', ''),
+      lugar('clinica-dental-adame', 'Clínica Dental Adame', 'Pdte. Pascual Ortiz Rubio 251, Centro, 21400 Tecate, B.C.', '+52 665 654 1449', 'https://clinicadentaladame.com/', { h: { ...LV([9, 18.5]), 6: [11, 15] } }),
+      lugar('ar-dental-care', 'A&R Dental Care', 'Callejón Madero 171, Zona Centro, Tecate, B.C.', '+52 665 851 8814', 'https://aandrdentalcare.com/', { h: { ...LV([8.5, 18]), 6: [9, 14] } }),
     ],
   },
   {
-    textQuery: 'dentista en Caborca Centro, Caborca, Sonora',
+    textQuery: 'dentista en Rosarito Centro, Rosarito, Baja California',
     places: [
-      lugar('dental-family-care-caborca', 'Dental Family Care', 'Av. Quiroz y Mora 46, Centro, 83600 Caborca, Son.', '+52 637 372 6161', ''),
-      lugar('guard-dent', 'Consultorio Dental Guard Dent', 'Aeropuerto 46A, Col. Aviación, Caborca, Son.', '+52 637 935 1582', '', { h: LV([16, 20]) }),
-      lugar('dr-francisco-juarez', 'Dr. Francisco Juárez Hernández', 'Quiroz y Mora 7, Centro, 83600 Caborca, Son.', '+52 637 372 0099', ''),
-      lugar('dr-jose-moreno-taube', 'Dr. José Moreno Taube', 'Luis Barreda 36, Centro, 83600 Caborca, Son.', '+52 637 372 0819', 'https://www.doctoranytime.mx/d/dentista/jose-moreno-taube'),
-      lugar('julian-arocha', 'Dr. Julián Arocha López', 'Benito Juárez 230, Centro, Caborca, Son.', '+52 637 372 3168', ''),
-      lugar('jesus-avendano', 'Dr. Jesús Feliciano Avendaño Espinoza', 'Av. Quiroz y Mora 58, Centro, Caborca, Son.', '+52 637 372 4700', ''),
-      lugar('jorge-mendia', 'Dr. Jorge Mendia Gómez', 'Adalberto Sotelo 3 Sur, Centro, Caborca, Son.', '+52 637 372 0607', ''),
+      lugar('dental-sparks', 'Dental Sparks Rosarito', 'Cliofas Ruiz 25-2, Magnolia, Playas de Rosarito Centro, B.C.', '+52 664 280 2921', ''),
+      lugar('dental-zamora-rosarito', 'Dental Zamora Rosarito', 'Benito Juárez 62-C, Rosarito, B.C.', '+52 661 612 3030', 'https://dentalzamora.com/', { h: LV([[9, 13], [15, 18]]) }),
+      lugar('sedemex', 'Clínica Dental Sedemex', 'Carretera Libre Tijuana-Ensenada 300, Local B-17, 22704 Rosarito, B.C.', '+52 661 613 5404', ''),
+      lugar('dent-art-center', 'Dent-Art Center Rosarito', 'Blvd. Benito Juárez, Zona Centro, Rosarito, B.C.', '+52 661 612 4141', ''),
+      lugar('dental-medical-rosarito', 'Dental & Medical Rosarito', 'Blvd. Benito Juárez 907, Zona Centro, Rosarito, B.C.', '+52 661 612 5915', ''),
+      lugar('dental-moreno-rosarito', 'Dental Moreno Rosarito', 'Blvd. Benito Juárez 568, Centro Playas, Rosarito, B.C.', '+52 661 612 5486', ''),
+      lugar('francis-dental', 'Francis Dental Rosarito', 'Blvd. Benito Juárez 890-1A, Zona Centro, Rosarito, B.C.', '+52 661 110 9416', ''),
     ],
   },
 ];

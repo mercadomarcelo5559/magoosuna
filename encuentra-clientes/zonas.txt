@@ -124,10 +124,10 @@ Hidalgo del Parral Centro, Hidalgo del Parral, Chihuahua
 Cuauhtémoc Centro, Cuauhtémoc, Chihuahua
 Guaymas Centro, Guaymas, Sonora
 Caborca Centro, Caborca, Sonora
-# PENDIENTES
 Agua Prieta Centro, Agua Prieta, Sonora
 Tecate Centro, Tecate, Baja California
 Rosarito Centro, Rosarito, Baja California
+# PENDIENTES
 Comitán Centro, Comitán, Chiapas
 Tuxtepec Centro, Tuxtepec, Oaxaca
 Salina Cruz Centro, Salina Cruz, Oaxaca
