@@ -2,30 +2,6 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Consultorio para niños y adultos sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Ya tiene WhatsApp y agenda en su web, pero cierra de 13:00 a 18:00 entre semana.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Entre semana solo abre de 15:00 a 19:00; en la mañana nadie contesta. Sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
@@ -58,6 +34,14 @@
   {
     "output": {
       "nota": 5,
+      "motivo": "Clínica con varios servicios según su ficha; sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
@@ -65,51 +49,50 @@
   },
   {
     "output": {
-      "nota": 4,
-      "motivo": "Su web ya tiene chat (Zendesk); atiende sábado solo con cita.",
+      "nota": 5,
+      "motivo": "Clínica de ortodoncia, implantes y estética según su perfil; sin web ni agenda en línea.",
       "evidencia": "",
-      "servicios": [
-        "Implantes dentales",
-        "Endodoncia",
-        "Carillas",
-        "Periodoncia",
-        "Odontología general",
-        "Blanqueamiento dental"
-      ]
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
+      "evidencia": "",
+      "servicios": []
     }
   },
   {
     "output": {
       "nota": 6,
-      "motivo": "Atiende pacientes de EE. UU. (tiene número de EE. UU.); su web no tiene chat ni WhatsApp.",
+      "motivo": "Abre los 7 días (domingo medio día) y todo se agenda por teléfono; sin web.",
       "evidencia": "",
-      "servicios": [
-        "Cleanings and prevention",
-        "Cosmetic Dentistry",
-        "Crowns, Bridges, Dentures",
-        "Dental Implants",
-        "Endodontics",
-        "Oral Surgery"
-      ]
+      "servicios": []
     }
   },
   {
     "output": {
-      "nota": 8,
-      "motivo": "Atiende pacientes de EE. UU. desde 1992, cierra de 1 a 3 y los miércoles; su web no tiene chat, WhatsApp ni agenda en línea.",
+      "nota": 6,
+      "motivo": "Abre todos los días de 9:00 a 19:00 y todo se agenda por teléfono; sin web.",
       "evidencia": "",
-      "servicios": [
-        "Resin",
-        "Crowns",
-        "Bridges",
-        "Dental Implants",
-        "Teeth Whitening",
-        "Endodontics",
-        "Orthodontics",
-        "Periodontology",
-        "Pediatric Dentistry",
-        "Dental Surgery"
-      ]
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 6,
+      "motivo": "Abre los 7 días (domingo hasta 14:00) y todo se agenda por teléfono; sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Horario largo hasta las 21:00 pero sin web ni agenda en línea; domingo no abre.",
+      "evidencia": "",
+      "servicios": []
     }
   },
   {

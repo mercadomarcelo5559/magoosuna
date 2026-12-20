@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-19: Agua Prieta, Tecate y Rosarito.
+// Lote del 2026-12-20: Comitán, Tuxtepec y Salina Cruz.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,35 +40,35 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Agua Prieta Centro, Agua Prieta, Sonora',
+    textQuery: 'dentista en Comitán Centro, Comitán, Chiapas',
     places: [
-      lugar('dental-center-agua-prieta', 'Dental Center Agua Prieta', 'Calle 28 y 29, Av. 10, Agua Prieta, Son.', '+52 633 334 5973', ''),
-      lugar('alma-clinica-dental', 'ALMA Clínica Dental', 'Calle 29 y 30, Av. 6, Agua Prieta, Son.', '+52 633 101 4639', 'https://www.clinicadentalalma.com.mx/', { h: { ...LV([[8, 13], [18, 21]]), 6: [10, 17] } }),
-      lugar('advanced-dental-care-ap', 'Advanced Dental Care Agua Prieta', 'Calle 7, Av. 5 y 6 #545, 84200 Agua Prieta, Son.', '+52 633 134 3060', '', { h: { ...LV([15, 19]), 6: [9, 14] } }),
-      lugar('grupo-dental-ap', 'Grupo Dental AP', 'Calle 34 y 35, Av. 18, 84269 Agua Prieta, Son.', '+52 633 130 0127', ''),
-      lugar('dental-corona', 'Dental Corona', 'C. 13 No. 2215, Militar, 84260 Agua Prieta, Son.', '+52 633 102 6398', ''),
-      lugar('dental-sonora', 'Dental Sonora', 'Av. 6, INFONAVIT 1, 84200 Agua Prieta, Son.', '+52 633 338 4460', ''),
-      lugar('salud-dental-ap', 'Salud Dental Agua Prieta', 'Av. 20 #1400, Centro, 84200 Agua Prieta, Son.', '+52 633 338 0403', ''),
-      lugar('dr-torres-ap', 'Dr. Torres Dentista', 'C. 3 #550, Sector Industrial, 84210 Agua Prieta, Son.', '+52 633 338 0155', ''),
+      lugar('cemeco-abarca', 'Cemeco · Dr. José Luis Abarca Arias', 'Primera Sur Poniente 23, Centro, Comitán, Chis.', '+52 963 632 0067', ''),
+      lugar('dr-enrique-cancino', 'Dr. Enrique Cancino', 'Primera Poniente 7, Centro, Comitán, Chis.', '+52 963 632 0250', ''),
+      lugar('inzunza-montiel', 'Dra. María Esther Inzunza Montiel', 'Pasaje Morales 13, Centro, Comitán, Chis.', '+52 963 632 2302', ''),
+      lugar('balun-canan', 'Clínica Dental Balún Canán', '2a Sur Oriente 14, Centro, Comitán, Chis.', '+52 963 632 7308', ''),
+      lugar('dental-mas-comitan', 'Dental Más Comitán', 'Blvd. Sur Dr. Belisario Domínguez 122, Nicalocok, 30068 Comitán, Chis.', '+52 963 159 9289', ''),
+      lugar('vitadental-comitan', 'Vitadental Comitán', '5a Av. Pte. Nte., La Pileta, Comitán, Chis.', '+52 963 111 0175', ''),
+      lugar('odontomex-comitan', 'Odontomex Comitán', 'Independencia 41, Belisario Domínguez, Comitán, Chis.', '+52 963 173 4638', ''),
     ],
   },
   {
-    textQuery: 'dentista en Tecate Centro, Tecate, Baja California',
+    textQuery: 'dentista en Tuxtepec Centro, Tuxtepec, Oaxaca',
     places: [
-      lugar('clinica-dental-adame', 'Clínica Dental Adame', 'Pdte. Pascual Ortiz Rubio 251, Centro, 21400 Tecate, B.C.', '+52 665 654 1449', 'https://clinicadentaladame.com/', { h: { ...LV([9, 18.5]), 6: [11, 15] } }),
-      lugar('ar-dental-care', 'A&R Dental Care', 'Callejón Madero 171, Zona Centro, Tecate, B.C.', '+52 665 851 8814', 'https://aandrdentalcare.com/', { h: { ...LV([8.5, 18]), 6: [9, 14] } }),
+      lugar('mas-dental-tuxtepec', 'Mas Dental Clinic Tuxtepec', 'Av. Libertad 335 A, entre Allende y Miguel Hidalgo, Centro, Tuxtepec, Oax.', '+52 287 183 7786', '', { h: LS([8, 19]) }),
+      lugar('rehabilitacion-oral-tuxtepec', 'Consultorio Dental Rehabilitación Oral', 'Ignacio Aldama 44, Centro, Tuxtepec, Oax.', '+52 287 880 3647', '', { h: { ...LV([9, 19]), 6: [9, 13], 0: [10, 13] } }),
+      lugar('dra-vidal-tuxtepec', 'Dentista Dra. Vidal', 'José María Morelos 139, Centro, Tuxtepec, Oax.', '+52 287 102 6312', '', { h: { ...LS([9, 19]), 0: [9, 19] } }),
+      lugar('sonrisas-que-cautivan', 'Sonrisas que Cautivan', 'Jesús Carranza 809, Centro, Tuxtepec, Oax.', '+52 287 875 6549', '', { h: { ...LV([10, 19]), 6: [10, 15], 0: [10, 14] } }),
+      lugar('descubriendo-sonrisas', 'Descubriendo Sonrisas · Dr. Miguel A. Grajales', 'Libertad 732, Centro, Tuxtepec, Oax.', '+52 287 875 2016', '', { h: LS([9, 21]) }),
+      lugar('lilident', 'Consultorio Dental Lilident', '5 de Mayo 955, Centro, Tuxtepec, Oax.', '+52 287 875 8408', ''),
+      lugar('dental-del-centro-tuxtepec', 'Dental del Centro Tuxtepec', 'Av. 20 de Noviembre 915, Centro, Tuxtepec, Oax.', '+52 287 875 1335', ''),
     ],
   },
   {
-    textQuery: 'dentista en Rosarito Centro, Rosarito, Baja California',
+    textQuery: 'dentista en Salina Cruz Centro, Salina Cruz, Oaxaca',
     places: [
-      lugar('dental-sparks', 'Dental Sparks Rosarito', 'Cliofas Ruiz 25-2, Magnolia, Playas de Rosarito Centro, B.C.', '+52 664 280 2921', ''),
-      lugar('dental-zamora-rosarito', 'Dental Zamora Rosarito', 'Benito Juárez 62-C, Rosarito, B.C.', '+52 661 612 3030', 'https://dentalzamora.com/', { h: LV([[9, 13], [15, 18]]) }),
-      lugar('sedemex', 'Clínica Dental Sedemex', 'Carretera Libre Tijuana-Ensenada 300, Local B-17, 22704 Rosarito, B.C.', '+52 661 613 5404', ''),
-      lugar('dent-art-center', 'Dent-Art Center Rosarito', 'Blvd. Benito Juárez, Zona Centro, Rosarito, B.C.', '+52 661 612 4141', ''),
-      lugar('dental-medical-rosarito', 'Dental & Medical Rosarito', 'Blvd. Benito Juárez 907, Zona Centro, Rosarito, B.C.', '+52 661 612 5915', ''),
-      lugar('dental-moreno-rosarito', 'Dental Moreno Rosarito', 'Blvd. Benito Juárez 568, Centro Playas, Rosarito, B.C.', '+52 661 612 5486', ''),
-      lugar('francis-dental', 'Francis Dental Rosarito', 'Blvd. Benito Juárez 890-1A, Zona Centro, Rosarito, B.C.', '+52 661 110 9416', ''),
+      lugar('dental-especializado-salina-cruz', 'Consultorio Dental Especializado (Av. Tampico 107)', 'Av. Tampico 107, Centro, 70600 Salina Cruz, Oax.', '+52 971 714 3282', ''),
+      lugar('ortotal-salina-cruz', 'Ortotal Salina Cruz', 'Av. Tampico 51, 70600 Salina Cruz, Oax.', '+52 971 103 6603', ''),
+      lugar('dental-ultraden', 'Dental Ultraden', 'Av. Tampico 125, Santa Rosa, Salina Cruz, Oax.', '+52 971 714 4548', ''),
     ],
   },
 ];

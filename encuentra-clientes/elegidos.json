@@ -1,130 +1,138 @@
 [
   {
-    "id": "62v6j1kwvy1v",
-    "nota": 8,
-    "nombre": "Dental Zamora Rosarito",
-    "motivo": "Atiende pacientes de EE. UU. desde 1992, cierra de 1 a 3 y los miércoles; su web no tiene chat, WhatsApp ni agenda en línea.",
-    "senales": "Cierra 18:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "oclu9d94n213",
-    "nota": 7,
-    "nombre": "Advanced Dental Care Agua Prieta",
-    "motivo": "Entre semana solo abre de 15:00 a 19:00; en la mañana nadie contesta. Sin web.",
+    "id": "3e6f5mjpetgk",
+    "nota": 6,
+    "nombre": "Consultorio Dental Rehabilitación Oral",
+    "motivo": "Abre los 7 días (domingo medio día) y todo se agenda por teléfono; sin web.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "rraxb48gnd42",
+    "id": "put7ib6b5xqp",
     "nota": 6,
-    "nombre": "A&R Dental Care",
-    "motivo": "Atiende pacientes de EE. UU. (tiene número de EE. UU.); su web no tiene chat ni WhatsApp.",
-    "senales": "Cierra 18:00 · Sin chat en la web",
+    "nombre": "Dentista Dra. Vidal",
+    "motivo": "Abre todos los días de 9:00 a 19:00 y todo se agenda por teléfono; sin web.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "5eamzw8zgeki",
-    "nota": 5,
-    "nombre": "ALMA Clínica Dental",
-    "motivo": "Ya tiene WhatsApp y agenda en su web, pero cierra de 13:00 a 18:00 entre semana.",
-    "senales": "Cierra 21:00 · Sin chat en la web · Agenda en línea",
+    "id": "ciiw54byicii",
+    "nota": 6,
+    "nombre": "Sonrisas que Cautivan",
+    "motivo": "Abre los 7 días (domingo hasta 14:00) y todo se agenda por teléfono; sin web.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "qielnb3r58sh",
+    "id": "wtflg7txlvzd",
     "nota": 5,
-    "nombre": "Clínica Dental Sedemex",
+    "nombre": "Mas Dental Clinic Tuxtepec",
+    "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
+    "senales": "Cierra 19:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "tmocy6wojsmc",
+    "nota": 5,
+    "nombre": "Descubriendo Sonrisas · Dr. Miguel A. Grajales",
+    "motivo": "Horario largo hasta las 21:00 pero sin web ni agenda en línea; domingo no abre.",
+    "senales": "Cierra 21:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "lyu7o3pxa4wh",
+    "nota": 5,
+    "nombre": "Cemeco · Dr. José Luis Abarca Arias",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "3964wpquoftf",
+    "id": "cloiuot28q9m",
     "nota": 5,
-    "nombre": "Dent-Art Center Rosarito",
+    "nombre": "Clínica Dental Balún Canán",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "bbqrg27fkt3w",
+    "id": "peqh5yohisxc",
     "nota": 5,
-    "nombre": "Dental & Medical Rosarito",
+    "nombre": "Consultorio Dental Especializado (Av. Tampico 107)",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "8vvejdpgn3jr",
+    "id": "arr25p07k54z",
     "nota": 5,
-    "nombre": "Dental Center Agua Prieta",
-    "motivo": "Consultorio para niños y adultos sin web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "f499br0gsd31",
-    "nota": 5,
-    "nombre": "Dental Corona",
+    "nombre": "Consultorio Dental Lilident",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "wx13afa6p4k9",
+    "id": "yspnwzcscjlx",
     "nota": 5,
-    "nombre": "Dental Moreno Rosarito",
+    "nombre": "Dental del Centro Tuxtepec",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "01bkdrx5bvbx",
+    "id": "lf4tmw6vpe3y",
     "nota": 5,
-    "nombre": "Dental Sonora",
+    "nombre": "Dental Más Comitán",
+    "motivo": "Clínica con varios servicios según su ficha; sin web ni agenda en línea.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "i1l5bans8qk8",
+    "nota": 5,
+    "nombre": "Dental Ultraden",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "infsvi7se9i4",
+    "id": "yyop68o1p7ka",
     "nota": 5,
-    "nombre": "Dr. Torres Dentista",
+    "nombre": "Dr. Enrique Cancino",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "8fu7sjpyio65",
+    "id": "6ywpdoegjs0i",
     "nota": 5,
-    "nombre": "Francis Dental Rosarito",
+    "nombre": "Dra. María Esther Inzunza Montiel",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "353j2u66ww30",
+    "id": "650aqxj367cr",
     "nota": 5,
-    "nombre": "Grupo Dental AP",
+    "nombre": "Odontomex Comitán",
+    "motivo": "Clínica de ortodoncia, implantes y estética según su perfil; sin web ni agenda en línea.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "q8gnvbifscqt",
+    "nota": 5,
+    "nombre": "Ortotal Salina Cruz",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "yj4jue04npjo",
+    "id": "rb04ik2zkuai",
     "nota": 5,
-    "nombre": "Salud Dental Agua Prieta",
+    "nombre": "Vitadental Comitán",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "q4xe39kmy6b3",
-    "nota": 4,
-    "nombre": "Clínica Dental Adame",
-    "motivo": "Su web ya tiene chat (Zendesk); atiende sábado solo con cita.",
-    "senales": "Cierra 18:30 · Chat en la web (Zendesk)",
     "evidencia": ""
   }
 ]
