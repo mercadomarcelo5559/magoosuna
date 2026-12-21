@@ -130,10 +130,10 @@ Rosarito Centro, Rosarito, Baja California
 Comitán Centro, Comitán, Chiapas
 Tuxtepec Centro, Tuxtepec, Oaxaca
 Salina Cruz Centro, Salina Cruz, Oaxaca
-# PENDIENTES
 Puerto Escondido Centro, Puerto Escondido, Oaxaca
 Iguala Centro, Iguala, Guerrero
 Zihuatanejo Centro, Zihuatanejo, Guerrero
+# PENDIENTES
 Lázaro Cárdenas Centro, Lázaro Cárdenas, Michoacán
 Apatzingán Centro, Apatzingán, Michoacán
 La Piedad Centro, La Piedad, Michoacán

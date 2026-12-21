@@ -1,136 +1,144 @@
 [
   {
-    "id": "3e6f5mjpetgk",
+    "id": "30tprz8xb6ll",
+    "nota": 7,
+    "nombre": "Clínica Dental D-isa",
+    "motivo": "Entre semana abre a las 16:10; en la mañana nadie contesta. Sin web.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "k42qwwb8r1pq",
+    "nota": 7,
+    "nombre": "Cr Dentall",
+    "motivo": "Entre semana solo abre de 16:00 a 20:00; en la mañana nadie contesta. Sin web.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "9mu3vdjwpryv",
     "nota": 6,
-    "nombre": "Consultorio Dental Rehabilitación Oral",
-    "motivo": "Abre los 7 días (domingo medio día) y todo se agenda por teléfono; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
+    "nombre": "Costa Dental Puerto Escondido",
+    "motivo": "Su web solo invita a llamar; sin chat, WhatsApp ni agenda en línea. Según su web cierra sábado a las 14:00 y domingo.",
+    "senales": "Cierra 18:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "put7ib6b5xqp",
+    "id": "h7chvg8d60wu",
     "nota": 6,
-    "nombre": "Dentista Dra. Vidal",
-    "motivo": "Abre todos los días de 9:00 a 19:00 y todo se agenda por teléfono; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
+    "nombre": "Dental Las Palmas",
+    "motivo": "Cierra 18:00 y sábado solo de 11:00 a 14:00; sin web.",
+    "senales": "Cierra 18:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "ciiw54byicii",
+    "id": "2a4glofdp0dy",
     "nota": 6,
-    "nombre": "Sonrisas que Cautivan",
-    "motivo": "Abre los 7 días (domingo hasta 14:00) y todo se agenda por teléfono; sin web.",
+    "nombre": "Dental Nueva Sonrisa",
+    "motivo": "No abre lunes ni domingo según su ficha; sin web ni agenda en línea.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "wtflg7txlvzd",
+    "id": "9khu8aqfc4tg",
     "nota": 5,
-    "nombre": "Mas Dental Clinic Tuxtepec",
-    "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
-    "senales": "Cierra 19:00 · Sin web",
+    "nombre": "Clínica Dental San Carlos",
+    "motivo": "Sin web ni agenda en línea; domingo no abre.",
+    "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "tmocy6wojsmc",
+    "id": "mxvthhq25lrn",
     "nota": 5,
-    "nombre": "Descubriendo Sonrisas · Dr. Miguel A. Grajales",
-    "motivo": "Horario largo hasta las 21:00 pero sin web ni agenda en línea; domingo no abre.",
-    "senales": "Cierra 21:00 · Sin web",
+    "nombre": "Dentimundo Consultorio Dental",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
+    "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "lyu7o3pxa4wh",
+    "id": "kvmgsds7aodb",
     "nota": 5,
-    "nombre": "Cemeco · Dr. José Luis Abarca Arias",
+    "nombre": "Dra. Cecilia Villavicencio",
+    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "od3dt9tmij1b",
+    "nota": 5,
+    "nombre": "Clínica Dental Acapulco (El Hujal)",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "cloiuot28q9m",
+    "id": "ghrlqsx4e98y",
     "nota": 5,
-    "nombre": "Clínica Dental Balún Canán",
+    "nombre": "Clínica Dental Cortez y Asociados",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "peqh5yohisxc",
+    "id": "urdz74m3mwq6",
     "nota": 5,
-    "nombre": "Consultorio Dental Especializado (Av. Tampico 107)",
+    "nombre": "Clínica Dental Guerrero Zihuatanejo",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "arr25p07k54z",
+    "id": "3xfm2e7xg46s",
     "nota": 5,
-    "nombre": "Consultorio Dental Lilident",
+    "nombre": "Clínica Dental Morelia",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "yspnwzcscjlx",
+    "id": "xgefr4ad67ba",
     "nota": 5,
-    "nombre": "Dental del Centro Tuxtepec",
+    "nombre": "Dental Clinic Villavicencio",
+    "motivo": "Abre los 7 días y todo se agenda por teléfono; sin web.",
+    "senales": "Cierra 20:30 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "h53ce3zmuv3l",
+    "nota": 5,
+    "nombre": "Dental Fátima",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "lf4tmw6vpe3y",
+    "id": "bj2mtxmdl15v",
     "nota": 5,
-    "nombre": "Dental Más Comitán",
-    "motivo": "Clínica con varios servicios según su ficha; sin web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "i1l5bans8qk8",
-    "nota": 5,
-    "nombre": "Dental Ultraden",
+    "nombre": "Dental Zihuatanejo",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "yyop68o1p7ka",
+    "id": "efotc7chubsp",
     "nota": 5,
-    "nombre": "Dr. Enrique Cancino",
+    "nombre": "Dentiahorro Puerto Escondido",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "6ywpdoegjs0i",
+    "id": "ow8ciq1vk6io",
     "nota": 5,
-    "nombre": "Dra. María Esther Inzunza Montiel",
+    "nombre": "Dr. Carlos Covarrubias · Cirujano Dentista",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "650aqxj367cr",
+    "id": "kqs20wltp6qa",
     "nota": 5,
-    "nombre": "Odontomex Comitán",
-    "motivo": "Clínica de ortodoncia, implantes y estética según su perfil; sin web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "q8gnvbifscqt",
-    "nota": 5,
-    "nombre": "Ortotal Salina Cruz",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "rb04ik2zkuai",
-    "nota": 5,
-    "nombre": "Vitadental Comitán",
+    "nombre": "Odontología Integral Puerto Escondido",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""

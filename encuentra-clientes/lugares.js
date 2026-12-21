@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-20: Comitán, Tuxtepec y Salina Cruz.
+// Lote del 2026-12-21: Puerto Escondido, Iguala y Zihuatanejo.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,35 +40,37 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Comitán Centro, Comitán, Chiapas',
+    textQuery: 'dentista en Puerto Escondido Centro, Puerto Escondido, Oaxaca',
     places: [
-      lugar('cemeco-abarca', 'Cemeco · Dr. José Luis Abarca Arias', 'Primera Sur Poniente 23, Centro, Comitán, Chis.', '+52 963 632 0067', ''),
-      lugar('dr-enrique-cancino', 'Dr. Enrique Cancino', 'Primera Poniente 7, Centro, Comitán, Chis.', '+52 963 632 0250', ''),
-      lugar('inzunza-montiel', 'Dra. María Esther Inzunza Montiel', 'Pasaje Morales 13, Centro, Comitán, Chis.', '+52 963 632 2302', ''),
-      lugar('balun-canan', 'Clínica Dental Balún Canán', '2a Sur Oriente 14, Centro, Comitán, Chis.', '+52 963 632 7308', ''),
-      lugar('dental-mas-comitan', 'Dental Más Comitán', 'Blvd. Sur Dr. Belisario Domínguez 122, Nicalocok, 30068 Comitán, Chis.', '+52 963 159 9289', ''),
-      lugar('vitadental-comitan', 'Vitadental Comitán', '5a Av. Pte. Nte., La Pileta, Comitán, Chis.', '+52 963 111 0175', ''),
-      lugar('odontomex-comitan', 'Odontomex Comitán', 'Independencia 41, Belisario Domínguez, Comitán, Chis.', '+52 963 173 4638', ''),
+      lugar('costa-dental-pe', 'Costa Dental Puerto Escondido', 'Calle Tercera Pte. 604, Centro, 71984 Puerto Escondido, Oax.', '+52 954 582 0591', 'https://www.costadental.mx/', { h: { ...LS([8, 18]), 0: [8, 18] } }),
+      lugar('cortez-asociados', 'Clínica Dental Cortez y Asociados', 'Av. Oaxaca 105, Centro, 71983 Puerto Escondido, Oax.', '+52 954 582 1666', ''),
+      lugar('dentiahorro', 'Dentiahorro Puerto Escondido', 'Av. Oaxaca 1060, Reforma, Puerto Escondido, Oax.', '+52 951 113 1641', ''),
+      lugar('odontologia-integral-pe', 'Odontología Integral Puerto Escondido', 'Venustiano Carranza 2704, Aeropuerto, Puerto Escondido, Oax.', '+52 954 108 0156', ''),
     ],
   },
   {
-    textQuery: 'dentista en Tuxtepec Centro, Tuxtepec, Oaxaca',
+    textQuery: 'dentista en Iguala Centro, Iguala, Guerrero',
     places: [
-      lugar('mas-dental-tuxtepec', 'Mas Dental Clinic Tuxtepec', 'Av. Libertad 335 A, entre Allende y Miguel Hidalgo, Centro, Tuxtepec, Oax.', '+52 287 183 7786', '', { h: LS([8, 19]) }),
-      lugar('rehabilitacion-oral-tuxtepec', 'Consultorio Dental Rehabilitación Oral', 'Ignacio Aldama 44, Centro, Tuxtepec, Oax.', '+52 287 880 3647', '', { h: { ...LV([9, 19]), 6: [9, 13], 0: [10, 13] } }),
-      lugar('dra-vidal-tuxtepec', 'Dentista Dra. Vidal', 'José María Morelos 139, Centro, Tuxtepec, Oax.', '+52 287 102 6312', '', { h: { ...LS([9, 19]), 0: [9, 19] } }),
-      lugar('sonrisas-que-cautivan', 'Sonrisas que Cautivan', 'Jesús Carranza 809, Centro, Tuxtepec, Oax.', '+52 287 875 6549', '', { h: { ...LV([10, 19]), 6: [10, 15], 0: [10, 14] } }),
-      lugar('descubriendo-sonrisas', 'Descubriendo Sonrisas · Dr. Miguel A. Grajales', 'Libertad 732, Centro, Tuxtepec, Oax.', '+52 287 875 2016', '', { h: LS([9, 21]) }),
-      lugar('lilident', 'Consultorio Dental Lilident', '5 de Mayo 955, Centro, Tuxtepec, Oax.', '+52 287 875 8408', ''),
-      lugar('dental-del-centro-tuxtepec', 'Dental del Centro Tuxtepec', 'Av. 20 de Noviembre 915, Centro, Tuxtepec, Oax.', '+52 287 875 1335', ''),
+      lugar('dental-las-palmas', 'Dental Las Palmas', 'C. Mariano Arista 5, Iguala, Gro.', '+52 733 106 9098', '', { h: { ...LV([9, 18]), 6: [11, 14] } }),
+      lugar('dental-san-carlos', 'Clínica Dental San Carlos', 'Calle Miguel Hidalgo 12, Centro, 40000 Iguala, Gro.', '+52 733 332 3215', '', { h: LS([10, 20]) }),
+      lugar('cr-dentall', 'Cr Dentall', 'C. Josefa Ortiz de Domínguez 9, Iguala, Gro.', '+52 733 129 8011', '', { h: { ...LV([16, 20]), 6: [11, 17] } }),
+      lugar('dental-d-isa', 'Clínica Dental D-isa', 'Hinojosa 5, Iguala, Gro.', '+52 733 333 1706', '', { h: { ...LV([16 + 10 / 60, 20]), 6: [9 + 10 / 60, 15] } }),
+      lugar('dental-morelia-iguala', 'Clínica Dental Morelia', 'Calle J. Aldama 60, Iguala, Gro.', '+52 733 110 6645', ''),
+      lugar('dental-fatima-iguala', 'Dental Fátima', 'Calle Ignacio Manuel Altamirano 14, Iguala, Gro.', '+52 733 110 6123', ''),
+      lugar('dental-juarez-iguala', 'Clínica Dental Juárez', 'Francisco Javier Mina 20, Iguala, Gro.', '+52 733 332 1619', ''),
     ],
   },
   {
-    textQuery: 'dentista en Salina Cruz Centro, Salina Cruz, Oaxaca',
+    textQuery: 'dentista en Zihuatanejo Centro, Zihuatanejo, Guerrero',
     places: [
-      lugar('dental-especializado-salina-cruz', 'Consultorio Dental Especializado (Av. Tampico 107)', 'Av. Tampico 107, Centro, 70600 Salina Cruz, Oax.', '+52 971 714 3282', ''),
-      lugar('ortotal-salina-cruz', 'Ortotal Salina Cruz', 'Av. Tampico 51, 70600 Salina Cruz, Oax.', '+52 971 103 6603', ''),
-      lugar('dental-ultraden', 'Dental Ultraden', 'Av. Tampico 125, Santa Rosa, Salina Cruz, Oax.', '+52 971 714 4548', ''),
+      lugar('dental-clinic-villavicencio', 'Dental Clinic Villavicencio', 'P.º del Palmar 7, depto 5, 40880 Ixtapa Zihuatanejo, Gro.', '+52 755 102 8702', '', { h: { 1: [9, 20], 2: [9, 20], 3: [9, 20], 4: [9, 20], 5: [9, 20.5], 6: [9, 15], 0: [9, 15] } }),
+      lugar('dental-nueva-sonrisa', 'Dental Nueva Sonrisa', 'Galo 1, Centro, 40890 Zihuatanejo, Gro.', '+52 755 112 1107', '', { h: { 2: [9, 19], 3: [9, 19], 4: [9, 19], 5: [9, 19], 6: [9, 17] } }),
+      lugar('dentimundo', 'Dentimundo Consultorio Dental', 'C. Mar Rojo 5, Las Huertas, 40890 Zihuatanejo, Gro.', '+52 755 111 0628', '', { h: { ...LV([10, 20]), 6: [10, 14] } }),
+      lugar('dra-cecilia-villavicencio', 'Dra. Cecilia Villavicencio', 'Blvd. Paseo Ixtapa 7, 40880 Ixtapa Zihuatanejo, Gro.', '+52 755 557 9802', '', { h: { ...LV([9, 20]), 6: [9, 15] } }),
+      lugar('carlos-covarrubias', 'Dr. Carlos Covarrubias · Cirujano Dentista', 'Ignacio Manuel Altamirano 1, Centro, 40889 Zihuatanejo, Gro.', '+52 758 100 4430', ''),
+      lugar('dental-acapulco-zihua', 'Clínica Dental Acapulco (El Hujal)', 'Carretera Nacional Zihuatanejo-Lázaro Cárdenas s/n, El Hujal, 40880 Zihuatanejo, Gro.', '+52 755 544 6583', ''),
+      lugar('clinica-dental-guerrero-zihua', 'Clínica Dental Guerrero Zihuatanejo', 'Vicente Guerrero, Centro, Zihuatanejo, Gro.', '+52 755 554 7540', ''),
+      lugar('dental-zihuatanejo', 'Dental Zihuatanejo', 'Zihuatanejo, Gro.', '+52 755 125 6234', ''),
     ],
   },
 ];

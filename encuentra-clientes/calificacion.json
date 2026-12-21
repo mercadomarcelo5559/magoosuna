@@ -1,10 +1,16 @@
 [
   {
     "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "nota": 6,
+      "motivo": "Su web solo invita a llamar; sin chat, WhatsApp ni agenda en línea. Según su web cierra sábado a las 14:00 y domingo.",
       "evidencia": "",
-      "servicios": []
+      "servicios": [
+        "Tratamientos endodónticos",
+        "Diagnóstico y tratamiento de la enfermedad periodontal",
+        "Blanqueamientos dentales en una sola cita",
+        "Odontología general",
+        "Atención a adultos y niños"
+      ]
     }
   },
   {
@@ -27,38 +33,6 @@
     "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Clínica con varios servicios según su ficha; sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Clínica de ortodoncia, implantes y estética según su perfil; sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; cierra 19:00 y domingo.",
       "evidencia": "",
       "servicios": []
     }
@@ -66,23 +40,7 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Abre los 7 días (domingo medio día) y todo se agenda por teléfono; sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Abre todos los días de 9:00 a 19:00 y todo se agenda por teléfono; sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Abre los 7 días (domingo hasta 14:00) y todo se agenda por teléfono; sin web.",
+      "motivo": "Cierra 18:00 y sábado solo de 11:00 a 14:00; sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -90,7 +48,23 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Horario largo hasta las 21:00 pero sin web ni agenda en línea; domingo no abre.",
+      "motivo": "Sin web ni agenda en línea; domingo no abre.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Entre semana solo abre de 16:00 a 20:00; en la mañana nadie contesta. Sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Entre semana abre a las 16:10; en la mañana nadie contesta. Sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -99,6 +73,46 @@
     "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Abre los 7 días y todo se agenda por teléfono; sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 6,
+      "motivo": "No abre lunes ni domingo según su ficha; sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
       "evidencia": "",
       "servicios": []
     }
