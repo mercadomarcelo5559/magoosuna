@@ -1,146 +1,130 @@
 [
   {
-    "id": "30tprz8xb6ll",
-    "nota": 7,
-    "nombre": "Clínica Dental D-isa",
-    "motivo": "Entre semana abre a las 16:10; en la mañana nadie contesta. Sin web.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "k42qwwb8r1pq",
-    "nota": 7,
-    "nombre": "Cr Dentall",
-    "motivo": "Entre semana solo abre de 16:00 a 20:00; en la mañana nadie contesta. Sin web.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "9mu3vdjwpryv",
+    "id": "9vhx4w5yfk46",
     "nota": 6,
-    "nombre": "Costa Dental Puerto Escondido",
-    "motivo": "Su web solo invita a llamar; sin chat, WhatsApp ni agenda en línea. Según su web cierra sábado a las 14:00 y domingo.",
-    "senales": "Cierra 18:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "h7chvg8d60wu",
-    "nota": 6,
-    "nombre": "Dental Las Palmas",
-    "motivo": "Cierra 18:00 y sábado solo de 11:00 a 14:00; sin web.",
-    "senales": "Cierra 18:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "2a4glofdp0dy",
-    "nota": 6,
-    "nombre": "Dental Nueva Sonrisa",
-    "motivo": "No abre lunes ni domingo según su ficha; sin web ni agenda en línea.",
+    "nombre": "Clínica Dental Coinsal",
+    "motivo": "Cierra 19:00 entre semana y sábado a las 14:00; domingo no abre; sin web.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "9khu8aqfc4tg",
-    "nota": 5,
-    "nombre": "Clínica Dental San Carlos",
-    "motivo": "Sin web ni agenda en línea; domingo no abre.",
-    "senales": "Cierra 20:00 · Sin web",
+    "id": "mm4hcd9dv4mn",
+    "nota": 6,
+    "nombre": "Imagen Dental Lázaro Cárdenas",
+    "motivo": "Solo página de Facebook, sin web ni agenda en línea; un directorio indica que cierra a las 16:00.",
+    "senales": "Solo redes, sin web propia",
     "evidencia": ""
   },
   {
-    "id": "mxvthhq25lrn",
+    "id": "m8fvm8ozqloi",
     "nota": 5,
-    "nombre": "Dentimundo Consultorio Dental",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "kvmgsds7aodb",
-    "nota": 5,
-    "nombre": "Dra. Cecilia Villavicencio",
-    "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "od3dt9tmij1b",
-    "nota": 5,
-    "nombre": "Clínica Dental Acapulco (El Hujal)",
+    "nombre": "Ari Dental Clinic",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ghrlqsx4e98y",
+    "id": "nfsrs2f6fs94",
     "nota": 5,
-    "nombre": "Clínica Dental Cortez y Asociados",
+    "nombre": "Centro de Odontología Integral y Ortodoncia Eugenia Sánchez",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "urdz74m3mwq6",
+    "id": "jndaxsv7l7ca",
     "nota": 5,
-    "nombre": "Clínica Dental Guerrero Zihuatanejo",
+    "nombre": "Clínica Dental Michoacana",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "3xfm2e7xg46s",
+    "id": "bw10lv3fq62x",
     "nota": 5,
-    "nombre": "Clínica Dental Morelia",
+    "nombre": "Clínica Dental Popular Arana",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "xgefr4ad67ba",
+    "id": "i6q6mj34eq11",
     "nota": 5,
-    "nombre": "Dental Clinic Villavicencio",
-    "motivo": "Abre los 7 días y todo se agenda por teléfono; sin web.",
-    "senales": "Cierra 20:30 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "h53ce3zmuv3l",
-    "nota": 5,
-    "nombre": "Dental Fátima",
+    "nombre": "Consultorio Dental Araceli Orozco",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "bj2mtxmdl15v",
+    "id": "muoxe9ms4bqj",
     "nota": 5,
-    "nombre": "Dental Zihuatanejo",
+    "nombre": "Consultorio Dental Mata",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "efotc7chubsp",
+    "id": "2leq321vmqyo",
     "nota": 5,
-    "nombre": "Dentiahorro Puerto Escondido",
+    "nombre": "Dental Alcaraz",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ow8ciq1vk6io",
+    "id": "q9sygtp50fqf",
     "nota": 5,
-    "nombre": "Dr. Carlos Covarrubias · Cirujano Dentista",
+    "nombre": "Dental Clínica",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "kqs20wltp6qa",
+    "id": "ul8l9neu9k05",
     "nota": 5,
-    "nombre": "Odontología Integral Puerto Escondido",
+    "nombre": "Especialident (Clínica Dental Familiar)",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "c5mfy7rnwp3h",
+    "nota": 5,
+    "nombre": "Excelencia Dental",
+    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+    "senales": "Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "ljbntfcjd8tt",
+    "nota": 5,
+    "nombre": "Ortodent La Piedad",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "j06a6c8low8u",
+    "nota": 5,
+    "nombre": "Periodental Centro Odontológico",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "xxr1aovmgz9a",
+    "nota": 5,
+    "nombre": "Zona Dental LZC",
+    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+    "senales": "Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "fwdlr7xk4q19",
+    "nota": 4,
+    "nombre": "Santident Clínica Dental",
+    "motivo": "Web completa con botón de WhatsApp y \"Agenda tu cita\", pero sin chat que responda solo ni agenda en línea.",
+    "senales": "Sin chat en la web",
     "evidencia": ""
   }
 ]

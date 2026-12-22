@@ -2,14 +2,67 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Su web solo invita a llamar; sin chat, WhatsApp ni agenda en línea. Según su web cierra sábado a las 14:00 y domingo.",
+      "motivo": "Solo página de Facebook, sin web ni agenda en línea; un directorio indica que cierra a las 16:00.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Web completa con botón de WhatsApp y \"Agenda tu cita\", pero sin chat que responda solo ni agenda en línea.",
       "evidencia": "",
       "servicios": [
-        "Tratamientos endodónticos",
-        "Diagnóstico y tratamiento de la enfermedad periodontal",
-        "Blanqueamientos dentales en una sola cita",
-        "Odontología general",
-        "Atención a adultos y niños"
+        "Radiología Dental",
+        "Ortodoncia Dental",
+        "Endodoncia Avanzada",
+        "Coronas",
+        "Cirugía Bucal",
+        "Blanqueamiento Dental",
+        "Implantes",
+        "Carillas",
+        "Diseño de Sonrisa",
+        "Limpieza"
       ]
     }
   },
@@ -39,38 +92,6 @@
   },
   {
     "output": {
-      "nota": 6,
-      "motivo": "Cierra 18:00 y sábado solo de 11:00 a 14:00; sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; domingo no abre.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Entre semana solo abre de 16:00 a 20:00; en la mañana nadie contesta. Sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Entre semana abre a las 16:10; en la mañana nadie contesta. Sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
@@ -81,14 +102,6 @@
     "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Abre los 7 días y todo se agenda por teléfono; sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -96,31 +109,7 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "No abre lunes ni domingo según su ficha; sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 14:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; sábado cierra 15:00.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Cierra 19:00 entre semana y sábado a las 14:00; domingo no abre; sin web.",
       "evidencia": "",
       "servicios": []
     }

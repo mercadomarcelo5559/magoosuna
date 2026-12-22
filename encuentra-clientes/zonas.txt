@@ -133,10 +133,10 @@ Salina Cruz Centro, Salina Cruz, Oaxaca
 Puerto Escondido Centro, Puerto Escondido, Oaxaca
 Iguala Centro, Iguala, Guerrero
 Zihuatanejo Centro, Zihuatanejo, Guerrero
-# PENDIENTES
 Lázaro Cárdenas Centro, Lázaro Cárdenas, Michoacán
 Apatzingán Centro, Apatzingán, Michoacán
 La Piedad Centro, La Piedad, Michoacán
+# PENDIENTES
 Ciudad Guzmán Centro, Ciudad Guzmán, Jalisco
 Tepatitlán Centro, Tepatitlán, Jalisco
 San Juan del Río Centro, San Juan del Río, Querétaro
