@@ -1,8 +1,42 @@
 [
   {
     "output": {
+      "nota": 5,
+      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Solo página de Facebook, sin web ni agenda en línea; ofrece valoración de ortodoncia sin costo.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
       "nota": 6,
-      "motivo": "Solo página de Facebook, sin web ni agenda en línea; un directorio indica que cierra a las 16:00.",
+      "motivo": "Cierra de 14:00 a 16:00 y a las 20:00; su web tiene WhatsApp y botón de agendar, pero sin chat que responda solo.",
+      "evidencia": "",
+      "servicios": [
+        "Implantes dentales"
+      ]
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado hasta las 14:00; sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -25,24 +59,8 @@
   },
   {
     "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+      "nota": 7,
+      "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado hasta las 14:00; sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -50,19 +68,36 @@
   {
     "output": {
       "nota": 4,
-      "motivo": "Web completa con botón de WhatsApp y \"Agenda tu cita\", pero sin chat que responda solo ni agenda en línea.",
+      "motivo": "Dispensario sin web; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 3,
+      "motivo": "Su web ya tiene \"Consulta con IA\", agenda de citas y WhatsApp.",
       "evidencia": "",
       "servicios": [
-        "Radiología Dental",
-        "Ortodoncia Dental",
-        "Endodoncia Avanzada",
-        "Coronas",
-        "Cirugía Bucal",
-        "Blanqueamiento Dental",
-        "Implantes",
-        "Carillas",
-        "Diseño de Sonrisa",
-        "Limpieza"
+        "Odontopediatría",
+        "Odontología General",
+        "Prevención y Educación"
+      ]
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Web con WhatsApp pero sin chat que responda solo ni agenda en línea; anuncia \"English spoken\".",
+      "evidencia": "",
+      "servicios": [
+        "Cirugía maxilofacial",
+        "Implantología",
+        "Ortodoncia",
+        "Odontopediatría",
+        "Endodoncia",
+        "Periodoncia",
+        "Diseño de sonrisa"
       ]
     }
   },
@@ -78,38 +113,6 @@
     "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Cierra 19:00 entre semana y sábado a las 14:00; domingo no abre; sin web.",
       "evidencia": "",
       "servicios": []
     }

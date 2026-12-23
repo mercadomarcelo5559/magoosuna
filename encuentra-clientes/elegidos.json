@@ -1,130 +1,130 @@
 [
   {
-    "id": "9vhx4w5yfk46",
+    "id": "e9e0sjegvb6t",
+    "nota": 7,
+    "nombre": "Clínica Dental Tepeyac",
+    "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado hasta las 14:00; sin web.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "b6jzt8mlr2ta",
+    "nota": 7,
+    "nombre": "Odontología Integral Tepatitlán",
+    "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado hasta las 14:00; sin web.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "tm3aogjwjxum",
     "nota": 6,
-    "nombre": "Clínica Dental Coinsal",
-    "motivo": "Cierra 19:00 entre semana y sábado a las 14:00; domingo no abre; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
+    "nombre": "Health & Dental Care",
+    "motivo": "Cierra de 14:00 a 16:00 y a las 20:00; su web tiene WhatsApp y botón de agendar, pero sin chat que responda solo.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "mm4hcd9dv4mn",
-    "nota": 6,
-    "nombre": "Imagen Dental Lázaro Cárdenas",
-    "motivo": "Solo página de Facebook, sin web ni agenda en línea; un directorio indica que cierra a las 16:00.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "m8fvm8ozqloi",
+    "id": "fvb7qvqpyxwp",
     "nota": 5,
-    "nombre": "Ari Dental Clinic",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "nfsrs2f6fs94",
-    "nota": 5,
-    "nombre": "Centro de Odontología Integral y Ortodoncia Eugenia Sánchez",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "jndaxsv7l7ca",
-    "nota": 5,
-    "nombre": "Clínica Dental Michoacana",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "bw10lv3fq62x",
-    "nota": 5,
-    "nombre": "Clínica Dental Popular Arana",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "i6q6mj34eq11",
-    "nota": 5,
-    "nombre": "Consultorio Dental Araceli Orozco",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "muoxe9ms4bqj",
-    "nota": 5,
-    "nombre": "Consultorio Dental Mata",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "2leq321vmqyo",
-    "nota": 5,
-    "nombre": "Dental Alcaraz",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "q9sygtp50fqf",
-    "nota": 5,
-    "nombre": "Dental Clínica",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "ul8l9neu9k05",
-    "nota": 5,
-    "nombre": "Especialident (Clínica Dental Familiar)",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "c5mfy7rnwp3h",
-    "nota": 5,
-    "nombre": "Excelencia Dental",
-    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "ljbntfcjd8tt",
-    "nota": 5,
-    "nombre": "Ortodent La Piedad",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "j06a6c8low8u",
-    "nota": 5,
-    "nombre": "Periodental Centro Odontológico",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "xxr1aovmgz9a",
-    "nota": 5,
-    "nombre": "Zona Dental LZC",
-    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "fwdlr7xk4q19",
-    "nota": 4,
-    "nombre": "Santident Clínica Dental",
-    "motivo": "Web completa con botón de WhatsApp y \"Agenda tu cita\", pero sin chat que responda solo ni agenda en línea.",
+    "nombre": "Clínica Wow Dental",
+    "motivo": "Web con WhatsApp pero sin chat que responda solo ni agenda en línea; anuncia \"English spoken\".",
     "senales": "Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "ni0px3vjidyp",
+    "nota": 5,
+    "nombre": "Centro Médico Dental",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "jfs68h2nne2z",
+    "nota": 5,
+    "nombre": "Centro Oftalmológico y Dental",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "cjenicmq3cba",
+    "nota": 5,
+    "nombre": "Clínica Dental Ángel",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "p2c8r4j5qmzi",
+    "nota": 5,
+    "nombre": "Clínica Dental La Merced",
+    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+    "senales": "Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "4kxuobayu5j1",
+    "nota": 5,
+    "nombre": "Clínica Dental La Zapopana Cd. Guzmán",
+    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+    "senales": "Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "0y6bda7b1bb4",
+    "nota": 5,
+    "nombre": "Clínica Essencial",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "a9sk4lgupq1f",
+    "nota": 5,
+    "nombre": "Consultorio Dental del Doctor Loredo",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "ysz8h70n891l",
+    "nota": 5,
+    "nombre": "Innova Dental San Juan del Río",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "vru40qt53kp4",
+    "nota": 5,
+    "nombre": "Innova Dental Tepa",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "db9tggnwx1c2",
+    "nota": 5,
+    "nombre": "La Angelina Clínica Dental",
+    "motivo": "Solo página de Facebook, sin web ni agenda en línea; ofrece valoración de ortodoncia sin costo.",
+    "senales": "Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "ar9bttkt93i3",
+    "nota": 4,
+    "nombre": "Dispensario Dental Sagrada Familia",
+    "motivo": "Dispensario sin web; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "5ms5ss3wrszy",
+    "nota": 3,
+    "nombre": "Trompitas Dental",
+    "motivo": "Su web ya tiene \"Consulta con IA\", agenda de citas y WhatsApp.",
+    "senales": "Cierra 20:00 · Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
 ]

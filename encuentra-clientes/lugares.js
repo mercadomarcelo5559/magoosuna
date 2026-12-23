@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-22: Lázaro Cárdenas, Apatzingán y La Piedad.
+// Lote del 2026-12-23: Ciudad Guzmán, Tepatitlán y San Juan del Río.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,34 +40,34 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Lázaro Cárdenas Centro, Lázaro Cárdenas, Michoacán',
+    textQuery: 'dentista en Ciudad Guzmán Centro, Ciudad Guzmán, Jalisco',
     places: [
-      lugar('web-imagen-dental-lzc', 'Imagen Dental Lázaro Cárdenas', 'Av. Lázaro Cárdenas 1671, Centro, Lázaro Cárdenas, Mich.', '+52 753 537 2720', 'https://www.facebook.com/imagendentallazaro/'),
-      lugar('web-dental-michoacana', 'Clínica Dental Michoacana', 'Emiliano Zapata, Centro, Lázaro Cárdenas, Mich.', '+52 753 532 2590', ''),
-      lugar('web-araceli-orozco', 'Consultorio Dental Araceli Orozco', '16 de Septiembre 353, Centro, Lázaro Cárdenas, Mich.', '+52 753 139 7814', ''),
-      lugar('web-dental-clinica-lzc', 'Dental Clínica', '16 de Septiembre 742, Centro, Lázaro Cárdenas, Mich.', '+52 753 537 7472', ''),
-      lugar('web-excelencia-dental-lzc', 'Excelencia Dental', 'Camichin 7, 60953 Lázaro Cárdenas, Mich.', '+52 753 537 7482', 'https://www.facebook.com/excelenciadentalLZC/'),
-      lugar('web-zona-dental-lzc', 'Zona Dental LZC', 'Tulipanes 278, 3er Sector Fidelac, Lázaro Cárdenas, Mich.', '+52 753 124 5270', 'https://www.facebook.com/DentistaLazaroCardenas/'),
+      lugar('web-zapopana-cdguzman', 'Clínica Dental La Zapopana Cd. Guzmán', '1 de Mayo 119, Centro, 49000 Ciudad Guzmán, Jal.', '+52 341 145 3814', 'https://www.facebook.com/SucursalCdGuzman/'),
+      lugar('web-la-merced-dental', 'Clínica Dental La Merced', 'Pascual Galindo 93, Centro, Ciudad Guzmán, Jal.', '+52 341 412 1133', 'https://www.facebook.com/Lamerceddental/'),
+      lugar('web-la-angelina', 'La Angelina Clínica Dental', 'José Rolón 46, Centro, Ciudad Guzmán, Jal.', '+52 341 162 2351', 'https://www.facebook.com/p/La-Angelina-cl%C3%ADnica-dental-100075763671764/'),
+      lugar('web-health-dental-care', 'Health & Dental Care', 'Av. Colón 260, Ciudad Guzmán, Jal.', '+52 341 218 9460', 'https://chdccdguzman.com/', { h: LV([[9.5, 14], [16, 20]]) }),
     ],
   },
   {
-    textQuery: 'dentista en Apatzingán Centro, Apatzingán, Michoacán',
+    textQuery: 'dentista en Tepatitlán Centro, Tepatitlán, Jalisco',
     places: [
-      lugar('web-santident', 'Santident Clínica Dental', 'Gral. Joaquín Amaro 1395, 60630 Apatzingán de la Constitución, Mich.', '+52 453 133 1633', 'https://clinicasantident.mx/'),
-      lugar('web-dental-arana', 'Clínica Dental Popular Arana', 'Esteban Vaca Calderón 26, Centro, 60600 Apatzingán, Mich.', '+52 453 534 1592', ''),
-      lugar('web-dental-alcaraz', 'Dental Alcaraz', 'José María Morelos y Pavón Ote. 12, Centro, Apatzingán, Mich.', '+52 453 133 7390', ''),
-      lugar('web-periodental', 'Periodental Centro Odontológico', 'Francisco I. Madero 540, 60610 Apatzingán, Mich.', '+52 453 152 6070', ''),
-      lugar('web-ari-dental', 'Ari Dental Clinic', 'Emiliano Zapata Pte. 49, 60630 Apatzingán de la Constitución, Mich.', '+52 453 534 2149', ''),
+      lugar('web-dental-tepeyac', 'Clínica Dental Tepeyac', 'Tepeyac 44 Int. 1, Centro, 47600 Tepatitlán de Morelos, Jal.', '+52 378 715 3943', '', { h: { ...LV([16, 20]), 6: [9, 14] } }),
+      lugar('web-dental-angel-tepa', 'Clínica Dental Ángel', '5 de Mayo 195, Centro, 47600 Tepatitlán de Morelos, Jal.', '+52 378 781 0082', ''),
+      lugar('web-innova-dental-tepa', 'Innova Dental Tepa', 'Francisco I. Madero 160, Centro, 47600 Tepatitlán de Morelos, Jal.', '+52 378 782 6582', ''),
+      lugar('web-odontologia-integral-tepa', 'Odontología Integral Tepatitlán', 'Bartolo Hernández 346, Centro, 47600 Tepatitlán de Morelos, Jal.', '+52 378 115 5238', '', { h: { ...LV([16, 20]), 6: [10, 14] } }),
+      lugar('web-sagrada-familia-tepa', 'Dispensario Dental Sagrada Familia', 'González Gallo 9, Centro, Tepatitlán de Morelos, Jal.', '+52 378 906 1489', ''),
     ],
   },
   {
-    textQuery: 'dentista en La Piedad Centro, La Piedad, Michoacán',
+    textQuery: 'dentista en San Juan del Río Centro, San Juan del Río, Querétaro',
     places: [
-      lugar('web-especialident', 'Especialident (Clínica Dental Familiar)', 'Lázaro Cárdenas 120, Centro, La Piedad, Mich.', '+52 352 217 4344', ''),
-      lugar('web-coinsal', 'Clínica Dental Coinsal', 'Benito Juárez 67 Int. 3, Centro, La Piedad, Mich.', '+52 352 522 2904', '', { h: { ...LV([8, 19]), 6: [8, 14] } }),
-      lugar('web-ortodent-lp', 'Ortodent La Piedad', '5 de Febrero 117-F, Centro, La Piedad, Mich.', '+52 443 302 5796', ''),
-      lugar('web-dental-mata', 'Consultorio Dental Mata', 'Nicolás Romero 188A, Centro, La Piedad, Mich.', '+52 352 207 6955', ''),
-      lugar('web-eugenia-sanchez', 'Centro de Odontología Integral y Ortodoncia Eugenia Sánchez', 'Hércules 9, Cd. del Sol, La Piedad, Mich.', '+52 352 107 2841', ''),
+      lugar('web-trompitas', 'Trompitas Dental', 'Francisco Javier Mina 18, Consultorio 5, Centro, San Juan del Río, Qro.', '+52 427 335 1918', 'https://www.trompitasodonto.com/', { h: { ...LV([[9, 13], [17, 20]]), 6: [10, 14] } }),
+      lugar('web-wow-dental', 'Clínica Wow Dental', 'Blvd. Pablo Cabrera 60-A, Centro, San Juan del Río, Qro.', '+52 427 272 8762', 'https://clinicawowdental.com/'),
+      lugar('web-dental-loredo', 'Consultorio Dental del Doctor Loredo', 'Nicolás Alcántara 13, Centro, San Juan del Río, Qro.', '+52 427 272 0638', ''),
+      lugar('web-centro-medico-dental-sjr', 'Centro Médico Dental', 'Gral. Vicente Guerrero 1, Centro, San Juan del Río, Qro.', '+52 427 272 1249', ''),
+      lugar('web-clinica-essencial', 'Clínica Essencial', 'José María Pino Suárez 67, Centro, San Juan del Río, Qro.', '+52 427 272 8819', ''),
+      lugar('web-innova-dental-sjr', 'Innova Dental San Juan del Río', 'Miguel Hidalgo y Costilla 47, Centro, San Juan del Río, Qro.', '+52 427 272 2171', ''),
+      lugar('web-oftalmologico-dental', 'Centro Oftalmológico y Dental', 'Juárez 51, Centro, San Juan del Río, Qro.', '+52 427 271 3050', ''),
     ],
   },
 ];
