@@ -139,10 +139,10 @@ La Piedad Centro, La Piedad, Michoacán
 Ciudad Guzmán Centro, Ciudad Guzmán, Jalisco
 Tepatitlán Centro, Tepatitlán, Jalisco
 San Juan del Río Centro, San Juan del Río, Querétaro
-# PENDIENTES
 Tuxpan Centro, Tuxpan, Veracruz
 Minatitlán Centro, Minatitlán, Veracruz
 Valladolid Centro, Valladolid, Yucatán
+# PENDIENTES
 Tulum Centro, Tulum, Quintana Roo
 Matehuala Centro, Matehuala, San Luis Potosí
 Río Bravo Centro, Río Bravo, Tamaulipas

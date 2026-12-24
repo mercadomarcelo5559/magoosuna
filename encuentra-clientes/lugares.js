@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-23: Ciudad Guzmán, Tepatitlán y San Juan del Río.
+// Lote del 2026-12-24: Tuxpan, Minatitlán y Valladolid.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,34 +40,36 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Ciudad Guzmán Centro, Ciudad Guzmán, Jalisco',
+    textQuery: 'dentista en Tuxpan Centro, Tuxpan, Veracruz',
     places: [
-      lugar('web-zapopana-cdguzman', 'Clínica Dental La Zapopana Cd. Guzmán', '1 de Mayo 119, Centro, 49000 Ciudad Guzmán, Jal.', '+52 341 145 3814', 'https://www.facebook.com/SucursalCdGuzman/'),
-      lugar('web-la-merced-dental', 'Clínica Dental La Merced', 'Pascual Galindo 93, Centro, Ciudad Guzmán, Jal.', '+52 341 412 1133', 'https://www.facebook.com/Lamerceddental/'),
-      lugar('web-la-angelina', 'La Angelina Clínica Dental', 'José Rolón 46, Centro, Ciudad Guzmán, Jal.', '+52 341 162 2351', 'https://www.facebook.com/p/La-Angelina-cl%C3%ADnica-dental-100075763671764/'),
-      lugar('web-health-dental-care', 'Health & Dental Care', 'Av. Colón 260, Ciudad Guzmán, Jal.', '+52 341 218 9460', 'https://chdccdguzman.com/', { h: LV([[9.5, 14], [16, 20]]) }),
+      lugar('web-mcdental-tuxpan', 'McDental Tuxpan', 'C. Corregidora 6, Zona Centro, 92800 Tuxpan, Ver.', '+52 783 107 0938', 'https://cita.mcdental.com.mx/sucursal/tuxpan', { h: LS([9, 20]) }),
+      lugar('web-dental-del-mar', 'Dental Del Mar', 'Blvd. Jesús Reyes Heroles 3, Centro, Tuxpan, Ver.', '+52 783 690 8390', '', { h: LV([9, 19]) }),
+      lugar('web-dental-center-vanguardia', 'Dental Center de Vanguardia', 'Av. Benito Juárez 41, Centro, 92800 Tuxpan, Ver.', '+52 783 145 1997', ''),
+      lugar('web-dental-mas-tuxpan', 'Dental Más Clínica Dental Tuxpan', 'Morelos 20, Centro, 92800 Tuxpan, Ver.', '+52 783 155 2531', ''),
+      lugar('web-doctor-galaz', 'Consultorio del Doctor Galáz', 'C. Allende 18-6, Centro, Tuxpan, Ver.', '+52 783 834 3617', ''),
     ],
   },
   {
-    textQuery: 'dentista en Tepatitlán Centro, Tepatitlán, Jalisco',
+    textQuery: 'dentista en Minatitlán Centro, Minatitlán, Veracruz',
     places: [
-      lugar('web-dental-tepeyac', 'Clínica Dental Tepeyac', 'Tepeyac 44 Int. 1, Centro, 47600 Tepatitlán de Morelos, Jal.', '+52 378 715 3943', '', { h: { ...LV([16, 20]), 6: [9, 14] } }),
-      lugar('web-dental-angel-tepa', 'Clínica Dental Ángel', '5 de Mayo 195, Centro, 47600 Tepatitlán de Morelos, Jal.', '+52 378 781 0082', ''),
-      lugar('web-innova-dental-tepa', 'Innova Dental Tepa', 'Francisco I. Madero 160, Centro, 47600 Tepatitlán de Morelos, Jal.', '+52 378 782 6582', ''),
-      lugar('web-odontologia-integral-tepa', 'Odontología Integral Tepatitlán', 'Bartolo Hernández 346, Centro, 47600 Tepatitlán de Morelos, Jal.', '+52 378 115 5238', '', { h: { ...LV([16, 20]), 6: [10, 14] } }),
-      lugar('web-sagrada-familia-tepa', 'Dispensario Dental Sagrada Familia', 'González Gallo 9, Centro, Tepatitlán de Morelos, Jal.', '+52 378 906 1489', ''),
+      lugar('web-denti-dino', 'Denti Dino', 'Sebastián Lerdo de Tejada 73, Centro, Minatitlán, Ver.', '+52 922 226 8369', ''),
+      lugar('web-dental-care-mina', 'Dental Care Minatitlán', 'Benito Juárez 95, Centro, 96740 Minatitlán, Ver.', '+52 922 211 0408', ''),
+      lugar('web-dental-del-centro-mina', 'Dental del Centro', 'Av. Miguel Hidalgo 53, Centro, Minatitlán, Ver.', '+52 922 223 1509', ''),
+      lugar('web-perfect-smile-mina', 'Clínica Dental Perfect Smile', 'Sebastián Lerdo de Tejada 75, Centro, 96700 Minatitlán, Ver.', '+52 922 112 9969', ''),
+      lugar('web-aesthetic-dental-group', 'Clínica Dental Aesthetic Dental Group', 'Av. 18 de Octubre 6A, Santa Clara, Minatitlán, Ver.', '+52 921 111 7031', ''),
+      lugar('web-nieto-diaz', 'Consultorio Dental Dra. Indira Zulema Nieto Díaz', '5 de Febrero 9, Centro, 96757 Minatitlán, Ver.', '+52 922 688 2876', ''),
+      lugar('web-todo-dental-mina', 'Todo Dental Minatitlán', 'C. Hidalgo 21, La Bomba, Minatitlán, Ver.', '+52 922 128 1930', ''),
     ],
   },
   {
-    textQuery: 'dentista en San Juan del Río Centro, San Juan del Río, Querétaro',
+    textQuery: 'dentista en Valladolid Centro, Valladolid, Yucatán',
     places: [
-      lugar('web-trompitas', 'Trompitas Dental', 'Francisco Javier Mina 18, Consultorio 5, Centro, San Juan del Río, Qro.', '+52 427 335 1918', 'https://www.trompitasodonto.com/', { h: { ...LV([[9, 13], [17, 20]]), 6: [10, 14] } }),
-      lugar('web-wow-dental', 'Clínica Wow Dental', 'Blvd. Pablo Cabrera 60-A, Centro, San Juan del Río, Qro.', '+52 427 272 8762', 'https://clinicawowdental.com/'),
-      lugar('web-dental-loredo', 'Consultorio Dental del Doctor Loredo', 'Nicolás Alcántara 13, Centro, San Juan del Río, Qro.', '+52 427 272 0638', ''),
-      lugar('web-centro-medico-dental-sjr', 'Centro Médico Dental', 'Gral. Vicente Guerrero 1, Centro, San Juan del Río, Qro.', '+52 427 272 1249', ''),
-      lugar('web-clinica-essencial', 'Clínica Essencial', 'José María Pino Suárez 67, Centro, San Juan del Río, Qro.', '+52 427 272 8819', ''),
-      lugar('web-innova-dental-sjr', 'Innova Dental San Juan del Río', 'Miguel Hidalgo y Costilla 47, Centro, San Juan del Río, Qro.', '+52 427 272 2171', ''),
-      lugar('web-oftalmologico-dental', 'Centro Oftalmológico y Dental', 'Juárez 51, Centro, San Juan del Río, Qro.', '+52 427 271 3050', ''),
+      lugar('web-kiimak', "Ki'imak Dental Care", 'C. 38 entre 31 y 33, Santa Lucía, 97782 Valladolid, Yuc.', '+52 985 101 5650', '', { h: { ...LV([[9, 13], [15.5, 19]]), 6: [9, 13.5] } }),
+      lugar('web-ayda-conde', 'Dra. Ayda Conde Clínica Dental', 'C. 54 No. 204A, Bacalar, Valladolid, Yuc.', '+52 985 856 0900', '', { h: LS([[8.5, 13], [15.5, 20]]) }),
+      lugar('web-clident-valladolid', 'Clident Odontología', 'C. 41 #216 entre 44 y 46, Centro, Valladolid, Yuc.', '+52 985 109 4141', 'https://clidentvalladolid.com/'),
+      lugar('web-dental-baz', 'Dental Baz Consultorio Dental Integral', 'C. 45 No. 38, Centro, Valladolid, Yuc.', '+52 999 996 4463', '', { h: LS([8, 21]) }),
+      lugar('web-prodent-valladolid', 'Prodent Valladolid', 'C. 16 No. 118C entre 29 y 31, Flor Campestre, Valladolid, Yuc.', '+52 985 111 6849', ''),
+      lugar('web-gdent', 'Gdent Consultorio Dental', 'C. 50 No. 189, San Carlos, Valladolid, Yuc.', '+52 985 113 0735', '', { h: LS([8, 18]) }),
     ],
   },
 ];

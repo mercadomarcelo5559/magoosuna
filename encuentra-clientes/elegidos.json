@@ -1,130 +1,138 @@
 [
   {
-    "id": "e9e0sjegvb6t",
+    "id": "8g9mn7gv205x",
     "nota": 7,
-    "nombre": "Clínica Dental Tepeyac",
-    "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado hasta las 14:00; sin web.",
-    "senales": "Cierra 20:00 · Sin web",
+    "nombre": "Ki'imak Dental Care",
+    "motivo": "Horario partido: cierra de 13:00 a 15:30 y a las 19:00; sábado hasta 13:30; sin web. Valladolid recibe muchos turistas.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "b6jzt8mlr2ta",
-    "nota": 7,
-    "nombre": "Odontología Integral Tepatitlán",
-    "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado hasta las 14:00; sin web.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "tm3aogjwjxum",
+    "id": "cr6ztcm7chay",
     "nota": 6,
-    "nombre": "Health & Dental Care",
-    "motivo": "Cierra de 14:00 a 16:00 y a las 20:00; su web tiene WhatsApp y botón de agendar, pero sin chat que responda solo.",
-    "senales": "Cierra 20:00 · Sin chat en la web",
+    "nombre": "Dental Del Mar",
+    "motivo": "Cierra 19:00 y no abre fines de semana según el directorio; sin web.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "fvb7qvqpyxwp",
+    "id": "rjpsbvs0wgi9",
+    "nota": 6,
+    "nombre": "Gdent Consultorio Dental",
+    "motivo": "Cierra 18:00 de lunes a sábado; sin web ni agenda en línea.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "c6qx4aqxngy0",
+    "nota": 6,
+    "nombre": "Dra. Ayda Conde Clínica Dental",
+    "motivo": "Horario partido: cierra de 13:00 a 15:30; sin web ni agenda en línea.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "hbf13d6si1b7",
     "nota": 5,
-    "nombre": "Clínica Wow Dental",
-    "motivo": "Web con WhatsApp pero sin chat que responda solo ni agenda en línea; anuncia \"English spoken\".",
+    "nombre": "Clident Odontología",
+    "motivo": "Tiene web pero no se pudo leer (verificación anti-bots); no se confirmó chat ni agenda.",
     "senales": "Sin chat en la web",
     "evidencia": ""
   },
   {
-    "id": "ni0px3vjidyp",
+    "id": "lf7guabjxgwc",
     "nota": 5,
-    "nombre": "Centro Médico Dental",
+    "nombre": "Clínica Dental Aesthetic Dental Group",
+    "motivo": "Clínica de especialistas sin web ni agenda en línea.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "9itped3vhkjn",
+    "nota": 5,
+    "nombre": "Clínica Dental Perfect Smile",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "jfs68h2nne2z",
+    "id": "r1m1xolx6hqe",
     "nota": 5,
-    "nombre": "Centro Oftalmológico y Dental",
+    "nombre": "Consultorio del Doctor Galáz",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "cjenicmq3cba",
+    "id": "e6dk9hkppgr7",
     "nota": 5,
-    "nombre": "Clínica Dental Ángel",
+    "nombre": "Consultorio Dental Dra. Indira Zulema Nieto Díaz",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "p2c8r4j5qmzi",
+    "id": "tlj4arbjbabh",
     "nota": 5,
-    "nombre": "Clínica Dental La Merced",
-    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "4kxuobayu5j1",
-    "nota": 5,
-    "nombre": "Clínica Dental La Zapopana Cd. Guzmán",
-    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "0y6bda7b1bb4",
-    "nota": 5,
-    "nombre": "Clínica Essencial",
+    "nombre": "Dental Care Minatitlán",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "a9sk4lgupq1f",
+    "id": "qz1ci054qp5u",
     "nota": 5,
-    "nombre": "Consultorio Dental del Doctor Loredo",
+    "nombre": "Dental Center de Vanguardia",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ysz8h70n891l",
+    "id": "ddyyvqoqcm9s",
     "nota": 5,
-    "nombre": "Innova Dental San Juan del Río",
+    "nombre": "Dental Más Clínica Dental Tuxpan",
+    "motivo": "Sin web ni agenda en línea; un directorio indica horario corto de tarde, sin confirmar.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "jsmbdakxezn0",
+    "nota": 5,
+    "nombre": "Denti Dino",
+    "motivo": "Sin web ni agenda en línea; atiende adultos y niños.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "r486w6kf7ck4",
+    "nota": 5,
+    "nombre": "Prodent Valladolid",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "vru40qt53kp4",
+    "id": "9rmifwpx8cha",
     "nota": 5,
-    "nombre": "Innova Dental Tepa",
+    "nombre": "Todo Dental Minatitlán",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "db9tggnwx1c2",
-    "nota": 5,
-    "nombre": "La Angelina Clínica Dental",
-    "motivo": "Solo página de Facebook, sin web ni agenda en línea; ofrece valoración de ortodoncia sin costo.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "ar9bttkt93i3",
+    "id": "wxz8lx3tgdf7",
     "nota": 4,
-    "nombre": "Dispensario Dental Sagrada Familia",
-    "motivo": "Dispensario sin web; pocos datos públicos.",
-    "senales": "Sin web",
+    "nombre": "Dental Baz Consultorio Dental Integral",
+    "motivo": "Horario muy amplio (8:00 a 21:00 de lunes a sábado); sin web.",
+    "senales": "Cierra 21:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "5ms5ss3wrszy",
+    "id": "54rhus2q5osu",
     "nota": 3,
-    "nombre": "Trompitas Dental",
-    "motivo": "Su web ya tiene \"Consulta con IA\", agenda de citas y WhatsApp.",
-    "senales": "Cierra 20:00 · Sin chat en la web · Agenda en línea",
+    "nombre": "McDental Tuxpan",
+    "motivo": "Cadena con sistema de citas en línea por sucursal (cita.mcdental.com.mx); horario amplio de lunes a sábado.",
+    "senales": "Cierra 20:00 · No se pudo leer su web",
     "evidencia": ""
   }
 ]
