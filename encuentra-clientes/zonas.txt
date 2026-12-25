@@ -142,10 +142,10 @@ San Juan del Río Centro, San Juan del Río, Querétaro
 Tuxpan Centro, Tuxpan, Veracruz
 Minatitlán Centro, Minatitlán, Veracruz
 Valladolid Centro, Valladolid, Yucatán
-# PENDIENTES
 Tulum Centro, Tulum, Quintana Roo
 Matehuala Centro, Matehuala, San Luis Potosí
 Río Bravo Centro, Río Bravo, Tamaulipas
+# PENDIENTES
 Ciudad Mante Centro, Ciudad Mante, Tamaulipas
 Atlixco Centro, Atlixco, Puebla
 Texcoco Centro, Texcoco, Estado de México

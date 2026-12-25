@@ -1,138 +1,154 @@
 [
   {
-    "id": "8g9mn7gv205x",
+    "id": "14bp2j80pfpl",
     "nota": 7,
-    "nombre": "Ki'imak Dental Care",
-    "motivo": "Horario partido: cierra de 13:00 a 15:30 y a las 19:00; sábado hasta 13:30; sin web. Valladolid recibe muchos turistas.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "cr6ztcm7chay",
-    "nota": 6,
-    "nombre": "Dental Del Mar",
-    "motivo": "Cierra 19:00 y no abre fines de semana según el directorio; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "rjpsbvs0wgi9",
-    "nota": 6,
-    "nombre": "Gdent Consultorio Dental",
-    "motivo": "Cierra 18:00 de lunes a sábado; sin web ni agenda en línea.",
-    "senales": "Cierra 18:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "c6qx4aqxngy0",
-    "nota": 6,
-    "nombre": "Dra. Ayda Conde Clínica Dental",
-    "motivo": "Horario partido: cierra de 13:00 a 15:30; sin web ni agenda en línea.",
+    "nombre": "Dental Center Tulum (D.C.T.)",
+    "motivo": "Horario partido: cierra de 13:00 a 16:00 y no abre fines de semana según el directorio; sin web. Tulum recibe muchos turistas.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "hbf13d6si1b7",
-    "nota": 5,
-    "nombre": "Clident Odontología",
-    "motivo": "Tiene web pero no se pudo leer (verificación anti-bots); no se confirmó chat ni agenda.",
-    "senales": "Sin chat en la web",
+    "id": "z0jmbarem26s",
+    "nota": 6,
+    "nombre": "Dental Plus Tulum",
+    "motivo": "Cierra 19:00 entre semana y sábado a las 16:00; domingo no abre; sin web.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "lf7guabjxgwc",
-    "nota": 5,
-    "nombre": "Clínica Dental Aesthetic Dental Group",
-    "motivo": "Clínica de especialistas sin web ni agenda en línea.",
-    "senales": "Sin web",
+    "id": "u3t5usvg9zr6",
+    "nota": 6,
+    "nombre": "Dental Zambrano",
+    "motivo": "Cierra 19:30 y sábado a las 14:00; su web no se pudo leer, no se confirmó chat ni agenda.",
+    "senales": "Cierra 19:30 · No se pudo leer su web",
     "evidencia": ""
   },
   {
-    "id": "9itped3vhkjn",
+    "id": "mks66gkfryw2",
+    "nota": 6,
+    "nombre": "Rios Dental",
+    "motivo": "Cierra 19:00 entre semana; su web no se pudo leer, no se confirmó chat ni agenda.",
+    "senales": "Cierra 19:00 · No se pudo leer su web",
+    "evidencia": ""
+  },
+  {
+    "id": "jrseip3v4alb",
     "nota": 5,
-    "nombre": "Clínica Dental Perfect Smile",
+    "nombre": "Dr. Mora Studio Dental",
+    "motivo": "Horario amplio (hasta 20:00 y sábado hasta 17:00) pero sin web ni agenda en línea.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "ibk0re8so6mg",
+    "nota": 5,
+    "nombre": "Centro de Ortodoncia y Odontología Láser",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "r1m1xolx6hqe",
+    "id": "7m6oceat0zk0",
     "nota": 5,
-    "nombre": "Consultorio del Doctor Galáz",
+    "nombre": "Clínica Dental Goesur Tulum",
+    "motivo": "Solo página de Facebook para esta sucursal, sin agenda en línea.",
+    "senales": "Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "s9fv7a1kmjyk",
+    "nota": 5,
+    "nombre": "Clínica San Martín",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "e6dk9hkppgr7",
+    "id": "m084r5rkmwj7",
     "nota": 5,
-    "nombre": "Consultorio Dental Dra. Indira Zulema Nieto Díaz",
+    "nombre": "Consultorio Dental Dr. Alejandro Benítez",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "tlj4arbjbabh",
+    "id": "1dzi2uoymh58",
     "nota": 5,
-    "nombre": "Dental Care Minatitlán",
+    "nombre": "Consultorio Dental Medellín Martínez",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "qz1ci054qp5u",
+    "id": "70ud4l6nzs47",
     "nota": 5,
-    "nombre": "Dental Center de Vanguardia",
+    "nombre": "Consultorio Dental Olivares Martínez",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ddyyvqoqcm9s",
+    "id": "yg8rhrpmgsrx",
     "nota": 5,
-    "nombre": "Dental Más Clínica Dental Tuxpan",
-    "motivo": "Sin web ni agenda en línea; un directorio indica horario corto de tarde, sin confirmar.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "jsmbdakxezn0",
-    "nota": 5,
-    "nombre": "Denti Dino",
-    "motivo": "Sin web ni agenda en línea; atiende adultos y niños.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "r486w6kf7ck4",
-    "nota": 5,
-    "nombre": "Prodent Valladolid",
+    "nombre": "Consultorio Dental Peña Villanueva",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "9rmifwpx8cha",
+    "id": "wm619o02lo0u",
     "nota": 5,
-    "nombre": "Todo Dental Minatitlán",
+    "nombre": "Consultorio Dental Salazar Baldenebro",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "wxz8lx3tgdf7",
+    "id": "rte7zdikaeb7",
+    "nota": 5,
+    "nombre": "Consultorio Dental Zaragoza 210",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "0s3n6v09db95",
+    "nota": 5,
+    "nombre": "Dental Ríos Centro",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "kpnm1rdo2bul",
+    "nota": 5,
+    "nombre": "Dental Tulúm",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "7oma67g1alel",
+    "nota": 5,
+    "nombre": "Dentoria Clínica Dental",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "rm5mdvfle40t",
+    "nota": 5,
+    "nombre": "Río Dental Office",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "dup9yqx8s1ao",
     "nota": 4,
-    "nombre": "Dental Baz Consultorio Dental Integral",
-    "motivo": "Horario muy amplio (8:00 a 21:00 de lunes a sábado); sin web.",
-    "senales": "Cierra 21:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "54rhus2q5osu",
-    "nota": 3,
-    "nombre": "McDental Tuxpan",
-    "motivo": "Cadena con sistema de citas en línea por sucursal (cita.mcdental.com.mx); horario amplio de lunes a sábado.",
-    "senales": "Cierra 20:00 · No se pudo leer su web",
+    "nombre": "Eurodental Odontología Integral Tulum",
+    "motivo": "Horario muy amplio (8:00 a 21:00 de lunes a sábado) y atención por WhatsApp; sin web propia.",
+    "senales": "Cierra 21:00 · Solo redes, sin web propia",
     "evidencia": ""
   }
 ]

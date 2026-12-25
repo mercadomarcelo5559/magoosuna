@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-24: Tuxpan, Minatitlán y Valladolid.
+// Lote del 2026-12-25: Tulum, Matehuala y Río Bravo.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,36 +40,37 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Tuxpan Centro, Tuxpan, Veracruz',
+    textQuery: 'dentista en Tulum Centro, Tulum, Quintana Roo',
     places: [
-      lugar('web-mcdental-tuxpan', 'McDental Tuxpan', 'C. Corregidora 6, Zona Centro, 92800 Tuxpan, Ver.', '+52 783 107 0938', 'https://cita.mcdental.com.mx/sucursal/tuxpan', { h: LS([9, 20]) }),
-      lugar('web-dental-del-mar', 'Dental Del Mar', 'Blvd. Jesús Reyes Heroles 3, Centro, Tuxpan, Ver.', '+52 783 690 8390', '', { h: LV([9, 19]) }),
-      lugar('web-dental-center-vanguardia', 'Dental Center de Vanguardia', 'Av. Benito Juárez 41, Centro, 92800 Tuxpan, Ver.', '+52 783 145 1997', ''),
-      lugar('web-dental-mas-tuxpan', 'Dental Más Clínica Dental Tuxpan', 'Morelos 20, Centro, 92800 Tuxpan, Ver.', '+52 783 155 2531', ''),
-      lugar('web-doctor-galaz', 'Consultorio del Doctor Galáz', 'C. Allende 18-6, Centro, Tuxpan, Ver.', '+52 783 834 3617', ''),
+      lugar('web-dental-center-tulum', 'Dental Center Tulum (D.C.T.)', 'Sagitario con Géminis, Supermanzana Centro, Tulum, Q. Roo', '+52 984 152 9145', '', { h: LV([[10, 13], [16, 20]]) }),
+      lugar('web-dentoria', 'Dentoria Clínica Dental', 'C. Escorpión Sur esq. Av. Tulum, Plaza Real local 6, Tulum, Q. Roo', '+52 984 136 4494', ''),
+      lugar('web-dental-plus-tulum', 'Dental Plus Tulum', 'Andrómeda Ote., Col. Huracanes, Tulum Centro, Q. Roo', '+52 984 218 5688', '', { h: { ...LV([9, 19]), 6: [9, 16] } }),
+      lugar('web-dental-zambrano', 'Dental Zambrano', 'Polar Ote., Tulum, Q. Roo', '+52 984 202 4681', 'https://dentalzambrano.com/', { h: { ...LV([10, 19.5]), 6: [10, 14] } }),
+      lugar('web-dental-tulum', 'Dental Tulúm', 'C. Acuario Nte. s/n, Centro, Tulum, Q. Roo', '+52 984 871 2504', ''),
+      lugar('web-goesur-tulum', 'Clínica Dental Goesur Tulum', 'C. 2 Bis A entre 5 Sur y 7 Sur, Tulum, Q. Roo', '+52 984 212 1450', 'https://www.facebook.com/goesurtulum/'),
+      lugar('web-eurodental-tulum', 'Eurodental Odontología Integral Tulum', 'Plaza Faeli local 5, Av. Principal, Centro, Tulum, Q. Roo', '+52 222 791 5868', 'https://x.com/eurodentaltulum', { h: LS([8, 21]) }),
     ],
   },
   {
-    textQuery: 'dentista en Minatitlán Centro, Minatitlán, Veracruz',
+    textQuery: 'dentista en Matehuala Centro, Matehuala, San Luis Potosí',
     places: [
-      lugar('web-denti-dino', 'Denti Dino', 'Sebastián Lerdo de Tejada 73, Centro, Minatitlán, Ver.', '+52 922 226 8369', ''),
-      lugar('web-dental-care-mina', 'Dental Care Minatitlán', 'Benito Juárez 95, Centro, 96740 Minatitlán, Ver.', '+52 922 211 0408', ''),
-      lugar('web-dental-del-centro-mina', 'Dental del Centro', 'Av. Miguel Hidalgo 53, Centro, Minatitlán, Ver.', '+52 922 223 1509', ''),
-      lugar('web-perfect-smile-mina', 'Clínica Dental Perfect Smile', 'Sebastián Lerdo de Tejada 75, Centro, 96700 Minatitlán, Ver.', '+52 922 112 9969', ''),
-      lugar('web-aesthetic-dental-group', 'Clínica Dental Aesthetic Dental Group', 'Av. 18 de Octubre 6A, Santa Clara, Minatitlán, Ver.', '+52 921 111 7031', ''),
-      lugar('web-nieto-diaz', 'Consultorio Dental Dra. Indira Zulema Nieto Díaz', '5 de Febrero 9, Centro, 96757 Minatitlán, Ver.', '+52 922 688 2876', ''),
-      lugar('web-todo-dental-mina', 'Todo Dental Minatitlán', 'C. Hidalgo 21, La Bomba, Minatitlán, Ver.', '+52 922 128 1930', ''),
+      lugar('web-clinica-san-martin-mat', 'Clínica San Martín', 'Celso N. Ramos 111, Centro, 78700 Matehuala, S.L.P.', '+52 488 109 4447', ''),
+      lugar('web-consultorio-zaragoza-mat', 'Consultorio Dental Zaragoza 210', 'Ignacio Zaragoza 210, Centro, Matehuala, S.L.P.', '+52 488 102 0213', ''),
+      lugar('web-medellin-martinez', 'Consultorio Dental Medellín Martínez', 'Morelos 405, Centro, Matehuala, S.L.P.', '+52 488 882 0410', ''),
+      lugar('web-pena-villanueva', 'Consultorio Dental Peña Villanueva', 'Escobedo 1201, Centro, Matehuala, S.L.P.', '+52 488 882 7300', ''),
+      lugar('web-salazar-baldenebro', 'Consultorio Dental Salazar Baldenebro', 'Blvd. Carlos Lasso 126, Matehuala, S.L.P.', '+52 488 881 7523', ''),
     ],
   },
   {
-    textQuery: 'dentista en Valladolid Centro, Valladolid, Yucatán',
+    textQuery: 'dentista en Río Bravo Centro, Río Bravo, Tamaulipas',
     places: [
-      lugar('web-kiimak', "Ki'imak Dental Care", 'C. 38 entre 31 y 33, Santa Lucía, 97782 Valladolid, Yuc.', '+52 985 101 5650', '', { h: { ...LV([[9, 13], [15.5, 19]]), 6: [9, 13.5] } }),
-      lugar('web-ayda-conde', 'Dra. Ayda Conde Clínica Dental', 'C. 54 No. 204A, Bacalar, Valladolid, Yuc.', '+52 985 856 0900', '', { h: LS([[8.5, 13], [15.5, 20]]) }),
-      lugar('web-clident-valladolid', 'Clident Odontología', 'C. 41 #216 entre 44 y 46, Centro, Valladolid, Yuc.', '+52 985 109 4141', 'https://clidentvalladolid.com/'),
-      lugar('web-dental-baz', 'Dental Baz Consultorio Dental Integral', 'C. 45 No. 38, Centro, Valladolid, Yuc.', '+52 999 996 4463', '', { h: LS([8, 21]) }),
-      lugar('web-prodent-valladolid', 'Prodent Valladolid', 'C. 16 No. 118C entre 29 y 31, Flor Campestre, Valladolid, Yuc.', '+52 985 111 6849', ''),
-      lugar('web-gdent', 'Gdent Consultorio Dental', 'C. 50 No. 189, San Carlos, Valladolid, Yuc.', '+52 985 113 0735', '', { h: LS([8, 18]) }),
+      lugar('web-dental-rios-centro', 'Dental Ríos Centro', 'Benito Juárez 110, Centro, 88810 Cd. Río Bravo, Tamps.', '+52 899 937 0311', ''),
+      lugar('web-olivares-martinez', 'Consultorio Dental Olivares Martínez', 'Benito Juárez 117, Centro, Cd. Río Bravo, Tamps.', '+52 899 937 1345', ''),
+      lugar('web-alejandro-benitez', 'Consultorio Dental Dr. Alejandro Benítez', 'Benito Juárez 227, Zona Centro, Cd. Río Bravo, Tamps.', '+52 899 937 0211', ''),
+      lugar('web-rio-dental-office', 'Río Dental Office', 'C. Coahuila Sur 12, Centro, Cd. Río Bravo, Tamps.', '+52 899 937 1229', ''),
+      lugar('web-rios-dental-rb', 'Rios Dental', 'C. Tercera 402 con Puebla, Col. Hijos de Ejidatarios, Cd. Río Bravo, Tamps.', '+52 899 206 1548', 'https://www.rios-dental.com/contact-10', { h: LV([9, 19]) }),
+      lugar('web-mora-studio', 'Dr. Mora Studio Dental', 'C. M. Abasolo 103, Cuauhtémoc, Cd. Río Bravo, Tamps.', '+52 899 542 4880', '', { h: { ...LV([9, 20]), 6: [9, 17] } }),
+      lugar('web-ortodoncia-laser-rb', 'Centro de Ortodoncia y Odontología Láser', 'C. Tlaxcala 633, Centro, Cd. Río Bravo, Tamps.', '+52 899 934 4149', ''),
     ],
   },
 ];
