@@ -1,8 +1,72 @@
 [
   {
     "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Horario amplio (9:00 a 20:00 y sábado hasta 14:00) pero sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sucursal de cadena con solo página de Facebook; cierra 19:00 y no abre sábado según su ficha.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 6,
+      "motivo": "Cierra 18:00 entre semana y sábado a las 16:00; sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
       "nota": 7,
-      "motivo": "Horario partido: cierra de 13:00 a 16:00 y no abre fines de semana según el directorio; sin web. Tulum recibe muchos turistas.",
+      "motivo": "Entre semana solo atiende de 15:00 a 18:00 y sábado de 10:00 a 14:00; sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -18,15 +82,7 @@
   {
     "output": {
       "nota": 6,
-      "motivo": "Cierra 19:00 entre semana y sábado a las 16:00; domingo no abre; sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Cierra 19:30 y sábado a las 14:00; su web no se pudo leer, no se confirmó chat ni agenda.",
+      "motivo": "Horario partido: cierra de 14:00 a 16:00 y sábado a las 14:00; su web tiene teléfono y correo pero no chat ni WhatsApp.",
       "evidencia": "",
       "servicios": []
     }
@@ -34,119 +90,17 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Web con botón de WhatsApp pero sin chat que responda solo ni agenda en línea; cierra 19:00.",
       "evidencia": "",
-      "servicios": []
+      "servicios": [
+        "Odontopediatría"
+      ]
     }
   },
   {
     "output": {
       "nota": 5,
-      "motivo": "Solo página de Facebook para esta sucursal, sin agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Horario muy amplio (8:00 a 21:00 de lunes a sábado) y atención por WhatsApp; sin web propia.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 6,
-      "motivo": "Cierra 19:00 entre semana; su web no se pudo leer, no se confirmó chat ni agenda.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Horario amplio (hasta 20:00 y sábado hasta 17:00) pero sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Cierra 16:00 de lunes a sábado; ya tiene botón de agendar cita y WhatsApp en su web.",
       "evidencia": "",
       "servicios": []
     }

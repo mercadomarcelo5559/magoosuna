@@ -145,7 +145,37 @@ Valladolid Centro, Valladolid, Yucatán
 Tulum Centro, Tulum, Quintana Roo
 Matehuala Centro, Matehuala, San Luis Potosí
 Río Bravo Centro, Río Bravo, Tamaulipas
-# PENDIENTES
 Ciudad Mante Centro, Ciudad Mante, Tamaulipas
 Atlixco Centro, Atlixco, Puebla
 Texcoco Centro, Texcoco, Estado de México
+# PENDIENTES
+Silao Centro, Silao, Guanajuato
+Dolores Hidalgo Centro, Dolores Hidalgo, Guanajuato
+Pénjamo Centro, Pénjamo, Guanajuato
+Acámbaro Centro, Acámbaro, Guanajuato
+Sahuayo Centro, Sahuayo, Michoacán
+Pátzcuaro Centro, Pátzcuaro, Michoacán
+Zitácuaro Centro, Zitácuaro, Michoacán
+Huajuapan de León Centro, Huajuapan de León, Oaxaca
+Juchitán Centro, Juchitán, Oaxaca
+Martínez de la Torre Centro, Martínez de la Torre, Veracruz
+Papantla Centro, Papantla, Veracruz
+San Andrés Tuxtla Centro, San Andrés Tuxtla, Veracruz
+Cárdenas Centro, Cárdenas, Tabasco
+Comalcalco Centro, Comalcalco, Tabasco
+Tizimín Centro, Tizimín, Yucatán
+Progreso Centro, Progreso, Yucatán
+Sabinas Centro, Sabinas, Coahuila
+Nuevo Casas Grandes Centro, Nuevo Casas Grandes, Chihuahua
+Ocotlán Centro, Ocotlán, Jalisco
+Autlán Centro, Autlán, Jalisco
+Arandas Centro, Arandas, Jalisco
+Huejutla Centro, Huejutla, Hidalgo
+Tula de Allende Centro, Tula de Allende, Hidalgo
+Teziutlán Centro, Teziutlán, Puebla
+San Martín Texmelucan Centro, San Martín Texmelucan, Puebla
+Apizaco Centro, Apizaco, Tlaxcala
+Valle de Bravo Centro, Valle de Bravo, Estado de México
+Linares Centro, Linares, Nuevo León
+Rioverde Centro, Rioverde, San Luis Potosí
+Jerez Centro, Jerez, Zacatecas

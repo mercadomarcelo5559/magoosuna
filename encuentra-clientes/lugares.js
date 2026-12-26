@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-25: Tulum, Matehuala y Río Bravo.
+// Lote del 2026-12-26: Ciudad Mante, Atlixco y Texcoco.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,37 +40,31 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Tulum Centro, Tulum, Quintana Roo',
+    textQuery: 'dentista en Ciudad Mante Centro, Ciudad Mante, Tamaulipas',
     places: [
-      lugar('web-dental-center-tulum', 'Dental Center Tulum (D.C.T.)', 'Sagitario con Géminis, Supermanzana Centro, Tulum, Q. Roo', '+52 984 152 9145', '', { h: LV([[10, 13], [16, 20]]) }),
-      lugar('web-dentoria', 'Dentoria Clínica Dental', 'C. Escorpión Sur esq. Av. Tulum, Plaza Real local 6, Tulum, Q. Roo', '+52 984 136 4494', ''),
-      lugar('web-dental-plus-tulum', 'Dental Plus Tulum', 'Andrómeda Ote., Col. Huracanes, Tulum Centro, Q. Roo', '+52 984 218 5688', '', { h: { ...LV([9, 19]), 6: [9, 16] } }),
-      lugar('web-dental-zambrano', 'Dental Zambrano', 'Polar Ote., Tulum, Q. Roo', '+52 984 202 4681', 'https://dentalzambrano.com/', { h: { ...LV([10, 19.5]), 6: [10, 14] } }),
-      lugar('web-dental-tulum', 'Dental Tulúm', 'C. Acuario Nte. s/n, Centro, Tulum, Q. Roo', '+52 984 871 2504', ''),
-      lugar('web-goesur-tulum', 'Clínica Dental Goesur Tulum', 'C. 2 Bis A entre 5 Sur y 7 Sur, Tulum, Q. Roo', '+52 984 212 1450', 'https://www.facebook.com/goesurtulum/'),
-      lugar('web-eurodental-tulum', 'Eurodental Odontología Integral Tulum', 'Plaza Faeli local 5, Av. Principal, Centro, Tulum, Q. Roo', '+52 222 791 5868', 'https://x.com/eurodentaltulum', { h: LS([8, 21]) }),
+      lugar('web-dental-health-mante', 'Dental Health Mante', 'V. Guerrero 422, Zona Centro, 89800 Ciudad Mante, Tamps.', '+52 831 232 0761', ''),
+      lugar('web-sersa-clinica', 'Sersa Clínica', 'C. Magiscatzin 306, Zona Centro, 89800 Ciudad Mante, Tamps.', '+52 831 232 5977', '', { h: { ...LV([9, 20]), 6: [9, 14] } }),
+      lugar('web-consultorio-morelos-mante', 'Consultorio Dental Morelos 403', 'José María Morelos y Pavón 403, Centro, Ciudad Mante, Tamps.', '+52 831 234 4926', ''),
     ],
   },
   {
-    textQuery: 'dentista en Matehuala Centro, Matehuala, San Luis Potosí',
+    textQuery: 'dentista en Atlixco Centro, Atlixco, Puebla',
     places: [
-      lugar('web-clinica-san-martin-mat', 'Clínica San Martín', 'Celso N. Ramos 111, Centro, 78700 Matehuala, S.L.P.', '+52 488 109 4447', ''),
-      lugar('web-consultorio-zaragoza-mat', 'Consultorio Dental Zaragoza 210', 'Ignacio Zaragoza 210, Centro, Matehuala, S.L.P.', '+52 488 102 0213', ''),
-      lugar('web-medellin-martinez', 'Consultorio Dental Medellín Martínez', 'Morelos 405, Centro, Matehuala, S.L.P.', '+52 488 882 0410', ''),
-      lugar('web-pena-villanueva', 'Consultorio Dental Peña Villanueva', 'Escobedo 1201, Centro, Matehuala, S.L.P.', '+52 488 882 7300', ''),
-      lugar('web-salazar-baldenebro', 'Consultorio Dental Salazar Baldenebro', 'Blvd. Carlos Lasso 126, Matehuala, S.L.P.', '+52 488 881 7523', ''),
+      lugar('web-yasmin-ramirez', 'Clínica Dental Dra. Yasmín Ramírez Renero', 'C. 10 Oriente 24, Centro, 74200 Atlixco, Pue.', '+52 244 445 9677', ''),
+      lugar('web-prodental-atlixco', 'Clínica Prodental Atlixco', 'Av. Independencia 105, Centro, 74200 Atlixco, Pue.', '+52 222 509 7526', ''),
+      lugar('web-compydent-atlixco', 'CompyDent Atlixco', 'Av. Independencia 1903, Col. Francisco I. Madero, Atlixco, Pue.', '+52 244 148 7536', 'https://www.facebook.com/compydentatlixco/', { h: LV([9, 19]) }),
+      lugar('web-anvadent', 'ANVAdent', 'Av. Miguel Negrete 2335, Atlixco, Pue.', '+52 222 715 6048', ''),
     ],
   },
   {
-    textQuery: 'dentista en Río Bravo Centro, Río Bravo, Tamaulipas',
+    textQuery: 'dentista en Texcoco Centro, Texcoco, Estado de México',
     places: [
-      lugar('web-dental-rios-centro', 'Dental Ríos Centro', 'Benito Juárez 110, Centro, 88810 Cd. Río Bravo, Tamps.', '+52 899 937 0311', ''),
-      lugar('web-olivares-martinez', 'Consultorio Dental Olivares Martínez', 'Benito Juárez 117, Centro, Cd. Río Bravo, Tamps.', '+52 899 937 1345', ''),
-      lugar('web-alejandro-benitez', 'Consultorio Dental Dr. Alejandro Benítez', 'Benito Juárez 227, Zona Centro, Cd. Río Bravo, Tamps.', '+52 899 937 0211', ''),
-      lugar('web-rio-dental-office', 'Río Dental Office', 'C. Coahuila Sur 12, Centro, Cd. Río Bravo, Tamps.', '+52 899 937 1229', ''),
-      lugar('web-rios-dental-rb', 'Rios Dental', 'C. Tercera 402 con Puebla, Col. Hijos de Ejidatarios, Cd. Río Bravo, Tamps.', '+52 899 206 1548', 'https://www.rios-dental.com/contact-10', { h: LV([9, 19]) }),
-      lugar('web-mora-studio', 'Dr. Mora Studio Dental', 'C. M. Abasolo 103, Cuauhtémoc, Cd. Río Bravo, Tamps.', '+52 899 542 4880', '', { h: { ...LV([9, 20]), 6: [9, 17] } }),
-      lugar('web-ortodoncia-laser-rb', 'Centro de Ortodoncia y Odontología Láser', 'C. Tlaxcala 633, Centro, Cd. Río Bravo, Tamps.', '+52 899 934 4149', ''),
+      lugar('web-dr-garcia-texcoco', 'Dentista Dr. García Texcoco', 'Plaza de la Constitución, Nicolás Bravo, Local 108 C, Centro, Texcoco, Méx.', '+52 595 955 2260', '', { h: { ...LV([7.5, 18]), 6: [7.5, 16] } }),
+      lugar('web-dental-roldan', 'Dental Roldán', 'C. 16 de Septiembre 102, Centro, Texcoco, Méx.', '+52 55 3849 9593', '', { h: { ...LV([15, 18]), 6: [10, 14] } }),
+      lugar('web-dentax', 'Consultorio Dentax', 'Fray de Gante 51 D, Centro, Texcoco, Méx.', '+52 55 7733 0607', ''),
+      lugar('web-dental-duran', 'Dental Durán', 'Av. Juárez Sur 213-4, Centro, Texcoco, Méx.', '+52 595 954 0590', 'https://dentalduran.com/', { h: { ...LV([[10, 14], [16, 20]]), 6: [10, 14] } }),
+      lugar('web-grandes-sonrisas', 'Dental Grandes Sonrisas', 'Av. Juárez Sur 315, Centro, Texcoco, Méx.', '+52 595 955 4619', 'https://www.dentalgrandessonrisas.com/', { h: { ...LV([9, 19]), 6: [8, 14] } }),
+      lugar('web-my-dentist-tex', 'My Dentist-Tex', 'C. Miguel Negrete Lote 15B Int. 37, Col. El Xolache, Texcoco, Méx.', '+52 55 6694 5726', 'https://www.mydentist-tex.com/', { h: LS([10, 16]) }),
     ],
   },
 ];

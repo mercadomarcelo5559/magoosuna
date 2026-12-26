@@ -1,154 +1,106 @@
 [
   {
-    "id": "14bp2j80pfpl",
+    "id": "92fru8mjap5a",
     "nota": 7,
-    "nombre": "Dental Center Tulum (D.C.T.)",
-    "motivo": "Horario partido: cierra de 13:00 a 16:00 y no abre fines de semana según el directorio; sin web. Tulum recibe muchos turistas.",
+    "nombre": "Dental Roldán",
+    "motivo": "Entre semana solo atiende de 15:00 a 18:00 y sábado de 10:00 a 14:00; sin web.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "j4jp5k4mtpmm",
+    "nota": 6,
+    "nombre": "Dental Durán",
+    "motivo": "Horario partido: cierra de 14:00 a 16:00 y sábado a las 14:00; su web tiene teléfono y correo pero no chat ni WhatsApp.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "ruypkzxjoh09",
+    "nota": 6,
+    "nombre": "Dentista Dr. García Texcoco",
+    "motivo": "Cierra 18:00 entre semana y sábado a las 16:00; sin web ni agenda en línea.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "xpcn8ebzo6a0",
+    "nota": 5,
+    "nombre": "Dental Grandes Sonrisas",
+    "motivo": "Web con botón de WhatsApp pero sin chat que responda solo ni agenda en línea; cierra 19:00.",
+    "senales": "Cierra 19:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "3s3ihtwyrunf",
+    "nota": 5,
+    "nombre": "My Dentist-Tex",
+    "motivo": "Cierra 16:00 de lunes a sábado; ya tiene botón de agendar cita y WhatsApp en su web.",
+    "senales": "Cierra 16:00 · Sin chat en la web · Agenda en línea",
+    "evidencia": ""
+  },
+  {
+    "id": "2dkm61f1y9ob",
+    "nota": 5,
+    "nombre": "CompyDent Atlixco",
+    "motivo": "Sucursal de cadena con solo página de Facebook; cierra 19:00 y no abre sábado según su ficha.",
+    "senales": "Cierra 19:00 · Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "hkubb7o43ihd",
+    "nota": 5,
+    "nombre": "Sersa Clínica",
+    "motivo": "Horario amplio (9:00 a 20:00 y sábado hasta 14:00) pero sin web ni agenda en línea.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "z0jmbarem26s",
-    "nota": 6,
-    "nombre": "Dental Plus Tulum",
-    "motivo": "Cierra 19:00 entre semana y sábado a las 16:00; domingo no abre; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "u3t5usvg9zr6",
-    "nota": 6,
-    "nombre": "Dental Zambrano",
-    "motivo": "Cierra 19:30 y sábado a las 14:00; su web no se pudo leer, no se confirmó chat ni agenda.",
-    "senales": "Cierra 19:30 · No se pudo leer su web",
-    "evidencia": ""
-  },
-  {
-    "id": "mks66gkfryw2",
-    "nota": 6,
-    "nombre": "Rios Dental",
-    "motivo": "Cierra 19:00 entre semana; su web no se pudo leer, no se confirmó chat ni agenda.",
-    "senales": "Cierra 19:00 · No se pudo leer su web",
-    "evidencia": ""
-  },
-  {
-    "id": "jrseip3v4alb",
+    "id": "ti9foyixcipc",
     "nota": 5,
-    "nombre": "Dr. Mora Studio Dental",
-    "motivo": "Horario amplio (hasta 20:00 y sábado hasta 17:00) pero sin web ni agenda en línea.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "ibk0re8so6mg",
-    "nota": 5,
-    "nombre": "Centro de Ortodoncia y Odontología Láser",
+    "nombre": "ANVAdent",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "7m6oceat0zk0",
+    "id": "a3a719nyfpgj",
     "nota": 5,
-    "nombre": "Clínica Dental Goesur Tulum",
-    "motivo": "Solo página de Facebook para esta sucursal, sin agenda en línea.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "s9fv7a1kmjyk",
-    "nota": 5,
-    "nombre": "Clínica San Martín",
+    "nombre": "Clínica Dental Dra. Yasmín Ramírez Renero",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "m084r5rkmwj7",
+    "id": "pzm74ham3j5v",
     "nota": 5,
-    "nombre": "Consultorio Dental Dr. Alejandro Benítez",
+    "nombre": "Clínica Prodental Atlixco",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "1dzi2uoymh58",
+    "id": "4fw6nwvz0ar6",
     "nota": 5,
-    "nombre": "Consultorio Dental Medellín Martínez",
+    "nombre": "Consultorio Dental Morelos 403",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "70ud4l6nzs47",
+    "id": "u70qxl7skxof",
     "nota": 5,
-    "nombre": "Consultorio Dental Olivares Martínez",
+    "nombre": "Consultorio Dentax",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "yg8rhrpmgsrx",
+    "id": "y1ypuw0nzx7q",
     "nota": 5,
-    "nombre": "Consultorio Dental Peña Villanueva",
+    "nombre": "Dental Health Mante",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "wm619o02lo0u",
-    "nota": 5,
-    "nombre": "Consultorio Dental Salazar Baldenebro",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "rte7zdikaeb7",
-    "nota": 5,
-    "nombre": "Consultorio Dental Zaragoza 210",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "0s3n6v09db95",
-    "nota": 5,
-    "nombre": "Dental Ríos Centro",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "kpnm1rdo2bul",
-    "nota": 5,
-    "nombre": "Dental Tulúm",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "7oma67g1alel",
-    "nota": 5,
-    "nombre": "Dentoria Clínica Dental",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "rm5mdvfle40t",
-    "nota": 5,
-    "nombre": "Río Dental Office",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "dup9yqx8s1ao",
-    "nota": 4,
-    "nombre": "Eurodental Odontología Integral Tulum",
-    "motivo": "Horario muy amplio (8:00 a 21:00 de lunes a sábado) y atención por WhatsApp; sin web propia.",
-    "senales": "Cierra 21:00 · Solo redes, sin web propia",
     "evidencia": ""
   }
 ]
