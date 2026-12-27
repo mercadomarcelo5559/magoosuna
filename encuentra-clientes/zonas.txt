@@ -148,10 +148,10 @@ Río Bravo Centro, Río Bravo, Tamaulipas
 Ciudad Mante Centro, Ciudad Mante, Tamaulipas
 Atlixco Centro, Atlixco, Puebla
 Texcoco Centro, Texcoco, Estado de México
-# PENDIENTES
 Silao Centro, Silao, Guanajuato
 Dolores Hidalgo Centro, Dolores Hidalgo, Guanajuato
 Pénjamo Centro, Pénjamo, Guanajuato
+# PENDIENTES
 Acámbaro Centro, Acámbaro, Guanajuato
 Sahuayo Centro, Sahuayo, Michoacán
 Pátzcuaro Centro, Pátzcuaro, Michoacán

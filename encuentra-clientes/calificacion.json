@@ -2,7 +2,15 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Cierra 20:00 y sábado a las 14:00; sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Horario amplio (8:00 a 20:00 y sábado hasta 16:00); sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -10,23 +18,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Horario amplio (9:00 a 20:00 y sábado hasta 14:00) pero sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Cierra 20:30 y sábado a las 14:00; sin web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -42,7 +34,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sucursal de cadena con solo página de Facebook; cierra 19:00 y no abre sábado según su ficha.",
+      "motivo": "Consultorio de odontopediatría sin web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -57,8 +49,56 @@
   },
   {
     "output": {
-      "nota": 6,
-      "motivo": "Cierra 18:00 entre semana y sábado a las 16:00; sin web ni agenda en línea.",
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Ya recibe citas en línea por Doctoranytime; sin web propia ni chat.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
@@ -66,7 +106,7 @@
   {
     "output": {
       "nota": 7,
-      "motivo": "Entre semana solo atiende de 15:00 a 18:00 y sábado de 10:00 a 14:00; sin web.",
+      "motivo": "Solo atiende de 17:00 a 20:00 (jueves de 12:00 a 15:00); sin web, así que en la mañana no hay quien conteste.",
       "evidencia": "",
       "servicios": []
     }
@@ -81,8 +121,8 @@
   },
   {
     "output": {
-      "nota": 6,
-      "motivo": "Horario partido: cierra de 14:00 a 16:00 y sábado a las 14:00; su web tiene teléfono y correo pero no chat ni WhatsApp.",
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
@@ -90,17 +130,15 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Web con botón de WhatsApp pero sin chat que responda solo ni agenda en línea; cierra 19:00.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
-      "servicios": [
-        "Odontopediatría"
-      ]
+      "servicios": []
     }
   },
   {
     "output": {
       "nota": 5,
-      "motivo": "Cierra 16:00 de lunes a sábado; ya tiene botón de agendar cita y WhatsApp en su web.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }

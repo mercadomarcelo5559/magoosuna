@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-26: Ciudad Mante, Atlixco y Texcoco.
+// Lote del 2026-12-27: Silao, Dolores Hidalgo y Pénjamo.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,31 +40,37 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Ciudad Mante Centro, Ciudad Mante, Tamaulipas',
+    textQuery: 'dentista en Silao Centro, Silao, Guanajuato',
     places: [
-      lugar('web-dental-health-mante', 'Dental Health Mante', 'V. Guerrero 422, Zona Centro, 89800 Ciudad Mante, Tamps.', '+52 831 232 0761', ''),
-      lugar('web-sersa-clinica', 'Sersa Clínica', 'C. Magiscatzin 306, Zona Centro, 89800 Ciudad Mante, Tamps.', '+52 831 232 5977', '', { h: { ...LV([9, 20]), 6: [9, 14] } }),
-      lugar('web-consultorio-morelos-mante', 'Consultorio Dental Morelos 403', 'José María Morelos y Pavón 403, Centro, Ciudad Mante, Tamps.', '+52 831 234 4926', ''),
+      lugar('web-odent-silao', 'Odent Silao', 'C. Palma 52B, Centro, 36100 Silao de la Victoria, Gto.', '+52 472 723 3587', '', { h: { ...LV([10, 20]), 6: [10, 14] } }),
+      lugar('web-dental-del-bajio', 'Clínica Dental del Bajío', 'Av. 5 de Mayo 85, Centro, Silao, Gto.', '+52 472 723 3573', '', { h: { ...LV([8, 20]), 6: [8, 16] } }),
+      lugar('web-cao-silao', 'CAO Clínica de Alta Odontología', 'Álvaro Obregón Sur 18, Silao, Gto.', '+52 472 722 3719', '', { h: { ...LV([9, 20.5]), 6: [10, 14] } }),
+      lugar('web-euro-dent-silao', 'Clínica Dental Euro Dent', 'Álvaro Obregón Nte. 78, Centro, Silao, Gto.', '+52 472 722 4520', ''),
+      lugar('web-kare-kids', 'Dental Kare Kids Odontopediatría', 'Ayutla 1, Centro, Silao, Gto.', '+52 472 722 4817', ''),
+      lugar('web-dental-spa-silao', 'Clínica Dental Spa', 'Miguel Hidalgo 40, Centro, Silao, Gto.', '+52 472 565 0575', ''),
+      lugar('web-moscoso-maldonado', 'Consultorio Dental José Antonio Moscoso Maldonado', 'Domenzain 12, Centro, Silao, Gto.', '+52 472 722 5191', ''),
     ],
   },
   {
-    textQuery: 'dentista en Atlixco Centro, Atlixco, Puebla',
+    textQuery: 'dentista en Dolores Hidalgo Centro, Dolores Hidalgo, Guanajuato',
     places: [
-      lugar('web-yasmin-ramirez', 'Clínica Dental Dra. Yasmín Ramírez Renero', 'C. 10 Oriente 24, Centro, 74200 Atlixco, Pue.', '+52 244 445 9677', ''),
-      lugar('web-prodental-atlixco', 'Clínica Prodental Atlixco', 'Av. Independencia 105, Centro, 74200 Atlixco, Pue.', '+52 222 509 7526', ''),
-      lugar('web-compydent-atlixco', 'CompyDent Atlixco', 'Av. Independencia 1903, Col. Francisco I. Madero, Atlixco, Pue.', '+52 244 148 7536', 'https://www.facebook.com/compydentatlixco/', { h: LV([9, 19]) }),
-      lugar('web-anvadent', 'ANVAdent', 'Av. Miguel Negrete 2335, Atlixco, Pue.', '+52 222 715 6048', ''),
+      lugar('web-olga-briones', 'Consultorio Dental Olga Briones Barrientos', 'Zacatecas 33, Centro, Dolores Hidalgo, Gto.', '+52 418 182 2993', 'https://www.doctoranytime.mx/d/dentista/olga-briones-barrientos'),
+      lugar('web-dental-care-dolores', 'Dental Care Clínica Dental Dolores', 'Tamaulipas 83, Centro, Dolores Hidalgo, Gto.', '+52 418 182 8194', ''),
+      lugar('web-sonrie-dolores', 'Clínica Dental Sonríe', 'Zacatecas 39a, Centro, Dolores Hidalgo, Gto.', '+52 418 182 6772', ''),
+      lugar('web-oie-dolores', 'Odontología Integral Especializada', 'Corregidora 51, Centro, Dolores Hidalgo, Gto.', '+52 418 187 9055', ''),
+      lugar('web-dental-rubio', 'Clínica Dental Rubio', 'Distrito Federal 4B, Centro, Dolores Hidalgo, Gto.', '+52 418 129 8402', ''),
+      lugar('web-duque-duque', 'Consultorio Dental Duque Duque', 'Distrito Federal 6, Centro, Dolores Hidalgo, Gto.', '+52 418 182 7880', ''),
+      lugar('web-dentista-diana', 'Dentista Diana', 'Morelos 32, Centro, Dolores Hidalgo, Gto.', '+52 418 182 1643', ''),
     ],
   },
   {
-    textQuery: 'dentista en Texcoco Centro, Texcoco, Estado de México',
+    textQuery: 'dentista en Pénjamo Centro, Pénjamo, Guanajuato',
     places: [
-      lugar('web-dr-garcia-texcoco', 'Dentista Dr. García Texcoco', 'Plaza de la Constitución, Nicolás Bravo, Local 108 C, Centro, Texcoco, Méx.', '+52 595 955 2260', '', { h: { ...LV([7.5, 18]), 6: [7.5, 16] } }),
-      lugar('web-dental-roldan', 'Dental Roldán', 'C. 16 de Septiembre 102, Centro, Texcoco, Méx.', '+52 55 3849 9593', '', { h: { ...LV([15, 18]), 6: [10, 14] } }),
-      lugar('web-dentax', 'Consultorio Dentax', 'Fray de Gante 51 D, Centro, Texcoco, Méx.', '+52 55 7733 0607', ''),
-      lugar('web-dental-duran', 'Dental Durán', 'Av. Juárez Sur 213-4, Centro, Texcoco, Méx.', '+52 595 954 0590', 'https://dentalduran.com/', { h: { ...LV([[10, 14], [16, 20]]), 6: [10, 14] } }),
-      lugar('web-grandes-sonrisas', 'Dental Grandes Sonrisas', 'Av. Juárez Sur 315, Centro, Texcoco, Méx.', '+52 595 955 4619', 'https://www.dentalgrandessonrisas.com/', { h: { ...LV([9, 19]), 6: [8, 14] } }),
-      lugar('web-my-dentist-tex', 'My Dentist-Tex', 'C. Miguel Negrete Lote 15B Int. 37, Col. El Xolache, Texcoco, Méx.', '+52 55 6694 5726', 'https://www.mydentist-tex.com/', { h: LS([10, 16]) }),
+      lugar('web-orthoimagen', 'Orthoimagen', 'Arteaga 28, Zona Centro, 36900 Pénjamo, Gto.', '+52 469 621 9894', '', { h: { 1: [17, 20], 2: [17, 20], 3: [17, 20], 4: [12, 15], 5: [17, 20], 6: [17, 20] } }),
+      lugar('web-clinica-dental-gallaga', 'Clínica Dental Gallaga 8', 'Ana María Gallaga 8, Centro, 36900 Pénjamo, Gto.', '+52 469 692 1251', ''),
+      lugar('web-dent-al-penjamo', 'DENT-AL Odontología Familiar y Estética', 'Ignacio Zaragoza, Zona Centro, 36900 Pénjamo, Gto.', '+52 443 218 3832', ''),
+      lugar('web-grupo-especial-dental', 'Grupo Especial Dental de Pénjamo', 'Benito Juárez 9, Centro, 36900 Pénjamo, Gto.', '+52 469 692 5532', ''),
+      lugar('web-alfredo-vargas', 'Consultorio Dental Dr. Alfredo Vargas González', 'Ignacio Allende 14, Zona Centro, Pénjamo, Gto.', '+52 469 692 4737', ''),
     ],
   },
 ];

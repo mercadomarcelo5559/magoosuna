@@ -1,106 +1,146 @@
 [
   {
-    "id": "92fru8mjap5a",
+    "id": "snbww48qsn1i",
     "nota": 7,
-    "nombre": "Dental Roldán",
-    "motivo": "Entre semana solo atiende de 15:00 a 18:00 y sábado de 10:00 a 14:00; sin web.",
-    "senales": "Cierra 18:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "j4jp5k4mtpmm",
-    "nota": 6,
-    "nombre": "Dental Durán",
-    "motivo": "Horario partido: cierra de 14:00 a 16:00 y sábado a las 14:00; su web tiene teléfono y correo pero no chat ni WhatsApp.",
-    "senales": "Cierra 20:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "ruypkzxjoh09",
-    "nota": 6,
-    "nombre": "Dentista Dr. García Texcoco",
-    "motivo": "Cierra 18:00 entre semana y sábado a las 16:00; sin web ni agenda en línea.",
-    "senales": "Cierra 18:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "xpcn8ebzo6a0",
-    "nota": 5,
-    "nombre": "Dental Grandes Sonrisas",
-    "motivo": "Web con botón de WhatsApp pero sin chat que responda solo ni agenda en línea; cierra 19:00.",
-    "senales": "Cierra 19:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "3s3ihtwyrunf",
-    "nota": 5,
-    "nombre": "My Dentist-Tex",
-    "motivo": "Cierra 16:00 de lunes a sábado; ya tiene botón de agendar cita y WhatsApp en su web.",
-    "senales": "Cierra 16:00 · Sin chat en la web · Agenda en línea",
-    "evidencia": ""
-  },
-  {
-    "id": "2dkm61f1y9ob",
-    "nota": 5,
-    "nombre": "CompyDent Atlixco",
-    "motivo": "Sucursal de cadena con solo página de Facebook; cierra 19:00 y no abre sábado según su ficha.",
-    "senales": "Cierra 19:00 · Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "hkubb7o43ihd",
-    "nota": 5,
-    "nombre": "Sersa Clínica",
-    "motivo": "Horario amplio (9:00 a 20:00 y sábado hasta 14:00) pero sin web ni agenda en línea.",
+    "nombre": "Orthoimagen",
+    "motivo": "Solo atiende de 17:00 a 20:00 (jueves de 12:00 a 15:00); sin web, así que en la mañana no hay quien conteste.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "ti9foyixcipc",
+    "id": "fpxsh3r2mp5p",
     "nota": 5,
-    "nombre": "ANVAdent",
+    "nombre": "CAO Clínica de Alta Odontología",
+    "motivo": "Cierra 20:30 y sábado a las 14:00; sin web ni agenda en línea.",
+    "senales": "Cierra 20:30 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "q6o3ti7nw7ac",
+    "nota": 5,
+    "nombre": "Odent Silao",
+    "motivo": "Cierra 20:00 y sábado a las 14:00; sin web ni agenda en línea.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "g4eimb6v8ag5",
+    "nota": 5,
+    "nombre": "Clínica Dental Euro Dent",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "a3a719nyfpgj",
+    "id": "all05h0vlx87",
     "nota": 5,
-    "nombre": "Clínica Dental Dra. Yasmín Ramírez Renero",
+    "nombre": "Clínica Dental Gallaga 8",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "pzm74ham3j5v",
+    "id": "gz3codoh6x07",
     "nota": 5,
-    "nombre": "Clínica Prodental Atlixco",
+    "nombre": "Clínica Dental Rubio",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "4fw6nwvz0ar6",
+    "id": "9k6psb7884yt",
     "nota": 5,
-    "nombre": "Consultorio Dental Morelos 403",
+    "nombre": "Clínica Dental Spa",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "u70qxl7skxof",
+    "id": "nrzfjj1ip32l",
     "nota": 5,
-    "nombre": "Consultorio Dentax",
+    "nombre": "Consultorio Dental Dr. Alfredo Vargas González",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "y1ypuw0nzx7q",
+    "id": "dkzl62jcpbso",
     "nota": 5,
-    "nombre": "Dental Health Mante",
+    "nombre": "Consultorio Dental Duque Duque",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "ghizs8eg07cy",
+    "nota": 5,
+    "nombre": "Consultorio Dental José Antonio Moscoso Maldonado",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "z7nzb9jgdipf",
+    "nota": 5,
+    "nombre": "DENT-AL Odontología Familiar y Estética",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "deo72yp8vpw4",
+    "nota": 5,
+    "nombre": "Dental Care Clínica Dental Dolores",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "42jewy4dip1s",
+    "nota": 5,
+    "nombre": "Dental Kare Kids Odontopediatría",
+    "motivo": "Consultorio de odontopediatría sin web ni agenda en línea.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "mpwexhm70cqz",
+    "nota": 5,
+    "nombre": "Dentista Diana",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "6khc5m87kgjc",
+    "nota": 5,
+    "nombre": "Grupo Especial Dental de Pénjamo",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "ihwvmvxueaht",
+    "nota": 5,
+    "nombre": "Odontología Integral Especializada",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "h9mjbdizvpz7",
+    "nota": 4,
+    "nombre": "Clínica Dental del Bajío",
+    "motivo": "Horario amplio (8:00 a 20:00 y sábado hasta 16:00); sin web.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "pmkvutpsdslv",
+    "nota": 4,
+    "nombre": "Consultorio Dental Olga Briones Barrientos",
+    "motivo": "Ya recibe citas en línea por Doctoranytime; sin web propia ni chat.",
+    "senales": "Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
 ]
