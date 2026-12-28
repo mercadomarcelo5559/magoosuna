@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-27: Silao, Dolores Hidalgo y Pénjamo.
+// Lote del 2026-12-28: Acámbaro, Sahuayo y Pátzcuaro.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,37 +40,38 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Silao Centro, Silao, Guanajuato',
+    textQuery: 'dentista en Acámbaro Centro, Acámbaro, Guanajuato',
     places: [
-      lugar('web-odent-silao', 'Odent Silao', 'C. Palma 52B, Centro, 36100 Silao de la Victoria, Gto.', '+52 472 723 3587', '', { h: { ...LV([10, 20]), 6: [10, 14] } }),
-      lugar('web-dental-del-bajio', 'Clínica Dental del Bajío', 'Av. 5 de Mayo 85, Centro, Silao, Gto.', '+52 472 723 3573', '', { h: { ...LV([8, 20]), 6: [8, 16] } }),
-      lugar('web-cao-silao', 'CAO Clínica de Alta Odontología', 'Álvaro Obregón Sur 18, Silao, Gto.', '+52 472 722 3719', '', { h: { ...LV([9, 20.5]), 6: [10, 14] } }),
-      lugar('web-euro-dent-silao', 'Clínica Dental Euro Dent', 'Álvaro Obregón Nte. 78, Centro, Silao, Gto.', '+52 472 722 4520', ''),
-      lugar('web-kare-kids', 'Dental Kare Kids Odontopediatría', 'Ayutla 1, Centro, Silao, Gto.', '+52 472 722 4817', ''),
-      lugar('web-dental-spa-silao', 'Clínica Dental Spa', 'Miguel Hidalgo 40, Centro, Silao, Gto.', '+52 472 565 0575', ''),
-      lugar('web-moscoso-maldonado', 'Consultorio Dental José Antonio Moscoso Maldonado', 'Domenzain 12, Centro, Silao, Gto.', '+52 472 722 5191', ''),
+      lugar('web-oia-acambaro', 'Odontología Integral Avanzada', 'Pasaje Acámbaro Loc. 6, Centro, 38600 Acámbaro, Gto.', '+52 417 172 5525', 'https://www.odontologiaintegralavanzada.com/index.html', { h: { ...LV([9, 20]), 6: [9, 14] } }),
+      lugar('web-arriaga-moreno', 'Consultorio Dental Dr. Gustavo Arriaga Moreno', 'José María Morelos 902/A, Centro, Acámbaro, Gto.', '+52 417 172 9669', 'https://www.drgustavoarriagamoreno.com.mx/index.html'),
+      lugar('web-odontologia-madero', 'Clínica de Odontología Madero', 'Fco. I. Madero 1207, Zona Centro, Acámbaro, Gto.', '+52 417 155 2200', ''),
+      lugar('web-cuellar-orta', 'Consultorio Dental Alejandro Cuellar Orta', 'Mariano Abasolo 684, Zona Centro, Acámbaro, Gto.', '+52 417 172 4124', ''),
+      lugar('web-alsadent', 'Alsadent', 'Guerrero 23B entre Morelos y Primero de Mayo, Acámbaro, Gto.', '+52 417 117 5550', 'https://www.facebook.com/people/Alsadent/100090027742908/'),
+      lugar('web-avila-calderon', 'Consultorio Dental Dra. Gabriela Ávila Calderón', 'José María Morelos 880, Centro, Acámbaro, Gto.', '+52 417 172 8382', ''),
+      lugar('web-consultorio-guanajuato-acambaro', 'Consultorio Dental Guanajuato', 'Primero de Mayo 1068, Zona Centro, Acámbaro, Gto.', '+52 417 172 1429', ''),
+      lugar('web-dra-almaraz', 'Consultorio Dental Dra. Almáraz', 'José María Morelos 1758, Zona Centro, Acámbaro, Gto.', '+52 417 172 5984', ''),
+      lugar('web-ballesteros', 'Consultorio Dental Ballesteros', '5 de Febrero 5, Zona Centro, Acámbaro, Gto.', '+52 417 102 9596', ''),
     ],
   },
   {
-    textQuery: 'dentista en Dolores Hidalgo Centro, Dolores Hidalgo, Guanajuato',
+    textQuery: 'dentista en Sahuayo Centro, Sahuayo, Michoacán',
     places: [
-      lugar('web-olga-briones', 'Consultorio Dental Olga Briones Barrientos', 'Zacatecas 33, Centro, Dolores Hidalgo, Gto.', '+52 418 182 2993', 'https://www.doctoranytime.mx/d/dentista/olga-briones-barrientos'),
-      lugar('web-dental-care-dolores', 'Dental Care Clínica Dental Dolores', 'Tamaulipas 83, Centro, Dolores Hidalgo, Gto.', '+52 418 182 8194', ''),
-      lugar('web-sonrie-dolores', 'Clínica Dental Sonríe', 'Zacatecas 39a, Centro, Dolores Hidalgo, Gto.', '+52 418 182 6772', ''),
-      lugar('web-oie-dolores', 'Odontología Integral Especializada', 'Corregidora 51, Centro, Dolores Hidalgo, Gto.', '+52 418 187 9055', ''),
-      lugar('web-dental-rubio', 'Clínica Dental Rubio', 'Distrito Federal 4B, Centro, Dolores Hidalgo, Gto.', '+52 418 129 8402', ''),
-      lugar('web-duque-duque', 'Consultorio Dental Duque Duque', 'Distrito Federal 6, Centro, Dolores Hidalgo, Gto.', '+52 418 182 7880', ''),
-      lugar('web-dentista-diana', 'Dentista Diana', 'Morelos 32, Centro, Dolores Hidalgo, Gto.', '+52 418 182 1643', ''),
+      lugar('web-implantdent-sahuayo', 'ImplantDent Sahuayo', 'Guadalupe Victoria 128-B, Centro, Sahuayo, Mich.', '+52 353 532 2522', 'https://www.implantdent.com.mx/'),
+      lugar('web-caredent-sahuayo', 'Caredent Clínica Dental', 'Constitución 226, Centro Uno, Sahuayo, Mich.', '+52 353 532 3912', ''),
+      lugar('web-espinoza-galvez', 'Consultorio Dental Dr. Carlos Espinoza Gálvez', 'Miguel Amezcua Leñero 113, Centro, Sahuayo, Mich.', '+52 353 532 0696', ''),
+      lugar('web-higareda-sanchez', 'Consultorio Dental José de Jesús Higareda Sánchez', 'Mariano Matamoros 226, Centro, Sahuayo, Mich.', '+52 353 532 4439', ''),
     ],
   },
   {
-    textQuery: 'dentista en Pénjamo Centro, Pénjamo, Guanajuato',
+    textQuery: 'dentista en Pátzcuaro Centro, Pátzcuaro, Michoacán',
     places: [
-      lugar('web-orthoimagen', 'Orthoimagen', 'Arteaga 28, Zona Centro, 36900 Pénjamo, Gto.', '+52 469 621 9894', '', { h: { 1: [17, 20], 2: [17, 20], 3: [17, 20], 4: [12, 15], 5: [17, 20], 6: [17, 20] } }),
-      lugar('web-clinica-dental-gallaga', 'Clínica Dental Gallaga 8', 'Ana María Gallaga 8, Centro, 36900 Pénjamo, Gto.', '+52 469 692 1251', ''),
-      lugar('web-dent-al-penjamo', 'DENT-AL Odontología Familiar y Estética', 'Ignacio Zaragoza, Zona Centro, 36900 Pénjamo, Gto.', '+52 443 218 3832', ''),
-      lugar('web-grupo-especial-dental', 'Grupo Especial Dental de Pénjamo', 'Benito Juárez 9, Centro, 36900 Pénjamo, Gto.', '+52 469 692 5532', ''),
-      lugar('web-alfredo-vargas', 'Consultorio Dental Dr. Alfredo Vargas González', 'Ignacio Allende 14, Zona Centro, Pénjamo, Gto.', '+52 469 692 4737', ''),
+      lugar('web-codallos', 'Clínica Dental Codallos', 'C. Segunda de Ibarra 33, Centro, 61600 Pátzcuaro, Mich.', '+52 434 342 5245', ''),
+      lugar('web-federico-tena', 'Centro Dental Federico Tena', 'Federico Tena 33, Centro, 61600 Pátzcuaro, Mich.', '+52 434 345 7207', ''),
+      lugar('web-torres-h', 'Torres H Grupo Dental', 'Romero 26-A, Centro, Pátzcuaro, Mich.', '+52 434 342 6166', '', { h: { ...LV([16, 20]), 6: [9, 14] } }),
+      lugar('web-palacios-patzcuaro', 'Odontología Restauradora Palacios', 'Lloreda 5, Plaza Lupita, Centro, Pátzcuaro, Mich.', '+52 443 380 6384', '', { h: { 1: [16, 20], 2: [16, 20], 3: [16, 20], 4: [16, 19], 5: [16, 19], 6: [9, 16] } }),
+      lugar('web-dental-quest', 'Dental Quest', 'Espejo 23, Centro, Pátzcuaro, Mich.', '+52 434 151 5442', '', { h: { ...LV([16, 19]), 6: [10, 14] } }),
+      lugar('web-ortodontiz-patzcuaro', 'Ortodontiz Dental Center Pátzcuaro', 'La Paz 12-B, Centro, Pátzcuaro, Mich.', '+52 434 120 1587', ''),
+      lugar('web-san-jose-patzcuaro', 'Clínica Dental San José Pátzcuaro', 'Plazuela San Francisco 9, Centro, Pátzcuaro, Mich.', '+52 434 114 7430', ''),
     ],
   },
 ];

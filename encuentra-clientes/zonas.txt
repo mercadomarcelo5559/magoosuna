@@ -151,10 +151,10 @@ Texcoco Centro, Texcoco, Estado de México
 Silao Centro, Silao, Guanajuato
 Dolores Hidalgo Centro, Dolores Hidalgo, Guanajuato
 Pénjamo Centro, Pénjamo, Guanajuato
-# PENDIENTES
 Acámbaro Centro, Acámbaro, Guanajuato
 Sahuayo Centro, Sahuayo, Michoacán
 Pátzcuaro Centro, Pátzcuaro, Michoacán
+# PENDIENTES
 Zitácuaro Centro, Zitácuaro, Michoacán
 Huajuapan de León Centro, Huajuapan de León, Oaxaca
 Juchitán Centro, Juchitán, Oaxaca

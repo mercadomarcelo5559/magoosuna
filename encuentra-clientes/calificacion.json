@@ -2,41 +2,26 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Cierra 20:00 y sábado a las 14:00; sin web ni agenda en línea.",
+      "motivo": "Web con WhatsApp y formulario para solicitar cita, pero sin chat que responda solo ni agenda en línea; cierra 20:00 y sábado 14:00.",
       "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 4,
-      "motivo": "Horario amplio (8:00 a 20:00 y sábado hasta 16:00); sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Cierra 20:30 y sábado a las 14:00; sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
+      "servicios": [
+        "Coronas dentales",
+        "Puentes",
+        "Limpiezas",
+        "Cirugía de molares",
+        "Rehabilitación"
+      ]
     }
   },
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Web informativa con teléfono, sin chat, WhatsApp ni agenda en línea.",
       "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Consultorio de odontopediatría sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
+      "servicios": [
+        "Implantología",
+        "Prostodoncia"
+      ]
     }
   },
   {
@@ -57,8 +42,48 @@
   },
   {
     "output": {
-      "nota": 4,
-      "motivo": "Ya recibe citas en línea por Doctoranytime; sin web propia ni chat.",
+      "nota": 5,
+      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Tiene web pero no se pudo leer; trabaja con citas previas por teléfono.",
       "evidencia": "",
       "servicios": []
     }
@@ -106,23 +131,23 @@
   {
     "output": {
       "nota": 7,
-      "motivo": "Solo atiende de 17:00 a 20:00 (jueves de 12:00 a 15:00); sin web, así que en la mañana no hay quien conteste.",
+      "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado de 9:00 a 14:00; sin web. Pátzcuaro recibe muchos turistas.",
       "evidencia": "",
       "servicios": []
     }
   },
   {
     "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "nota": 7,
+      "motivo": "Entre semana solo atiende por la tarde (16:00 a 19:00/20:00); sin web.",
       "evidencia": "",
       "servicios": []
     }
   },
   {
     "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "nota": 7,
+      "motivo": "Entre semana solo atiende de 16:00 a 19:00 y sábado de 10:00 a 14:00; sin web.",
       "evidencia": "",
       "servicios": []
     }
