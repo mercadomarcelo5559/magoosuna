@@ -154,10 +154,10 @@ Pénjamo Centro, Pénjamo, Guanajuato
 Acámbaro Centro, Acámbaro, Guanajuato
 Sahuayo Centro, Sahuayo, Michoacán
 Pátzcuaro Centro, Pátzcuaro, Michoacán
-# PENDIENTES
 Zitácuaro Centro, Zitácuaro, Michoacán
 Huajuapan de León Centro, Huajuapan de León, Oaxaca
 Juchitán Centro, Juchitán, Oaxaca
+# PENDIENTES
 Martínez de la Torre Centro, Martínez de la Torre, Veracruz
 Papantla Centro, Papantla, Veracruz
 San Andrés Tuxtla Centro, San Andrés Tuxtla, Veracruz

@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-28: Acámbaro, Sahuayo y Pátzcuaro.
+// Lote del 2026-12-29: Zitácuaro, Huajuapan de León y Juchitán.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,38 +40,33 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Acámbaro Centro, Acámbaro, Guanajuato',
+    textQuery: 'dentista en Zitácuaro Centro, Zitácuaro, Michoacán',
     places: [
-      lugar('web-oia-acambaro', 'Odontología Integral Avanzada', 'Pasaje Acámbaro Loc. 6, Centro, 38600 Acámbaro, Gto.', '+52 417 172 5525', 'https://www.odontologiaintegralavanzada.com/index.html', { h: { ...LV([9, 20]), 6: [9, 14] } }),
-      lugar('web-arriaga-moreno', 'Consultorio Dental Dr. Gustavo Arriaga Moreno', 'José María Morelos 902/A, Centro, Acámbaro, Gto.', '+52 417 172 9669', 'https://www.drgustavoarriagamoreno.com.mx/index.html'),
-      lugar('web-odontologia-madero', 'Clínica de Odontología Madero', 'Fco. I. Madero 1207, Zona Centro, Acámbaro, Gto.', '+52 417 155 2200', ''),
-      lugar('web-cuellar-orta', 'Consultorio Dental Alejandro Cuellar Orta', 'Mariano Abasolo 684, Zona Centro, Acámbaro, Gto.', '+52 417 172 4124', ''),
-      lugar('web-alsadent', 'Alsadent', 'Guerrero 23B entre Morelos y Primero de Mayo, Acámbaro, Gto.', '+52 417 117 5550', 'https://www.facebook.com/people/Alsadent/100090027742908/'),
-      lugar('web-avila-calderon', 'Consultorio Dental Dra. Gabriela Ávila Calderón', 'José María Morelos 880, Centro, Acámbaro, Gto.', '+52 417 172 8382', ''),
-      lugar('web-consultorio-guanajuato-acambaro', 'Consultorio Dental Guanajuato', 'Primero de Mayo 1068, Zona Centro, Acámbaro, Gto.', '+52 417 172 1429', ''),
-      lugar('web-dra-almaraz', 'Consultorio Dental Dra. Almáraz', 'José María Morelos 1758, Zona Centro, Acámbaro, Gto.', '+52 417 172 5984', ''),
-      lugar('web-ballesteros', 'Consultorio Dental Ballesteros', '5 de Febrero 5, Zona Centro, Acámbaro, Gto.', '+52 417 102 9596', ''),
+      lugar('web-dental-michoacan-zita', 'Clínica Dental Michoacán Zitácuaro', 'C. Dr. Emilio García Sur 2 Int. 1, Centro, 61500 Zitácuaro, Mich.', '+52 715 153 0567', ''),
+      lugar('web-diente-feliz', 'Diente Feliz', '5 de Mayo Sur 20-6, Centro, Zitácuaro, Mich.', '+52 715 153 7328', 'https://www.dientefeliz.mx/', { h: { ...LV([9, 19]), 6: [9, 16] } }),
+      lugar('web-consultorio-ocampo-zita', 'Consultorio Dental Melchor Ocampo 25', 'Melchor Ocampo Pte. 25, Centro, Zitácuaro, Mich.', '+52 715 114 3009', ''),
+      lugar('web-ortodoncia-estetica-zita', 'Clínica de Ortodoncia y Estética Dental', 'C. Cuauhtémoc 30, Centro, Zitácuaro, Mich.', '+52 715 153 3658', ''),
+      lugar('web-dulcidentt', 'Dulcidentt', 'Salazar Nte. 48-A, Moctezuma, Zitácuaro, Mich.', '+52 715 123 2944', '', { h: { 2: [16, 19], 3: [16, 19], 4: [16, 19], 5: [16, 19], 6: [10, 15] } }),
+      lugar('web-zitadent', 'Clínica Dental Zitadent', 'Av. Revolución Sur 256, Zitácuaro, Mich.', '+52 715 107 3217', ''),
     ],
   },
   {
-    textQuery: 'dentista en Sahuayo Centro, Sahuayo, Michoacán',
+    textQuery: 'dentista en Huajuapan de León Centro, Huajuapan de León, Oaxaca',
     places: [
-      lugar('web-implantdent-sahuayo', 'ImplantDent Sahuayo', 'Guadalupe Victoria 128-B, Centro, Sahuayo, Mich.', '+52 353 532 2522', 'https://www.implantdent.com.mx/'),
-      lugar('web-caredent-sahuayo', 'Caredent Clínica Dental', 'Constitución 226, Centro Uno, Sahuayo, Mich.', '+52 353 532 3912', ''),
-      lugar('web-espinoza-galvez', 'Consultorio Dental Dr. Carlos Espinoza Gálvez', 'Miguel Amezcua Leñero 113, Centro, Sahuayo, Mich.', '+52 353 532 0696', ''),
-      lugar('web-higareda-sanchez', 'Consultorio Dental José de Jesús Higareda Sánchez', 'Mariano Matamoros 226, Centro, Sahuayo, Mich.', '+52 353 532 4439', ''),
+      lugar('web-dental-del-centro-huaj', 'Dental del Centro Huajuapan', 'Venustiano Carranza 11, Centro, 69000 Huajuapan de León, Oax.', '+52 953 503 4311', ''),
+      lugar('web-dental-allende-16', 'Clínica Dental Allende 16', 'Allende 16, Centro, Huajuapan de León, Oax.', '+52 953 530 5670', ''),
+      lugar('web-consultorio-morelos-27', 'Consultorio Dental Morelos 27', 'C. de Morelos 27, Centro, Huajuapan de León, Oax.', '+52 953 532 0615', ''),
+      lugar('web-ortodent-medica', 'Clínica Dental Ortodent Médica', 'Guerrero 5, Centro, Huajuapan de León, Oax.', '+52 953 503 4794', ''),
+      lugar('web-escobar-cruz', 'Consultorio Dental Emmanuel César Escobar Cruz', 'C. Jiménez 53, Centro, Huajuapan de León, Oax.', '+52 953 688 3254', ''),
     ],
   },
   {
-    textQuery: 'dentista en Pátzcuaro Centro, Pátzcuaro, Michoacán',
+    textQuery: 'dentista en Juchitán Centro, Juchitán, Oaxaca',
     places: [
-      lugar('web-codallos', 'Clínica Dental Codallos', 'C. Segunda de Ibarra 33, Centro, 61600 Pátzcuaro, Mich.', '+52 434 342 5245', ''),
-      lugar('web-federico-tena', 'Centro Dental Federico Tena', 'Federico Tena 33, Centro, 61600 Pátzcuaro, Mich.', '+52 434 345 7207', ''),
-      lugar('web-torres-h', 'Torres H Grupo Dental', 'Romero 26-A, Centro, Pátzcuaro, Mich.', '+52 434 342 6166', '', { h: { ...LV([16, 20]), 6: [9, 14] } }),
-      lugar('web-palacios-patzcuaro', 'Odontología Restauradora Palacios', 'Lloreda 5, Plaza Lupita, Centro, Pátzcuaro, Mich.', '+52 443 380 6384', '', { h: { 1: [16, 20], 2: [16, 20], 3: [16, 20], 4: [16, 19], 5: [16, 19], 6: [9, 16] } }),
-      lugar('web-dental-quest', 'Dental Quest', 'Espejo 23, Centro, Pátzcuaro, Mich.', '+52 434 151 5442', '', { h: { ...LV([16, 19]), 6: [10, 14] } }),
-      lugar('web-ortodontiz-patzcuaro', 'Ortodontiz Dental Center Pátzcuaro', 'La Paz 12-B, Centro, Pátzcuaro, Mich.', '+52 434 120 1587', ''),
-      lugar('web-san-jose-patzcuaro', 'Clínica Dental San José Pátzcuaro', 'Plazuela San Francisco 9, Centro, Pátzcuaro, Mich.', '+52 434 114 7430', ''),
+      lugar('web-clinico-dental-juchitan', 'Consultorio Clínico Dental Juchitán', 'Álvaro Obregón 3, Centro, Juchitán de Zaragoza, Oax.', '+52 971 126 6318', '', { h: { ...LV([9, 19]), 6: [9, 16] } }),
+      lugar('web-san-jose-juchitan', 'Consultorio Dental San José Juchitán', '5 de Septiembre 17, Centro, Juchitán de Zaragoza, Oax.', '+52 971 140 8307', ''),
+      lugar('web-nisaguie', 'Clínica Nisaguie', '5 de Septiembre 35, Sección Segunda, Juchitán de Zaragoza, Oax.', '+52 971 712 1118', ''),
+      lugar('web-oi-juchitan', 'Odontología Integral Juchitán', '5 de Septiembre 9, Centro, Juchitán de Zaragoza, Oax.', '+52 971 712 1527', ''),
     ],
   },
 ];

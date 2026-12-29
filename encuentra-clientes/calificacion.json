@@ -2,119 +2,26 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Web con WhatsApp y formulario para solicitar cita, pero sin chat que responda solo ni agenda en línea; cierra 20:00 y sábado 14:00.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Web con formulario para solicitar información y teléfono; sin chat que responda solo. Cierra 19:00 y sábado 16:00.",
       "evidencia": "",
       "servicios": [
-        "Coronas dentales",
-        "Puentes",
-        "Limpiezas",
-        "Cirugía de molares",
-        "Rehabilitación"
+        "Odontología",
+        "Ortodoncia",
+        "Endodoncia"
       ]
     }
   },
   {
     "output": {
       "nota": 5,
-      "motivo": "Web informativa con teléfono, sin chat, WhatsApp ni agenda en línea.",
-      "evidencia": "",
-      "servicios": [
-        "Implantología",
-        "Prostodoncia"
-      ]
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Tiene web pero no se pudo leer; trabaja con citas previas por teléfono.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
@@ -131,23 +38,71 @@
   {
     "output": {
       "nota": 7,
-      "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado de 9:00 a 14:00; sin web. Pátzcuaro recibe muchos turistas.",
+      "motivo": "Solo atiende de martes a viernes de 16:00 a 19:00 y sábado de 10:00 a 15:00; lunes no abre; sin web.",
       "evidencia": "",
       "servicios": []
     }
   },
   {
     "output": {
-      "nota": 7,
-      "motivo": "Entre semana solo atiende por la tarde (16:00 a 19:00/20:00); sin web.",
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }
   },
   {
     "output": {
-      "nota": 7,
-      "motivo": "Entre semana solo atiende de 16:00 a 19:00 y sábado de 10:00 a 14:00; sin web.",
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Ortodoncia, implantología y estética sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 6,
+      "motivo": "Cierra 19:00 y sábado a las 16:00; domingo no abre; sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }

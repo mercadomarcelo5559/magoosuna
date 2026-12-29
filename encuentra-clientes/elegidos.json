@@ -1,162 +1,122 @@
 [
   {
-    "id": "lwm4qis5e0ro",
+    "id": "vxgo9pb19o53",
     "nota": 7,
-    "nombre": "Dental Quest",
-    "motivo": "Entre semana solo atiende de 16:00 a 19:00 y sábado de 10:00 a 14:00; sin web.",
+    "nombre": "Dulcidentt",
+    "motivo": "Solo atiende de martes a viernes de 16:00 a 19:00 y sábado de 10:00 a 15:00; lunes no abre; sin web.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "du1i5twa4bdz",
-    "nota": 7,
-    "nombre": "Odontología Restauradora Palacios",
-    "motivo": "Entre semana solo atiende por la tarde (16:00 a 19:00/20:00); sin web.",
-    "senales": "Cierra 20:00 · Sin web",
+    "id": "jo8f5sieodhy",
+    "nota": 6,
+    "nombre": "Consultorio Clínico Dental Juchitán",
+    "motivo": "Cierra 19:00 y sábado a las 16:00; domingo no abre; sin web.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "tcjdipyu8zc3",
-    "nota": 7,
-    "nombre": "Torres H Grupo Dental",
-    "motivo": "Entre semana solo atiende de 16:00 a 20:00 y sábado de 9:00 a 14:00; sin web. Pátzcuaro recibe muchos turistas.",
-    "senales": "Cierra 20:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "cf8vlzm17ky5",
+    "id": "mm9m5pvjylgb",
     "nota": 5,
-    "nombre": "Odontología Integral Avanzada",
-    "motivo": "Web con WhatsApp y formulario para solicitar cita, pero sin chat que responda solo ni agenda en línea; cierra 20:00 y sábado 14:00.",
-    "senales": "Cierra 20:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "s0g1zfmyw8e1",
-    "nota": 5,
-    "nombre": "Consultorio Dental Dr. Gustavo Arriaga Moreno",
-    "motivo": "Web informativa con teléfono, sin chat, WhatsApp ni agenda en línea.",
-    "senales": "Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "rd2r695javsr",
-    "nota": 5,
-    "nombre": "Alsadent",
-    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "8qbxm27cvktk",
-    "nota": 5,
-    "nombre": "Caredent Clínica Dental",
+    "nombre": "Clínica de Ortodoncia y Estética Dental",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "5wavo9txu1kr",
+    "id": "thp4a9xv9eir",
     "nota": 5,
-    "nombre": "Centro Dental Federico Tena",
+    "nombre": "Clínica Dental Allende 16",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "4nxv7b0i2hj5",
+    "id": "9n3gb6kag3tk",
     "nota": 5,
-    "nombre": "Clínica de Odontología Madero",
+    "nombre": "Clínica Dental Michoacán Zitácuaro",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ersc76fggnrg",
+    "id": "jcdkgmptkqx4",
     "nota": 5,
-    "nombre": "Clínica Dental Codallos",
+    "nombre": "Clínica Dental Ortodent Médica",
+    "motivo": "Ortodoncia, implantología y estética sin web ni agenda en línea.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "o61bkqbdlwbg",
+    "nota": 5,
+    "nombre": "Clínica Dental Zitadent",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "kswp01j5w4kv",
+    "id": "0kqn9ex1z154",
     "nota": 5,
-    "nombre": "Clínica Dental San José Pátzcuaro",
+    "nombre": "Clínica Nisaguie",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "9bcnlkz3ptbe",
+    "id": "fylqflfv8eij",
     "nota": 5,
-    "nombre": "Consultorio Dental Alejandro Cuellar Orta",
+    "nombre": "Consultorio Dental Emmanuel César Escobar Cruz",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "xxlfc58a82sv",
+    "id": "k5dezh0q09g7",
     "nota": 5,
-    "nombre": "Consultorio Dental Ballesteros",
+    "nombre": "Consultorio Dental Melchor Ocampo 25",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "vjkfhax0boow",
+    "id": "6hihqu1j2jic",
     "nota": 5,
-    "nombre": "Consultorio Dental Dr. Carlos Espinoza Gálvez",
+    "nombre": "Consultorio Dental Morelos 27",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "56rwhztr4lw1",
+    "id": "j0fp062exwx8",
     "nota": 5,
-    "nombre": "Consultorio Dental Dra. Almáraz",
+    "nombre": "Consultorio Dental San José Juchitán",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "xxpz9zg8l4dx",
+    "id": "x48h50fk61ty",
     "nota": 5,
-    "nombre": "Consultorio Dental Dra. Gabriela Ávila Calderón",
+    "nombre": "Dental del Centro Huajuapan",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "8puehhm49lt3",
+    "id": "4jzkxg8wbk5u",
     "nota": 5,
-    "nombre": "Consultorio Dental Guanajuato",
+    "nombre": "Odontología Integral Juchitán",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "p2rjcnuvtvll",
-    "nota": 5,
-    "nombre": "Consultorio Dental José de Jesús Higareda Sánchez",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "454ow74kmdsx",
-    "nota": 5,
-    "nombre": "Ortodontiz Dental Center Pátzcuaro",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "cso0l22tc1ms",
-    "nota": 5,
-    "nombre": "ImplantDent Sahuayo",
-    "motivo": "Tiene web pero no se pudo leer; trabaja con citas previas por teléfono.",
-    "senales": "No se pudo leer su web",
+    "id": "66xbznwj4xrd",
+    "nota": 4,
+    "nombre": "Diente Feliz",
+    "motivo": "Web con formulario para solicitar información y teléfono; sin chat que responda solo. Cierra 19:00 y sábado 16:00.",
+    "senales": "Cierra 19:00 · Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
 ]
