@@ -9,18 +9,6 @@
   },
   {
     "output": {
-      "nota": 4,
-      "motivo": "Web con formulario para solicitar información y teléfono; sin chat que responda solo. Cierra 19:00 y sábado 16:00.",
-      "evidencia": "",
-      "servicios": [
-        "Odontología",
-        "Ortodoncia",
-        "Endodoncia"
-      ]
-    }
-  },
-  {
-    "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
@@ -30,15 +18,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 7,
-      "motivo": "Solo atiende de martes a viernes de 16:00 a 19:00 y sábado de 10:00 a 15:00; lunes no abre; sin web.",
+      "motivo": "Sin web ni agenda en línea; agenda citas por teléfono.",
       "evidencia": "",
       "servicios": []
     }
@@ -78,14 +58,6 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Ortodoncia, implantología y estética sin web ni agenda en línea.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
@@ -93,16 +65,8 @@
   },
   {
     "output": {
-      "nota": 6,
-      "motivo": "Cierra 19:00 y sábado a las 16:00; domingo no abre; sin web.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "nota": 8,
+      "motivo": "Horario muy corto: de lunes a jueves solo de 16:30 a 19:00 y viernes de 10:30 a 15:00; fines de semana no abre; sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -118,7 +82,7 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }

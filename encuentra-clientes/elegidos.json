@@ -1,122 +1,90 @@
 [
   {
-    "id": "vxgo9pb19o53",
-    "nota": 7,
-    "nombre": "Dulcidentt",
-    "motivo": "Solo atiende de martes a viernes de 16:00 a 19:00 y sábado de 10:00 a 15:00; lunes no abre; sin web.",
+    "id": "j500vwl9ouhi",
+    "nota": 8,
+    "nombre": "Dental Amos",
+    "motivo": "Horario muy corto: de lunes a jueves solo de 16:30 a 19:00 y viernes de 10:30 a 15:00; fines de semana no abre; sin web.",
     "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "jo8f5sieodhy",
-    "nota": 6,
-    "nombre": "Consultorio Clínico Dental Juchitán",
-    "motivo": "Cierra 19:00 y sábado a las 16:00; domingo no abre; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "mm9m5pvjylgb",
+    "id": "n573kyoscs9w",
     "nota": 5,
-    "nombre": "Clínica de Ortodoncia y Estética Dental",
+    "nombre": "Clínica Dental Express",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "thp4a9xv9eir",
+    "id": "94o6nwny22we",
     "nota": 5,
-    "nombre": "Clínica Dental Allende 16",
+    "nombre": "Clínica Dental SAT",
+    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+    "senales": "Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "1ol4ou1hof68",
+    "nota": 5,
+    "nombre": "Consultorio Dental Abba",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "9n3gb6kag3tk",
+    "id": "ten3f6chu9j8",
     "nota": 5,
-    "nombre": "Clínica Dental Michoacán Zitácuaro",
+    "nombre": "Consultorio Dental Dra. Zurisadai Pucheta Aculteco",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "jcdkgmptkqx4",
+    "id": "4z2rrmgludng",
     "nota": 5,
-    "nombre": "Clínica Dental Ortodent Médica",
-    "motivo": "Ortodoncia, implantología y estética sin web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "o61bkqbdlwbg",
-    "nota": 5,
-    "nombre": "Clínica Dental Zitadent",
+    "nombre": "Consultorio Dental Francisco G. Márquez Blanco",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "0kqn9ex1z154",
+    "id": "75noz7k4qmel",
     "nota": 5,
-    "nombre": "Clínica Nisaguie",
+    "nombre": "Consultorio Médico Dental Eric",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "fylqflfv8eij",
+    "id": "5czjvkxf8jzq",
     "nota": 5,
-    "nombre": "Consultorio Dental Emmanuel César Escobar Cruz",
+    "nombre": "Dental Jireh",
+    "motivo": "Sin web ni agenda en línea; agenda citas por teléfono.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "wuupxyrv2s9o",
+    "nota": 5,
+    "nombre": "Dental Plus Papantla",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "k5dezh0q09g7",
+    "id": "87zl75jj9scn",
     "nota": 5,
-    "nombre": "Consultorio Dental Melchor Ocampo 25",
+    "nombre": "Diagnostic Dental Enterprise",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "6hihqu1j2jic",
+    "id": "5zq7i3e0qlid",
     "nota": 5,
-    "nombre": "Consultorio Dental Morelos 27",
+    "nombre": "Médica Dental Martínez de la Torre",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "j0fp062exwx8",
-    "nota": 5,
-    "nombre": "Consultorio Dental San José Juchitán",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "x48h50fk61ty",
-    "nota": 5,
-    "nombre": "Dental del Centro Huajuapan",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "4jzkxg8wbk5u",
-    "nota": 5,
-    "nombre": "Odontología Integral Juchitán",
-    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "66xbznwj4xrd",
-    "nota": 4,
-    "nombre": "Diente Feliz",
-    "motivo": "Web con formulario para solicitar información y teléfono; sin chat que responda solo. Cierra 19:00 y sábado 16:00.",
-    "senales": "Cierra 19:00 · Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
 ]

@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-29: Zitácuaro, Huajuapan de León y Juchitán.
+// Lote del 2026-12-30: Martínez de la Torre, Papantla y San Andrés Tuxtla.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,33 +40,29 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Zitácuaro Centro, Zitácuaro, Michoacán',
+    textQuery: 'dentista en Martínez de la Torre Centro, Martínez de la Torre, Veracruz',
     places: [
-      lugar('web-dental-michoacan-zita', 'Clínica Dental Michoacán Zitácuaro', 'C. Dr. Emilio García Sur 2 Int. 1, Centro, 61500 Zitácuaro, Mich.', '+52 715 153 0567', ''),
-      lugar('web-diente-feliz', 'Diente Feliz', '5 de Mayo Sur 20-6, Centro, Zitácuaro, Mich.', '+52 715 153 7328', 'https://www.dientefeliz.mx/', { h: { ...LV([9, 19]), 6: [9, 16] } }),
-      lugar('web-consultorio-ocampo-zita', 'Consultorio Dental Melchor Ocampo 25', 'Melchor Ocampo Pte. 25, Centro, Zitácuaro, Mich.', '+52 715 114 3009', ''),
-      lugar('web-ortodoncia-estetica-zita', 'Clínica de Ortodoncia y Estética Dental', 'C. Cuauhtémoc 30, Centro, Zitácuaro, Mich.', '+52 715 153 3658', ''),
-      lugar('web-dulcidentt', 'Dulcidentt', 'Salazar Nte. 48-A, Moctezuma, Zitácuaro, Mich.', '+52 715 123 2944', '', { h: { 2: [16, 19], 3: [16, 19], 4: [16, 19], 5: [16, 19], 6: [10, 15] } }),
-      lugar('web-zitadent', 'Clínica Dental Zitadent', 'Av. Revolución Sur 256, Zitácuaro, Mich.', '+52 715 107 3217', ''),
+      lugar('web-medica-dental-mdlt', 'Médica Dental Martínez de la Torre', 'Pedro Belli 100, Centro, 93600 Martínez de la Torre, Ver.', '+52 232 324 0975', ''),
+      lugar('web-dental-eric', 'Consultorio Médico Dental Eric', 'Av. Soledad 106, Col. Independencia, 93610 Martínez de la Torre, Ver.', '+52 232 379 8232', ''),
     ],
   },
   {
-    textQuery: 'dentista en Huajuapan de León Centro, Huajuapan de León, Oaxaca',
+    textQuery: 'dentista en Papantla Centro, Papantla, Veracruz',
     places: [
-      lugar('web-dental-del-centro-huaj', 'Dental del Centro Huajuapan', 'Venustiano Carranza 11, Centro, 69000 Huajuapan de León, Oax.', '+52 953 503 4311', ''),
-      lugar('web-dental-allende-16', 'Clínica Dental Allende 16', 'Allende 16, Centro, Huajuapan de León, Oax.', '+52 953 530 5670', ''),
-      lugar('web-consultorio-morelos-27', 'Consultorio Dental Morelos 27', 'C. de Morelos 27, Centro, Huajuapan de León, Oax.', '+52 953 532 0615', ''),
-      lugar('web-ortodent-medica', 'Clínica Dental Ortodent Médica', 'Guerrero 5, Centro, Huajuapan de León, Oax.', '+52 953 503 4794', ''),
-      lugar('web-escobar-cruz', 'Consultorio Dental Emmanuel César Escobar Cruz', 'C. Jiménez 53, Centro, Huajuapan de León, Oax.', '+52 953 688 3254', ''),
+      lugar('web-dental-jireh', 'Dental Jireh', 'Azueta esq. Aquiles Serdán 302, Centro, Papantla, Ver.', '+52 784 147 2395', ''),
+      lugar('web-dental-express-papantla', 'Clínica Dental Express', '16 de Septiembre 302, Centro, 93400 Papantla, Ver.', '+52 784 842 2926', ''),
+      lugar('web-marquez-blanco', 'Consultorio Dental Francisco G. Márquez Blanco', 'Obispo de las Casas 102 A, Centro, Papantla, Ver.', '+52 784 842 5785', ''),
+      lugar('web-dental-plus-papantla', 'Dental Plus Papantla', 'Reforma s/n, Centro, Papantla, Ver.', '+52 784 847 6522', ''),
+      lugar('web-diagnostic-dental', 'Diagnostic Dental Enterprise', 'Plaza Magael, Benito Juárez s/n, Papantla, Ver.', '+52 784 842 4424', ''),
     ],
   },
   {
-    textQuery: 'dentista en Juchitán Centro, Juchitán, Oaxaca',
+    textQuery: 'dentista en San Andrés Tuxtla Centro, San Andrés Tuxtla, Veracruz',
     places: [
-      lugar('web-clinico-dental-juchitan', 'Consultorio Clínico Dental Juchitán', 'Álvaro Obregón 3, Centro, Juchitán de Zaragoza, Oax.', '+52 971 126 6318', '', { h: { ...LV([9, 19]), 6: [9, 16] } }),
-      lugar('web-san-jose-juchitan', 'Consultorio Dental San José Juchitán', '5 de Septiembre 17, Centro, Juchitán de Zaragoza, Oax.', '+52 971 140 8307', ''),
-      lugar('web-nisaguie', 'Clínica Nisaguie', '5 de Septiembre 35, Sección Segunda, Juchitán de Zaragoza, Oax.', '+52 971 712 1118', ''),
-      lugar('web-oi-juchitan', 'Odontología Integral Juchitán', '5 de Septiembre 9, Centro, Juchitán de Zaragoza, Oax.', '+52 971 712 1527', ''),
+      lugar('web-pucheta-aculteco', 'Consultorio Dental Dra. Zurisadai Pucheta Aculteco', 'Juan de la Luz Enríquez 355, Chichipilco, 95746 San Andrés Tuxtla, Ver.', '+52 294 126 5210', ''),
+      lugar('web-dental-amos', 'Dental Amos', 'Independencia esq. Adolfo López Mateos 56, Centro, San Andrés Tuxtla, Ver.', '+52 294 942 8524', '', { h: { 1: [16.5, 19], 2: [16.5, 19], 3: [16.5, 19], 4: [16.5, 19], 5: [10.5, 15] } }),
+      lugar('web-dental-abba', 'Consultorio Dental Abba', 'C. Niños Héroes, Centro, 95700 San Andrés Tuxtla, Ver.', '+52 294 944 8412', ''),
+      lugar('web-dental-sat', 'Clínica Dental SAT', 'Av. Venustiano Carranza 322, San Andrés Tuxtla, Ver.', '+52 294 132 3270', 'https://www.facebook.com/DentalSAT/'),
     ],
   },
 ];

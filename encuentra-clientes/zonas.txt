@@ -157,10 +157,10 @@ Pátzcuaro Centro, Pátzcuaro, Michoacán
 Zitácuaro Centro, Zitácuaro, Michoacán
 Huajuapan de León Centro, Huajuapan de León, Oaxaca
 Juchitán Centro, Juchitán, Oaxaca
-# PENDIENTES
 Martínez de la Torre Centro, Martínez de la Torre, Veracruz
 Papantla Centro, Papantla, Veracruz
 San Andrés Tuxtla Centro, San Andrés Tuxtla, Veracruz
+# PENDIENTES
 Cárdenas Centro, Cárdenas, Tabasco
 Comalcalco Centro, Comalcalco, Tabasco
 Tizimín Centro, Tizimín, Yucatán
