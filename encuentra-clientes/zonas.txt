@@ -160,10 +160,10 @@ Juchitán Centro, Juchitán, Oaxaca
 Martínez de la Torre Centro, Martínez de la Torre, Veracruz
 Papantla Centro, Papantla, Veracruz
 San Andrés Tuxtla Centro, San Andrés Tuxtla, Veracruz
-# PENDIENTES
 Cárdenas Centro, Cárdenas, Tabasco
 Comalcalco Centro, Comalcalco, Tabasco
 Tizimín Centro, Tizimín, Yucatán
+# PENDIENTES
 Progreso Centro, Progreso, Yucatán
 Sabinas Centro, Sabinas, Coahuila
 Nuevo Casas Grandes Centro, Nuevo Casas Grandes, Chihuahua

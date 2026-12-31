@@ -1,8 +1,53 @@
 [
   {
     "output": {
+      "nota": 4,
+      "motivo": "Horario amplio (9:00 a 20:00 de lunes a sábado) pero sin web ni agenda en línea.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 6,
+      "motivo": "Cierra 18:00 entre semana y sábado a las 14:00; sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Horario amplio (8:00 a 20:00 y sábado hasta 15:00); sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Web con agenda por WhatsApp y horario de lunes a domingo; sin chat que responda solo.",
+      "evidencia": "",
+      "servicios": [
+        "Brackets",
+        "Extracciones",
+        "Endodoncia",
+        "Prótesis dentales"
+      ]
+    }
+  },
+  {
+    "output": {
       "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Consultorio de ortodoncia sin web ni agenda en línea.",
       "evidencia": "",
       "servicios": []
     }
@@ -18,14 +63,6 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Sin web ni agenda en línea; agenda citas por teléfono.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
       "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
@@ -33,32 +70,8 @@
   },
   {
     "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
-      "evidencia": "",
-      "servicios": []
-    }
-  },
-  {
-    "output": {
-      "nota": 5,
-      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "nota": 6,
+      "motivo": "Cierra 18:00 y no abre fines de semana; sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -66,7 +79,23 @@
   {
     "output": {
       "nota": 8,
-      "motivo": "Horario muy corto: de lunes a jueves solo de 16:30 a 19:00 y viernes de 10:30 a 15:00; fines de semana no abre; sin web.",
+      "motivo": "Solo atiende entre semana de 9:00 a 13:00; sin web, así que en la tarde y fines de semana nadie contesta.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 6,
+      "motivo": "Horario partido: cierra de 13:00 a 16:00 y sábado a las 13:00; sin web.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 4,
+      "motivo": "Horario amplio (9:00 a 20:00 y sábado hasta 14:00); sin web.",
       "evidencia": "",
       "servicios": []
     }
@@ -82,7 +111,47 @@
   {
     "output": {
       "nota": 5,
-      "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Horario partido (cierra de 13:00 a 16:00); web con WhatsApp y botón de cita, sin chat que responda solo.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 7,
+      "motivo": "Solo atiende de 8:00 a 14:00 de lunes a sábado; sin web, en la tarde nadie contesta.",
+      "evidencia": "",
+      "servicios": []
+    }
+  },
+  {
+    "output": {
+      "nota": 5,
+      "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
       "evidencia": "",
       "servicios": []
     }

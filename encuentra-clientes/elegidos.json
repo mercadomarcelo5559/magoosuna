@@ -1,90 +1,154 @@
 [
   {
-    "id": "j500vwl9ouhi",
+    "id": "idloxeto3mbw",
     "nota": 8,
-    "nombre": "Dental Amos",
-    "motivo": "Horario muy corto: de lunes a jueves solo de 16:30 a 19:00 y viernes de 10:30 a 15:00; fines de semana no abre; sin web.",
-    "senales": "Cierra 19:00 · Sin web",
+    "nombre": "Piccolinos",
+    "motivo": "Solo atiende entre semana de 9:00 a 13:00; sin web, así que en la tarde y fines de semana nadie contesta.",
+    "senales": "Cierra 13:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "n573kyoscs9w",
+    "id": "bubc7fa1wtfh",
+    "nota": 7,
+    "nombre": "Dental Twins",
+    "motivo": "Solo atiende de 8:00 a 14:00 de lunes a sábado; sin web, en la tarde nadie contesta.",
+    "senales": "Cierra 14:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "mf1lqpq9d19j",
+    "nota": 6,
+    "nombre": "Dental Clean",
+    "motivo": "Cierra 18:00 entre semana y sábado a las 14:00; sin web.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "581ycp889naj",
+    "nota": 6,
+    "nombre": "Odontopediatra Xavier Moreno Enríquez",
+    "motivo": "Cierra 18:00 y no abre fines de semana; sin web.",
+    "senales": "Cierra 18:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "8h72ya74pa10",
+    "nota": 6,
+    "nombre": "Consultorio Dental Benito Juárez 305A",
+    "motivo": "Horario partido: cierra de 13:00 a 16:00 y sábado a las 13:00; sin web.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "pfcni3m0dzn1",
     "nota": 5,
-    "nombre": "Clínica Dental Express",
+    "nombre": "Mundodent",
+    "motivo": "Horario partido (cierra de 13:00 a 16:00); web con WhatsApp y botón de cita, sin chat que responda solo.",
+    "senales": "Cierra 19:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "raukpxbtj6qr",
+    "nota": 5,
+    "nombre": "Centro de Especialidades Odontológicas de Tizimín",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "94o6nwny22we",
+    "id": "drp2qanog01g",
     "nota": 5,
-    "nombre": "Clínica Dental SAT",
-    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
-    "senales": "Solo redes, sin web propia",
-    "evidencia": ""
-  },
-  {
-    "id": "1ol4ou1hof68",
-    "nota": 5,
-    "nombre": "Consultorio Dental Abba",
+    "nombre": "Centro Dental González Argüelles",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ten3f6chu9j8",
+    "id": "9in6ud3ikqpb",
     "nota": 5,
-    "nombre": "Consultorio Dental Dra. Zurisadai Pucheta Aculteco",
+    "nombre": "Clínica Dental By Technoden 7",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "4z2rrmgludng",
+    "id": "3d82g45r6y7y",
     "nota": 5,
-    "nombre": "Consultorio Dental Francisco G. Márquez Blanco",
+    "nombre": "Consultorio Dental Dr. Carlos Alberto Ramón De Dios",
+    "motivo": "Consultorio de ortodoncia sin web ni agenda en línea.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "fov9jdtyu1rj",
+    "nota": 5,
+    "nombre": "Consultorio Dental Dr. Orestes Priego Feria",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "75noz7k4qmel",
+    "id": "pw6dp5dwou13",
     "nota": 5,
-    "nombre": "Consultorio Médico Dental Eric",
+    "nombre": "Consultorio Dental Dr. Valencia",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "5czjvkxf8jzq",
+    "id": "ua98imu6bmcw",
     "nota": 5,
-    "nombre": "Dental Jireh",
-    "motivo": "Sin web ni agenda en línea; agenda citas por teléfono.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "wuupxyrv2s9o",
-    "nota": 5,
-    "nombre": "Dental Plus Papantla",
+    "nombre": "Consultorio Dental Dra. Amalia J. Camero S.",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "87zl75jj9scn",
+    "id": "a6rtsjkfdws1",
     "nota": 5,
-    "nombre": "Diagnostic Dental Enterprise",
+    "nombre": "Consultorio Dental Dra. Judith Ruz Sanguino",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "5zq7i3e0qlid",
+    "id": "xtx6dqfne7ic",
     "nota": 5,
-    "nombre": "Médica Dental Martínez de la Torre",
+    "nombre": "Tabasco DMD",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "p5ukiyzdt60w",
+    "nota": 4,
+    "nombre": "Arjident",
+    "motivo": "Web con agenda por WhatsApp y horario de lunes a domingo; sin chat que responda solo.",
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "evidencia": ""
+  },
+  {
+    "id": "mb8eio1m7bu2",
+    "nota": 4,
+    "nombre": "Bucodem Clínica Dental",
+    "motivo": "Horario amplio (9:00 a 20:00 de lunes a sábado) pero sin web ni agenda en línea.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "3th4l90sy1jb",
+    "nota": 4,
+    "nombre": "Especialista Dental Dra. Karina",
+    "motivo": "Horario amplio (8:00 a 20:00 y sábado hasta 15:00); sin web.",
+    "senales": "Cierra 20:00 · Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "btpzdq14vlbg",
+    "nota": 4,
+    "nombre": "Orto Dental Graciela Pozo Mtz.",
+    "motivo": "Horario amplio (9:00 a 20:00 y sábado hasta 14:00); sin web.",
+    "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   }
 ]

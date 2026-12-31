@@ -1,68 +1,116 @@
 [
   {
-    "nombre": "Médica Dental Martínez de la Torre",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Médica Dental Martínez de la Torre\nDirección: Pedro Belli 100, Centro, 93600 Martínez de la Torre, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "nombre": "Bucodem Clínica Dental",
+    "preNota": 2,
+    "senales": "Cierra 20:00 · Sin web",
+    "contexto": "Negocio: Bucodem Clínica Dental\nDirección: Ignacio Allende 122, Centro, 86500 Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 9:00–20:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Consultorio Médico Dental Eric",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Consultorio Médico Dental Eric\nDirección: Av. Soledad 106, Col. Independencia, 93610 Martínez de la Torre, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dental Jireh",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Dental Jireh\nDirección: Azueta esq. Aquiles Serdán 302, Centro, Papantla, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Clínica Dental Express",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Clínica Dental Express\nDirección: 16 de Septiembre 302, Centro, 93400 Papantla, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Consultorio Dental Francisco G. Márquez Blanco",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Consultorio Dental Francisco G. Márquez Blanco\nDirección: Obispo de las Casas 102 A, Centro, Papantla, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dental Plus Papantla",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Dental Plus Papantla\nDirección: Reforma s/n, Centro, Papantla, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Diagnostic Dental Enterprise",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Diagnostic Dental Enterprise\nDirección: Plaza Magael, Benito Juárez s/n, Papantla, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Consultorio Dental Dra. Zurisadai Pucheta Aculteco",
-    "preNota": 1,
-    "senales": "Sin web",
-    "contexto": "Negocio: Consultorio Dental Dra. Zurisadai Pucheta Aculteco\nDirección: Juan de la Luz Enríquez 355, Chichipilco, 95746 San Andrés Tuxtla, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
-  },
-  {
-    "nombre": "Dental Amos",
+    "nombre": "Dental Clean",
     "preNota": 3,
-    "senales": "Cierra 19:00 · Sin web",
-    "contexto": "Negocio: Dental Amos\nDirección: Independencia esq. Adolfo López Mateos 56, Centro, San Andrés Tuxtla, Ver.\nCalificación en Google: sin calificación\nHorario: lunes: 16:30–19:00 · martes: 16:30–19:00 · miércoles: 16:30–19:00 · jueves: 16:30–19:00 · viernes: 10:30–15:00 · sábado: Cerrado · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "senales": "Cierra 18:00 · Sin web",
+    "contexto": "Negocio: Dental Clean\nDirección: Ramón Sosa Torres 142-137, Centro, 86500 Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–18:00 · martes: 9:00–18:00 · miércoles: 9:00–18:00 · jueves: 9:00–18:00 · viernes: 9:00–18:00 · sábado: 9:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Consultorio Dental Abba",
+    "nombre": "Especialista Dental Dra. Karina",
+    "preNota": 2,
+    "senales": "Cierra 20:00 · Sin web",
+    "contexto": "Negocio: Especialista Dental Dra. Karina\nDirección: Hermenegildo Galeana 306, Centro, Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 8:00–20:00 · martes: 8:00–20:00 · miércoles: 8:00–20:00 · jueves: 8:00–20:00 · viernes: 8:00–20:00 · sábado: 8:00–15:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Arjident",
+    "preNota": 2,
+    "senales": "Cierra 20:00 · Sin chat en la web",
+    "contexto": "Negocio: Arjident\nDirección: Ignacio Allende 122, Centro, Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 9:00–20:00 · domingo: 9:00–14:00\nWeb: https://arjident.netlify.app/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nDentista en Cárdenas, Tabasco | Arjident Odontología de especialidades ARJI DENT ODONTOLOGÍA DE ESPECIALIDADES Servicios Promociones Resultados Reseñas Contacto Agendar cita DENTISTA EN CÁRDENAS, TABASCO Una sonrisa sana empieza con una buena valoración Brackets, extracciones, endodoncia y prótesis dentales con precios claros y pagos accesibles. Agenda tu cita por WhatsApp Llamar 937 374 0929 SERVICIOS Y PRECIOS Tratamientos con precios claros Brackets Alinea tu sonrisa con pagos cómodos cada mes. Pago inicial $3,000 + mensualidades de $500 ☆ Sé la primera persona en valorarlo Extracciones dentales ¿Dolor de muelas? No dejes que el dolor te gane. Cada una $700 ☆ Sé la primera persona en valorarlo Endodoncias Tratamiento de conducto para salvar tu diente y quitar el dolor. Precios desde $3,000 ☆ Sé la primera persona en valorarlo Prótesis dentales Recupera tus dientes, tu masticación y tu confianza al sonreír. Precio Según tu caso, agenda tu valoración ☆ Sé la primera persona en valorarlo Resinas dentales Repara dientes rotos o manchados y recupera una sonrisa pareja. Precio $700 ☆ Sé la primera persona en valorarlo PROMOCIONES 2x1 en limpieza dental Trae a alguien contigo y cuiden su sonrisa juntos. La limpieza dental individual cuesta $600; con el 2x1 son dos limpiezas por el precio de la promoción. Promoción 2x1 $1,000 Quiero la promoción PROMO HALLOWEEN Brackets con descuento Estrena sonrisa este Halloween. Válido solo los días 24 y 25 de octubre de 2026. Solo por citas. Brackets en promoción $2,299 Quiero la promoción RESULTADOS De la valoración a una sonrisa completa Mira un caso de prótesis dental: antes y después del tratamiento. Cada sonrisa se planea según lo que necesita el paciente. Quiero mi valoración RESEÑAS Lo que dicen nuestros pacientes ☆☆☆☆☆ Aún no hay reseñas ¿Ya te atendiste en Arjident? Comparte tu experiencia y valora el tratamiento que recibiste. Tu opinión ayuda a otras personas a decidir. No llenar este campo: Deja tu reseña Tu nombre Tratamiento Elige un tratamiento Brackets Extracciones dentales Endodoncias Prótesis dentales Resinas dentales Otro Calificación 5 ★ 4 ★ 3 ★ 2 ★ 1 ★ Tu opinión Enviar reseña Las reseñas se publican después de ser revisadas. Agenda tu cita Escríbenos o llámanos y te damos un horario. WhatsApp 937 374 0929 DIRECCIÓN Ignacio Allende 122, Centro, 86500 Cárdenas, Tabasco Cómo llegar en Google Maps HORARIOS Lunes a sábado: 9:00 a.m. a 8:00 p.m. Domingo: 9:00 a.m. a 2:00 p.m. REDES SOCIALES Instagram @arjide"
+  },
+  {
+    "nombre": "Tabasco DMD",
     "preNota": 1,
     "senales": "Sin web",
-    "contexto": "Negocio: Consultorio Dental Abba\nDirección: C. Niños Héroes, Centro, 95700 San Andrés Tuxtla, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "contexto": "Negocio: Tabasco DMD\nDirección: José María Morelos y Pavón 106, Centro, Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   },
   {
-    "nombre": "Clínica Dental SAT",
+    "nombre": "Consultorio Dental Dr. Carlos Alberto Ramón De Dios",
     "preNota": 1,
-    "senales": "Solo redes, sin web propia",
-    "contexto": "Negocio: Clínica Dental SAT\nDirección: Av. Venustiano Carranza 322, San Andrés Tuxtla, Ver.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: solo redes sociales (https://www.facebook.com/DentalSAT/)\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+    "senales": "Sin web",
+    "contexto": "Negocio: Consultorio Dental Dr. Carlos Alberto Ramón De Dios\nDirección: C. Miguel Orrico de los Llanos 220-A, Centro, Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Consultorio Dental Dr. Valencia",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Consultorio Dental Dr. Valencia\nDirección: Ramón López Velarde, Centro, Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Clínica Dental By Technoden 7",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Clínica Dental By Technoden 7\nDirección: Plaza Comercial Lulu, C. Reyes Hernández Int. 19, Centro, Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Odontopediatra Xavier Moreno Enríquez",
+    "preNota": 3,
+    "senales": "Cierra 18:00 · Sin web",
+    "contexto": "Negocio: Odontopediatra Xavier Moreno Enríquez\nDirección: Centro, Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–18:00 · martes: 9:00–18:00 · miércoles: 9:00–18:00 · jueves: 9:00–18:00 · viernes: 9:00–18:00 · sábado: Cerrado · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Piccolinos",
+    "preNota": 3,
+    "senales": "Cierra 13:00 · Sin web",
+    "contexto": "Negocio: Piccolinos\nDirección: Abasolo 117 altos, Centro, Cárdenas, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–13:00 · martes: 9:00–13:00 · miércoles: 9:00–13:00 · jueves: 9:00–13:00 · viernes: 9:00–13:00 · sábado: Cerrado · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Consultorio Dental Benito Juárez 305A",
+    "preNota": 2,
+    "senales": "Cierra 20:00 · Sin web",
+    "contexto": "Negocio: Consultorio Dental Benito Juárez 305A\nDirección: Benito Juárez 305A, Centro, 86300 Comalcalco, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 8:00–13:00, 16:00–20:00 · martes: 8:00–13:00, 16:00–20:00 · miércoles: 8:00–13:00, 16:00–20:00 · jueves: 8:00–13:00, 16:00–20:00 · viernes: 8:00–13:00, 16:00–20:00 · sábado: 8:00–13:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Orto Dental Graciela Pozo Mtz.",
+    "preNota": 2,
+    "senales": "Cierra 20:00 · Sin web",
+    "contexto": "Negocio: Orto Dental Graciela Pozo Mtz.\nDirección: Benito Juárez García 514, Comalcalco, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–20:00 · martes: 9:00–20:00 · miércoles: 9:00–20:00 · jueves: 9:00–20:00 · viernes: 9:00–20:00 · sábado: 9:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Consultorio Dental Dra. Amalia J. Camero S.",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Consultorio Dental Dra. Amalia J. Camero S.\nDirección: C. David Bosada 323, Centro, Comalcalco, Tab.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Consultorio Dental Dr. Orestes Priego Feria",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Consultorio Dental Dr. Orestes Priego Feria\nDirección: Sánchez Mármol esq. Malinche, Comalcalco, Tab.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Mundodent",
+    "preNota": 4,
+    "senales": "Cierra 19:00 · Sin chat en la web",
+    "contexto": "Negocio: Mundodent\nDirección: Benito Juárez García 923, Vicente Guerrero, Comalcalco, Tab.\nCalificación en Google: sin calificación\nHorario: lunes: 9:00–13:00, 16:00–19:00 · martes: 9:00–13:00, 16:00–19:00 · miércoles: 9:00–13:00, 16:00–19:00 · jueves: 9:00–13:00, 16:00–19:00 · viernes: 9:00–13:00, 16:00–19:00 · sábado: 9:00–14:00 · domingo: Cerrado\nWeb: https://mundodent.com.mx/\nChat o bot en la web: no se encontró\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: sí\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\nMundodent | Clínica dental en Comalcalco, Tabasco Saltar al contenido Inicio Especialidades Servicios Contacto Haz tu cita Inicio Especialidades Servicios Contacto Haz tu cita CLÍNICA DE ESPECIALIDADES ODONTOLÓGICAS Tu sonrisa, en manos de una familia. Atención profesional y cercana para acompañarte en cada etapa de tu tratamiento. Conoce al equipo Escríbenos por WhatsApp Te escuchamos. Te orientamos. Te hacemos sentir en confianza. El cuidado que buscas. La cercanía que mereces. MUNDODENT · UNA FAMILIA AL CUIDADO DE TU SONRISA Atención personalizada Trato familiar Especialidades odontológicas Comalcalco, Tabasco PERSONAS QUE TE ACOMPAÑAN Tu sonrisa, en manos de nuestro equipo. Profesionalismo, dedicación y un trato cercano en cada visita. EQUIPO MUNDODENT Dra. Rosaura Pulido Siempre buscando superarse, amor por el café y los viajes, mamá de dos perritas! Cédula profesional: 15243259 EQUIPO MUNDODENT Dr. Edmundo Pulido Gran trayectoria, experiencia y pasión EQUIPO MUNDODENT Dr. Omar García Pulido Endodoncia Pasión por su trabajo, gran fanático de armar LEGO® y conocer lugares nuevos. Cédula profesional: 09157710 Cédula de especialidad: 15886712 Más que atenderte, queremos conocerte. POR QUÉ ELEGIR MUNDODENT Sentirte bien también es parte del cuidado. Aquí eres parte de la familia Aquí eres parte de nuestra familia: un trato cálido, cercano y respetuoso para sentirte en confianza. Honestidad en cada paso Te decimos y explicamos lo que realmente necesitas. Escuchamos tus dudas y te hablamos con claridad. Profesionalismo que acompaña Preparación continua y años de experiencia para cuidar cada detalle de tu visita. Tu tranquilidad importa Te guiamos en cada paso y explicamos cada detalle para resolver tus dudas, a tu ritmo. EL CUIDADO QUE NECESITAS Diferentes necesidades. El mismo compromiso. Especialidades Atención con enfoque especializado. Ortodoncia y ortopedia maxilofacial Endodoncia Periodoncia Cirugía maxilofacial Ver especialidades Servicios De tu limpieza dental a una nueva sonrisa. Limpiezas dentales Resinas Coronas Y más para tu sonrisa Explorar servicios CONOCE A QUIENES CUIDAN DE TI Tres profesionales. Una misma vocación. 01 / 13 MUNDODENT · 01 / 13 Tu sonrisa nos reúne. MUNDODENT · 02 / 13 Cuidarte es parte de nuestra historia. MUNDODENT · 03 / 13 Te explicamos cada paso. MUNDODENT · 04 / 13 Resolvemos tus dudas contigo. MUNDODENT · 05 / 13 Experiencia que te acompaña. MUNDODENT · 06 / 13 Cercanía que se siente. MUNDODENT · 07 / 13 Una familia al"
+  },
+  {
+    "nombre": "Centro de Especialidades Odontológicas de Tizimín",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Centro de Especialidades Odontológicas de Tizimín\nDirección: C. 50 394, Centro, 97700 Tizimín, Yuc.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Centro Dental González Argüelles",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Centro Dental González Argüelles\nDirección: C. 52 415C, Centro, 97700 Tizimín, Yuc.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Dental Twins",
+    "preNota": 3,
+    "senales": "Cierra 14:00 · Sin web",
+    "contexto": "Negocio: Dental Twins\nDirección: C. 60 392, Benito Juárez, Tizimín, Yuc.\nCalificación en Google: sin calificación\nHorario: lunes: 8:00–14:00 · martes: 8:00–14:00 · miércoles: 8:00–14:00 · jueves: 8:00–14:00 · viernes: 8:00–14:00 · sábado: 8:00–14:00 · domingo: Cerrado\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
+  },
+  {
+    "nombre": "Consultorio Dental Dra. Judith Ruz Sanguino",
+    "preNota": 1,
+    "senales": "Sin web",
+    "contexto": "Negocio: Consultorio Dental Dra. Judith Ruz Sanguino\nDirección: C. 49 402 B, Centro, 97700 Tizimín, Yuc.\nCalificación en Google: sin calificación\nHorario: sin dato\nWeb: no tiene\nChat o bot en la web: no se sabe\nAgenda en línea: no se encontró\nBotón de WhatsApp en la web: no se encontró\nReseñas (las más relevantes según Google, máximo 5):\n(sin reseñas)\nTexto de su web (inicio):\n(no disponible)"
   }
 ]

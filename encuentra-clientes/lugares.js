@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-30: Martínez de la Torre, Papantla y San Andrés Tuxtla.
+// Lote del 2026-12-31: Cárdenas, Comalcalco y Tizimín.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,29 +40,37 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Martínez de la Torre Centro, Martínez de la Torre, Veracruz',
+    textQuery: 'dentista en Cárdenas Centro, Cárdenas, Tabasco',
     places: [
-      lugar('web-medica-dental-mdlt', 'Médica Dental Martínez de la Torre', 'Pedro Belli 100, Centro, 93600 Martínez de la Torre, Ver.', '+52 232 324 0975', ''),
-      lugar('web-dental-eric', 'Consultorio Médico Dental Eric', 'Av. Soledad 106, Col. Independencia, 93610 Martínez de la Torre, Ver.', '+52 232 379 8232', ''),
+      lugar('web-bucodem', 'Bucodem Clínica Dental', 'Ignacio Allende 122, Centro, 86500 Cárdenas, Tab.', '+52 937 169 4208', '', { h: LS([9, 20]) }),
+      lugar('web-dental-clean', 'Dental Clean', 'Ramón Sosa Torres 142-137, Centro, 86500 Cárdenas, Tab.', '+52 937 108 5662', '', { h: { ...LV([9, 18]), 6: [9, 14] } }),
+      lugar('web-dra-karina', 'Especialista Dental Dra. Karina', 'Hermenegildo Galeana 306, Centro, Cárdenas, Tab.', '+52 937 283 3502', '', { h: { ...LV([8, 20]), 6: [8, 15] } }),
+      lugar('web-arjident', 'Arjident', 'Ignacio Allende 122, Centro, Cárdenas, Tab.', '+52 937 374 0929', 'https://arjident.netlify.app/', { h: { ...LS([9, 20]), 0: [9, 14] } }),
+      lugar('web-tabasco-dmd', 'Tabasco DMD', 'José María Morelos y Pavón 106, Centro, Cárdenas, Tab.', '+52 937 132 4805', ''),
+      lugar('web-ramon-de-dios', 'Consultorio Dental Dr. Carlos Alberto Ramón De Dios', 'C. Miguel Orrico de los Llanos 220-A, Centro, Cárdenas, Tab.', '+52 937 131 3202', ''),
+      lugar('web-dr-valencia', 'Consultorio Dental Dr. Valencia', 'Ramón López Velarde, Centro, Cárdenas, Tab.', '+52 937 322 7128', ''),
+      lugar('web-technoden-7', 'Clínica Dental By Technoden 7', 'Plaza Comercial Lulu, C. Reyes Hernández Int. 19, Centro, Cárdenas, Tab.', '+52 937 103 0201', ''),
+      lugar('web-moreno-enriquez', 'Odontopediatra Xavier Moreno Enríquez', 'Centro, Cárdenas, Tab.', '+52 937 283 7686', '', { h: LV([9, 18]) }),
+      lugar('web-piccolinos', 'Piccolinos', 'Abasolo 117 altos, Centro, Cárdenas, Tab.', '+52 937 133 8853', '', { h: LV([9, 13]) }),
     ],
   },
   {
-    textQuery: 'dentista en Papantla Centro, Papantla, Veracruz',
+    textQuery: 'dentista en Comalcalco Centro, Comalcalco, Tabasco',
     places: [
-      lugar('web-dental-jireh', 'Dental Jireh', 'Azueta esq. Aquiles Serdán 302, Centro, Papantla, Ver.', '+52 784 147 2395', ''),
-      lugar('web-dental-express-papantla', 'Clínica Dental Express', '16 de Septiembre 302, Centro, 93400 Papantla, Ver.', '+52 784 842 2926', ''),
-      lugar('web-marquez-blanco', 'Consultorio Dental Francisco G. Márquez Blanco', 'Obispo de las Casas 102 A, Centro, Papantla, Ver.', '+52 784 842 5785', ''),
-      lugar('web-dental-plus-papantla', 'Dental Plus Papantla', 'Reforma s/n, Centro, Papantla, Ver.', '+52 784 847 6522', ''),
-      lugar('web-diagnostic-dental', 'Diagnostic Dental Enterprise', 'Plaza Magael, Benito Juárez s/n, Papantla, Ver.', '+52 784 842 4424', ''),
+      lugar('web-consultorio-juarez-305a', 'Consultorio Dental Benito Juárez 305A', 'Benito Juárez 305A, Centro, 86300 Comalcalco, Tab.', '+52 933 334 1787', '', { h: { ...LV([[8, 13], [16, 20]]), 6: [8, 13] } }),
+      lugar('web-graciela-pozo', 'Orto Dental Graciela Pozo Mtz.', 'Benito Juárez García 514, Comalcalco, Tab.', '+52 933 102 5152', '', { h: { ...LV([9, 20]), 6: [9, 14] } }),
+      lugar('web-amalia-camero', 'Consultorio Dental Dra. Amalia J. Camero S.', 'C. David Bosada 323, Centro, Comalcalco, Tab.', '+52 933 334 9620', ''),
+      lugar('web-orestes-priego', 'Consultorio Dental Dr. Orestes Priego Feria', 'Sánchez Mármol esq. Malinche, Comalcalco, Tab.', '+52 933 337 0848', ''),
+      lugar('web-mundodent', 'Mundodent', 'Benito Juárez García 923, Vicente Guerrero, Comalcalco, Tab.', '+52 933 207 1143', 'https://mundodent.com.mx/', { h: { ...LV([[9, 13], [16, 19]]), 6: [9, 14] } }),
     ],
   },
   {
-    textQuery: 'dentista en San Andrés Tuxtla Centro, San Andrés Tuxtla, Veracruz',
+    textQuery: 'dentista en Tizimín Centro, Tizimín, Yucatán',
     places: [
-      lugar('web-pucheta-aculteco', 'Consultorio Dental Dra. Zurisadai Pucheta Aculteco', 'Juan de la Luz Enríquez 355, Chichipilco, 95746 San Andrés Tuxtla, Ver.', '+52 294 126 5210', ''),
-      lugar('web-dental-amos', 'Dental Amos', 'Independencia esq. Adolfo López Mateos 56, Centro, San Andrés Tuxtla, Ver.', '+52 294 942 8524', '', { h: { 1: [16.5, 19], 2: [16.5, 19], 3: [16.5, 19], 4: [16.5, 19], 5: [10.5, 15] } }),
-      lugar('web-dental-abba', 'Consultorio Dental Abba', 'C. Niños Héroes, Centro, 95700 San Andrés Tuxtla, Ver.', '+52 294 944 8412', ''),
-      lugar('web-dental-sat', 'Clínica Dental SAT', 'Av. Venustiano Carranza 322, San Andrés Tuxtla, Ver.', '+52 294 132 3270', 'https://www.facebook.com/DentalSAT/'),
+      lugar('web-ceo-tizimin', 'Centro de Especialidades Odontológicas de Tizimín', 'C. 50 394, Centro, 97700 Tizimín, Yuc.', '+52 986 863 4259', ''),
+      lugar('web-gonzalez-arguelles', 'Centro Dental González Argüelles', 'C. 52 415C, Centro, 97700 Tizimín, Yuc.', '+52 986 863 3963', ''),
+      lugar('web-dental-twins', 'Dental Twins', 'C. 60 392, Benito Juárez, Tizimín, Yuc.', '+52 986 112 5865', '', { h: LS([8, 14]) }),
+      lugar('web-ruz-sanguino', 'Consultorio Dental Dra. Judith Ruz Sanguino', 'C. 49 402 B, Centro, 97700 Tizimín, Yuc.', '+52 986 863 6854', ''),
     ],
   },
 ];
