@@ -1,6 +1,6 @@
 // Negocios reales encontrados en búsquedas web (directorios y sitios de cada clínica), en el mismo formato
 // que devuelve Google Places API (places:searchText). Se usa porque esta ejecución no tuvo API key de Google.
-// Lote del 2026-12-31: Cárdenas, Comalcalco y Tizimín.
+// Lote del 2027-01-01: Progreso, Sabinas y Nuevo Casas Grandes.
 // Una respuesta por zona, igual que "Arma las búsquedas" -> "Busca en Google Maps".
 // Calificaciones: de agregadores (no de Google). Reseñas: no se obtuvieron textos, se dejan vacías (no se inventan).
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -40,37 +40,36 @@ const LV = (r) => ({ 1: r, 2: r, 3: r, 4: r, 5: r });
 const LS = (r) => ({ ...LV(r), 6: r });
 module.exports = [
   {
-    textQuery: 'dentista en Cárdenas Centro, Cárdenas, Tabasco',
+    textQuery: 'dentista en Progreso Centro, Progreso, Yucatán',
     places: [
-      lugar('web-bucodem', 'Bucodem Clínica Dental', 'Ignacio Allende 122, Centro, 86500 Cárdenas, Tab.', '+52 937 169 4208', '', { h: LS([9, 20]) }),
-      lugar('web-dental-clean', 'Dental Clean', 'Ramón Sosa Torres 142-137, Centro, 86500 Cárdenas, Tab.', '+52 937 108 5662', '', { h: { ...LV([9, 18]), 6: [9, 14] } }),
-      lugar('web-dra-karina', 'Especialista Dental Dra. Karina', 'Hermenegildo Galeana 306, Centro, Cárdenas, Tab.', '+52 937 283 3502', '', { h: { ...LV([8, 20]), 6: [8, 15] } }),
-      lugar('web-arjident', 'Arjident', 'Ignacio Allende 122, Centro, Cárdenas, Tab.', '+52 937 374 0929', 'https://arjident.netlify.app/', { h: { ...LS([9, 20]), 0: [9, 14] } }),
-      lugar('web-tabasco-dmd', 'Tabasco DMD', 'José María Morelos y Pavón 106, Centro, Cárdenas, Tab.', '+52 937 132 4805', ''),
-      lugar('web-ramon-de-dios', 'Consultorio Dental Dr. Carlos Alberto Ramón De Dios', 'C. Miguel Orrico de los Llanos 220-A, Centro, Cárdenas, Tab.', '+52 937 131 3202', ''),
-      lugar('web-dr-valencia', 'Consultorio Dental Dr. Valencia', 'Ramón López Velarde, Centro, Cárdenas, Tab.', '+52 937 322 7128', ''),
-      lugar('web-technoden-7', 'Clínica Dental By Technoden 7', 'Plaza Comercial Lulu, C. Reyes Hernández Int. 19, Centro, Cárdenas, Tab.', '+52 937 103 0201', ''),
-      lugar('web-moreno-enriquez', 'Odontopediatra Xavier Moreno Enríquez', 'Centro, Cárdenas, Tab.', '+52 937 283 7686', '', { h: LV([9, 18]) }),
-      lugar('web-piccolinos', 'Piccolinos', 'Abasolo 117 altos, Centro, Cárdenas, Tab.', '+52 937 133 8853', '', { h: LV([9, 13]) }),
+      lugar('web-dental-clinic-progreso', 'Dental Clinic Progreso', 'Clínica Promédica, C. 29 consultorio 204 entre 76 y 78, Centro, 97320 Progreso, Yuc.', '+52 999 136 6406', 'https://dentalclinicprogreso.setmore.com/'),
+      lugar('web-dcc-progreso', 'Dental Care Center (DCC)', 'C. 29 entre 78 y 80, Centro, Progreso, Yuc.', '+52 999 491 8772', 'https://www.facebook.com/p/Dental-Care-Center-DCC-100028253546735/'),
+      lugar('web-zapata-ceballos', 'Consultorio Dental Gibran Zapata Ceballos', 'C. 29 #197A entre 86 y 88, Progreso, Yuc.', '+52 969 103 0220', ''),
     ],
   },
   {
-    textQuery: 'dentista en Comalcalco Centro, Comalcalco, Tabasco',
+    textQuery: 'dentista en Sabinas Centro, Sabinas, Coahuila',
     places: [
-      lugar('web-consultorio-juarez-305a', 'Consultorio Dental Benito Juárez 305A', 'Benito Juárez 305A, Centro, 86300 Comalcalco, Tab.', '+52 933 334 1787', '', { h: { ...LV([[8, 13], [16, 20]]), 6: [8, 13] } }),
-      lugar('web-graciela-pozo', 'Orto Dental Graciela Pozo Mtz.', 'Benito Juárez García 514, Comalcalco, Tab.', '+52 933 102 5152', '', { h: { ...LV([9, 20]), 6: [9, 14] } }),
-      lugar('web-amalia-camero', 'Consultorio Dental Dra. Amalia J. Camero S.', 'C. David Bosada 323, Centro, Comalcalco, Tab.', '+52 933 334 9620', ''),
-      lugar('web-orestes-priego', 'Consultorio Dental Dr. Orestes Priego Feria', 'Sánchez Mármol esq. Malinche, Comalcalco, Tab.', '+52 933 337 0848', ''),
-      lugar('web-mundodent', 'Mundodent', 'Benito Juárez García 923, Vicente Guerrero, Comalcalco, Tab.', '+52 933 207 1143', 'https://mundodent.com.mx/', { h: { ...LV([[9, 13], [16, 19]]), 6: [9, 14] } }),
+      lugar('web-ortodoncia-5-mayo-sabinas', 'Consultorio Dentista Ortodoncia Sabinas', '5 de Mayo 183, Zona Centro, 26700 Sabinas, Coah.', '+52 861 612 2389', ''),
+      lugar('web-mussi-clident', 'Dr. David Mussi Ortodoncia Clident', '5 de Mayo 163, Centro, Sabinas, Coah.', '+52 861 612 5389', '', { h: { ...LV([9, 19]), 6: [9, 14] } }),
+      lugar('web-coi-sabinas', 'Centro Odontológico Integral Sabinas', 'Juan Aldama 158, Zona Centro, 26700 Sabinas, Coah.', '+52 861 612 4044', ''),
+      lugar('web-aurora-cardenas', 'Consultorio Dental Dra. Aurora Cárdenas', 'Dr. Epifanio Ramos 111, Sabinas, Coah.', '+52 861 612 5299', ''),
+      lugar('web-sergio-garza', 'Odontopediatra Dr. Sergio De La Garza', 'Francisco I. Madero 616, Centro, Sabinas, Coah.', '+52 861 104 8479', ''),
+      lugar('web-avance-dental', 'Avance Dental', 'Lerdo de Tejada 567, Agujita, Sabinas, Coah.', '+52 861 613 3801', '', { h: { ...LV([15, 19.5]), 6: [9, 14] } }),
+      lugar('web-implantdent-sabinas', 'Clínica Dental Implantdent', 'Andrés Flores 915, Reinera, Sabinas, Coah.', '+52 861 798 2406', '', { h: { ...LV([10, 20]), 6: [10, 14] } }),
+      lugar('web-karina-villarreal', 'Ortodoncia Dra. Karina Villarreal', 'Gustavo Espinoza 133, Col. del Valle, Sabinas, Coah.', '+52 861 612 3674', ''),
     ],
   },
   {
-    textQuery: 'dentista en Tizimín Centro, Tizimín, Yucatán',
+    textQuery: 'dentista en Nuevo Casas Grandes Centro, Nuevo Casas Grandes, Chihuahua',
     places: [
-      lugar('web-ceo-tizimin', 'Centro de Especialidades Odontológicas de Tizimín', 'C. 50 394, Centro, 97700 Tizimín, Yuc.', '+52 986 863 4259', ''),
-      lugar('web-gonzalez-arguelles', 'Centro Dental González Argüelles', 'C. 52 415C, Centro, 97700 Tizimín, Yuc.', '+52 986 863 3963', ''),
-      lugar('web-dental-twins', 'Dental Twins', 'C. 60 392, Benito Juárez, Tizimín, Yuc.', '+52 986 112 5865', '', { h: LS([8, 14]) }),
-      lugar('web-ruz-sanguino', 'Consultorio Dental Dra. Judith Ruz Sanguino', 'C. 49 402 B, Centro, 97700 Tizimín, Yuc.', '+52 986 863 6854', ''),
+      lugar('web-dr-acosta-ncg', 'Clínica Dental Dr. Acosta', 'Minerva 507, Centro, 31700 Nuevo Casas Grandes, Chih.', '+52 636 694 0170', ''),
+      lugar('web-diana-duron', 'Clínica Dental Dra. Diana Durón', 'Miguel Hidalgo 419, Centro, Nuevo Casas Grandes, Chih.', '+52 636 661 2113', ''),
+      lugar('web-hp-dental', 'HP Dental', 'Av. Benito Juárez 1411, Centro, 31700 Nuevo Casas Grandes, Chih.', '+52 636 690 6377', ''),
+      lugar('web-orthodent-ncg', 'Orthodent Nuevo Casas Grandes', 'Blvd. Benito Juárez 4208, Dublán, 31710 Nuevo Casas Grandes, Chih.', '+52 636 694 1515', ''),
+      lugar('web-dental-care-ncg', 'Dental Care Nuevo Casas Grandes', 'Revolución 408, Centro, Nuevo Casas Grandes, Chih.', '+52 636 536 1215', ''),
+      lugar('web-nexus-dental', 'NEXUS Dental Group', 'Galeana 210-1, Centro, Nuevo Casas Grandes, Chih.', '+52 636 661 3699', ''),
+      lugar('web-dental-plus-ncg', 'Clínica Dental Plus Nuevo Casas Grandes', 'Constitución 514, Centro, Nuevo Casas Grandes, Chih.', '+52 636 694 1423', ''),
     ],
   },
 ];

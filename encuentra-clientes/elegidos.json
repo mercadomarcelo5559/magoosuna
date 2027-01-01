@@ -1,154 +1,138 @@
 [
   {
-    "id": "idloxeto3mbw",
-    "nota": 8,
-    "nombre": "Piccolinos",
-    "motivo": "Solo atiende entre semana de 9:00 a 13:00; sin web, así que en la tarde y fines de semana nadie contesta.",
-    "senales": "Cierra 13:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "bubc7fa1wtfh",
+    "id": "a5zawo7l168m",
     "nota": 7,
-    "nombre": "Dental Twins",
-    "motivo": "Solo atiende de 8:00 a 14:00 de lunes a sábado; sin web, en la tarde nadie contesta.",
-    "senales": "Cierra 14:00 · Sin web",
+    "nombre": "Avance Dental",
+    "motivo": "Entre semana solo atiende de 15:00 a 19:30 y sábado de 9:00 a 14:00; sin web.",
+    "senales": "Cierra 19:30 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "mf1lqpq9d19j",
-    "nota": 6,
-    "nombre": "Dental Clean",
-    "motivo": "Cierra 18:00 entre semana y sábado a las 14:00; sin web.",
-    "senales": "Cierra 18:00 · Sin web",
+    "id": "yn0qqe7kraws",
+    "nota": 5,
+    "nombre": "Dr. David Mussi Ortodoncia Clident",
+    "motivo": "Cierra 19:00 y sábado a las 14:00; sin web ni agenda en línea.",
+    "senales": "Cierra 19:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "581ycp889naj",
-    "nota": 6,
-    "nombre": "Odontopediatra Xavier Moreno Enríquez",
-    "motivo": "Cierra 18:00 y no abre fines de semana; sin web.",
-    "senales": "Cierra 18:00 · Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "8h72ya74pa10",
-    "nota": 6,
-    "nombre": "Consultorio Dental Benito Juárez 305A",
-    "motivo": "Horario partido: cierra de 13:00 a 16:00 y sábado a las 13:00; sin web.",
+    "id": "vy2aolb2ptjn",
+    "nota": 5,
+    "nombre": "Clínica Dental Implantdent",
+    "motivo": "Cierra 20:00 y sábado a las 14:00; sin web ni agenda en línea.",
     "senales": "Cierra 20:00 · Sin web",
     "evidencia": ""
   },
   {
-    "id": "pfcni3m0dzn1",
+    "id": "k87s0mpa54f8",
     "nota": 5,
-    "nombre": "Mundodent",
-    "motivo": "Horario partido (cierra de 13:00 a 16:00); web con WhatsApp y botón de cita, sin chat que responda solo.",
-    "senales": "Cierra 19:00 · Sin chat en la web",
-    "evidencia": ""
-  },
-  {
-    "id": "raukpxbtj6qr",
-    "nota": 5,
-    "nombre": "Centro de Especialidades Odontológicas de Tizimín",
+    "nombre": "Centro Odontológico Integral Sabinas",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "drp2qanog01g",
+    "id": "kw0ygq9gsp8s",
     "nota": 5,
-    "nombre": "Centro Dental González Argüelles",
+    "nombre": "Clínica Dental Dr. Acosta",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "9in6ud3ikqpb",
+    "id": "1li6q32mj01d",
     "nota": 5,
-    "nombre": "Clínica Dental By Technoden 7",
+    "nombre": "Clínica Dental Dra. Diana Durón",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "3d82g45r6y7y",
+    "id": "qlw7udikb9bz",
     "nota": 5,
-    "nombre": "Consultorio Dental Dr. Carlos Alberto Ramón De Dios",
-    "motivo": "Consultorio de ortodoncia sin web ni agenda en línea.",
-    "senales": "Sin web",
-    "evidencia": ""
-  },
-  {
-    "id": "fov9jdtyu1rj",
-    "nota": 5,
-    "nombre": "Consultorio Dental Dr. Orestes Priego Feria",
+    "nombre": "Clínica Dental Plus Nuevo Casas Grandes",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "pw6dp5dwou13",
+    "id": "292849bycm0z",
     "nota": 5,
-    "nombre": "Consultorio Dental Dr. Valencia",
+    "nombre": "Consultorio Dental Dra. Aurora Cárdenas",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "ua98imu6bmcw",
+    "id": "1bmlcg863j5u",
     "nota": 5,
-    "nombre": "Consultorio Dental Dra. Amalia J. Camero S.",
+    "nombre": "Consultorio Dental Gibran Zapata Ceballos",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "a6rtsjkfdws1",
+    "id": "oyrsvohn0ru6",
     "nota": 5,
-    "nombre": "Consultorio Dental Dra. Judith Ruz Sanguino",
+    "nombre": "Consultorio Dentista Ortodoncia Sabinas",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "xtx6dqfne7ic",
+    "id": "ijuwsbej52ud",
     "nota": 5,
-    "nombre": "Tabasco DMD",
+    "nombre": "Dental Care Center (DCC)",
+    "motivo": "Solo página de Facebook, sin web ni agenda en línea.",
+    "senales": "Solo redes, sin web propia",
+    "evidencia": ""
+  },
+  {
+    "id": "hj4po8qcc10e",
+    "nota": 5,
+    "nombre": "Dental Care Nuevo Casas Grandes",
     "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
     "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "p5ukiyzdt60w",
-    "nota": 4,
-    "nombre": "Arjident",
-    "motivo": "Web con agenda por WhatsApp y horario de lunes a domingo; sin chat que responda solo.",
-    "senales": "Cierra 20:00 · Sin chat en la web",
+    "id": "9lzj4ky0wwk6",
+    "nota": 5,
+    "nombre": "HP Dental",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "mb8eio1m7bu2",
-    "nota": 4,
-    "nombre": "Bucodem Clínica Dental",
-    "motivo": "Horario amplio (9:00 a 20:00 de lunes a sábado) pero sin web ni agenda en línea.",
-    "senales": "Cierra 20:00 · Sin web",
+    "id": "ozsk3svo9rxy",
+    "nota": 5,
+    "nombre": "Odontopediatra Dr. Sergio De La Garza",
+    "motivo": "Odontopediatría sin web ni agenda en línea.",
+    "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "3th4l90sy1jb",
-    "nota": 4,
-    "nombre": "Especialista Dental Dra. Karina",
-    "motivo": "Horario amplio (8:00 a 20:00 y sábado hasta 15:00); sin web.",
-    "senales": "Cierra 20:00 · Sin web",
+    "id": "p41sb9kfzsa7",
+    "nota": 5,
+    "nombre": "Orthodent Nuevo Casas Grandes",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
     "evidencia": ""
   },
   {
-    "id": "btpzdq14vlbg",
-    "nota": 4,
-    "nombre": "Orto Dental Graciela Pozo Mtz.",
-    "motivo": "Horario amplio (9:00 a 20:00 y sábado hasta 14:00); sin web.",
-    "senales": "Cierra 20:00 · Sin web",
+    "id": "9qh9y2hzrkrs",
+    "nota": 5,
+    "nombre": "Ortodoncia Dra. Karina Villarreal",
+    "motivo": "Sin web ni agenda en línea; pocos datos públicos.",
+    "senales": "Sin web",
+    "evidencia": ""
+  },
+  {
+    "id": "nxmrjk987do2",
+    "nota": 3,
+    "nombre": "Dental Clinic Progreso",
+    "motivo": "Ya tiene reservación en línea (Setmore, \"Book now\") y página en inglés.",
+    "senales": "Sin chat en la web · Agenda en línea",
     "evidencia": ""
   }
 ]

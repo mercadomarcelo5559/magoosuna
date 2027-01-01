@@ -163,10 +163,10 @@ San Andrés Tuxtla Centro, San Andrés Tuxtla, Veracruz
 Cárdenas Centro, Cárdenas, Tabasco
 Comalcalco Centro, Comalcalco, Tabasco
 Tizimín Centro, Tizimín, Yucatán
-# PENDIENTES
 Progreso Centro, Progreso, Yucatán
 Sabinas Centro, Sabinas, Coahuila
 Nuevo Casas Grandes Centro, Nuevo Casas Grandes, Chihuahua
+# PENDIENTES
 Ocotlán Centro, Ocotlán, Jalisco
 Autlán Centro, Autlán, Jalisco
 Arandas Centro, Arandas, Jalisco
